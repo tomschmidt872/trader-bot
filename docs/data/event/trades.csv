@@ -105,3 +105,6 @@ zeit,aktion,ticker,stück,kurs_usd,eurusd,wert_eur,gewinn_eur,grund,richtung,heb
 2026-11-25T14:48:46+00:00,SCHLIESSEN,BBIO,10.280601,85.24,1.0952,800.14,-8.78,maximale Haltedauer von 4 Std. erreicht,Long,5,161.33
 2026-11-25T19:37:00+00:00,ERÖFFNEN,RIG,175.658578,5.03,1.0989,804.04,,"Long: Kurssprung 4,1 % mit 2,2x Volumen ohne bekannte Meldung",Long,5,160.81
 2026-11-25T20:34:23+00:00,SCHLIESSEN,RIG,175.658578,5.04,1.0982,806.15,0.79,Börsenschluss naht – keine Position über Nacht,Long,5,160.81
+2026-12-03T16:08:15+00:00,ERÖFFNEN,PANW,1.854484,469.46,1.0828,804.03,,"Long: Kurssprung 16,0 % mit 3,9x Volumen ohne bekannte Meldung",Long,5,160.81
+2026-12-03T16:08:15+00:00,ERÖFFNEN,IBM,3.199851,271.81,1.0828,803.23,,"Long: Kurssprung 7,6 % mit 4,6x Volumen ohne bekannte Meldung",Long,5,160.65
+2026-12-03T16:08:15+00:00,ERÖFFNEN,SNOW,3.052186,284.67,1.0828,802.42,,"Short: Kurssprung -4,7 % mit 5,8x Volumen ohne bekannte Meldung",Short,5,160.48

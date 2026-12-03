@@ -1,10 +1,170 @@
 {
   "currency": "EUR",
   "type": "event",
-  "cash": 804.0321296056941,
+  "cash": 319.6854252171548,
   "start_cash": 1000.0,
   "leverage": 5,
   "started": "2026-11-11T17:37:18+00:00",
-  "positions": {},
+  "positions": {
+    "PANW": {
+      "side": 1,
+      "shares": 1.8544838536553607,
+      "entry": 469.46,
+      "entry_fx": 1.0828,
+      "margin_eur": 160.8064259211388,
+      "atr": 25.538447944416824,
+      "leverage": 5,
+      "stop": 450.30616404168734,
+      "target": 507.7676719166252,
+      "opened": "2026-12-03T16:08:15+00:00",
+      "name": "Palo Alto Networks, Inc.",
+      "trigger": [
+        "Kurssprung 16,0 % mit 3,9x Volumen ohne bekannte Meldung"
+      ],
+      "checks": [
+        {
+          "rule": "Auslöser in den letzten 24 Std.",
+          "ok": true,
+          "val": "Kurssprung 16,0 % mit 3,9x Volumen ohne bekannte Meldung"
+        },
+        {
+          "rule": "Kursbewegung heute mindestens 4 %",
+          "ok": true,
+          "val": "16,0 %"
+        },
+        {
+          "rule": "Kurs über Tagesdurchschnitt (VWAP)",
+          "ok": true,
+          "val": "469,46 $ vs. 461,69 $"
+        },
+        {
+          "rule": "Ausbruch über das Hoch der ersten 30 Min.",
+          "ok": true,
+          "val": "468,33 $"
+        },
+        {
+          "rule": "Volumen mindestens 1,5x normal",
+          "ok": true,
+          "val": "3,9x"
+        },
+        {
+          "rule": "Genug Handel (mind. 50 Mio. $ pro Tag)",
+          "ok": true,
+          "val": "3938 Mio. $"
+        },
+        {
+          "rule": "Keine Warnmeldung der SEC",
+          "ok": true,
+          "val": "keine"
+        }
+      ]
+    },
+    "IBM": {
+      "side": 1,
+      "shares": 3.199850569147398,
+      "entry": 271.805,
+      "entry_fx": 1.0828,
+      "margin_eur": 160.6456194952177,
+      "atr": 7.987433938117727,
+      "leverage": 5,
+      "stop": 265.8144245464117,
+      "target": 283.7861509071766,
+      "opened": "2026-12-03T16:08:15+00:00",
+      "name": "International Business Machines",
+      "trigger": [
+        "Kurssprung 7,6 % mit 4,6x Volumen ohne bekannte Meldung"
+      ],
+      "checks": [
+        {
+          "rule": "Auslöser in den letzten 24 Std.",
+          "ok": true,
+          "val": "Kurssprung 7,6 % mit 4,6x Volumen ohne bekannte Meldung"
+        },
+        {
+          "rule": "Kursbewegung heute mindestens 4 %",
+          "ok": true,
+          "val": "7,6 %"
+        },
+        {
+          "rule": "Kurs über Tagesdurchschnitt (VWAP)",
+          "ok": true,
+          "val": "271,81 $ vs. 267,26 $"
+        },
+        {
+          "rule": "Ausbruch über das Hoch der ersten 30 Min.",
+          "ok": true,
+          "val": "269,55 $"
+        },
+        {
+          "rule": "Volumen mindestens 1,5x normal",
+          "ok": true,
+          "val": "4,6x"
+        },
+        {
+          "rule": "Genug Handel (mind. 50 Mio. $ pro Tag)",
+          "ok": true,
+          "val": "1196 Mio. $"
+        },
+        {
+          "rule": "Keine Warnmeldung der SEC",
+          "ok": true,
+          "val": "keine"
+        }
+      ]
+    },
+    "SNOW": {
+      "side": -1,
+      "shares": 3.052185508002815,
+      "entry": 284.67,
+      "entry_fx": 1.0828,
+      "margin_eur": 160.48497387572246,
+      "atr": 16.83679183901518,
+      "leverage": 5,
+      "stop": 297.2975938792614,
+      "target": 259.41481224147725,
+      "opened": "2026-12-03T16:08:15+00:00",
+      "name": "Snowflake Inc.",
+      "trigger": [
+        "Kurssprung -4,7 % mit 5,8x Volumen ohne bekannte Meldung"
+      ],
+      "checks": [
+        {
+          "rule": "Auslöser in den letzten 24 Std.",
+          "ok": true,
+          "val": "Kurssprung -4,7 % mit 5,8x Volumen ohne bekannte Meldung"
+        },
+        {
+          "rule": "Kursbewegung heute mindestens 4 %",
+          "ok": true,
+          "val": "-4,7 %"
+        },
+        {
+          "rule": "Kurs unter Tagesdurchschnitt (VWAP)",
+          "ok": true,
+          "val": "284,67 $ vs. 289,61 $"
+        },
+        {
+          "rule": "Ausbruch unter das Tief der ersten 30 Min.",
+          "ok": true,
+          "val": "285,00 $"
+        },
+        {
+          "rule": "Volumen mindestens 1,5x normal",
+          "ok": true,
+          "val": "5,8x"
+        },
+        {
+          "rule": "Genug Handel (mind. 50 Mio. $ pro Tag)",
+          "ok": true,
+          "val": "1459 Mio. $"
+        },
+        {
+          "rule": "Keine Warnmeldung der SEC",
+          "ok": true,
+          "val": "keine"
+        }
+      ]
+    }
+  },
   "dead": false
 }
