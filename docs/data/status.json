@@ -1,16 +1,14 @@
 {
-  "checked": "2026-12-11T06:47:40+00:00",
+  "checked": "2026-12-12T06:43:59+00:00",
   "market": {
-    "now_new_york": "2026-12-11 01:47",
-    "date": "2026-12-11",
-    "weekday": "Friday",
+    "now_new_york": "2026-12-12 01:43",
+    "date": "2026-12-12",
+    "weekday": "Saturday",
     "calendar_known": true,
     "open": false,
-    "reason": "before the open",
+    "reason": "weekend",
     "early_close": null,
-    "opens": "09:30",
-    "closes": "16:00",
-    "next_open": "2026-12-11 09:30"
+    "next_open": "2026-12-14 09:30"
   },
   "forced": false
 }
