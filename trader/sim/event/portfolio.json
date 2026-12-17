@@ -1,56 +1,56 @@
 {
   "currency": "EUR",
   "type": "event",
-  "cash": 319.6854252171548,
+  "cash": 459.89727201620684,
   "start_cash": 1000.0,
   "leverage": 5,
   "started": "2026-11-11T17:37:18+00:00",
   "positions": {
-    "PANW": {
+    "MRNA": {
       "side": 1,
-      "shares": 1.8544838536553607,
-      "entry": 469.46,
-      "entry_fx": 1.0828,
-      "margin_eur": 160.8064259211388,
-      "atr": 25.538447944416824,
+      "shares": 3.1318312268575395,
+      "entry": 263.105,
+      "entry_fx": 1.0718,
+      "margin_eur": 153.7601147494594,
+      "atr": 19.85715003557137,
       "leverage": 5,
-      "stop": 450.30616404168734,
-      "target": 507.7676719166252,
-      "opened": "2026-12-03T16:08:15+00:00",
-      "name": "Palo Alto Networks, Inc.",
+      "stop": 248.2121374733215,
+      "target": 292.8907250533571,
+      "opened": "2026-12-17T18:42:22+00:00",
+      "name": "Moderna, Inc.",
       "trigger": [
-        "Kurssprung 16,0 % mit 3,9x Volumen ohne bekannte Meldung"
+        "Kurssprung 19,1 % mit 4,7x Volumen ohne bekannte Meldung"
       ],
       "checks": [
         {
           "rule": "Auslöser in den letzten 24 Std.",
           "ok": true,
-          "val": "Kurssprung 16,0 % mit 3,9x Volumen ohne bekannte Meldung"
+          "val": "Kurssprung 19,1 % mit 4,7x Volumen ohne bekannte Meldung"
         },
         {
           "rule": "Kursbewegung heute mindestens 4 %",
           "ok": true,
-          "val": "16,0 %"
+          "val": "19,1 %"
         },
         {
           "rule": "Kurs über Tagesdurchschnitt (VWAP)",
           "ok": true,
-          "val": "469,46 $ vs. 461,69 $"
+          "val": "263,11 $ vs. 262,84 $"
         },
         {
           "rule": "Ausbruch über das Hoch der ersten 30 Min.",
           "ok": true,
-          "val": "468,33 $"
+          "val": "262,03 $"
         },
         {
           "rule": "Volumen mindestens 1,5x normal",
           "ok": true,
-          "val": "3,9x"
+          "val": "4,7x"
         },
         {
           "rule": "Genug Handel (mind. 50 Mio. $ pro Tag)",
           "ok": true,
-          "val": "3938 Mio. $"
+          "val": "2278 Mio. $"
         },
         {
           "rule": "Keine Warnmeldung der SEC",
@@ -59,104 +59,51 @@
         }
       ]
     },
-    "IBM": {
+    "KMX": {
       "side": 1,
-      "shares": 3.199850569147398,
-      "entry": 271.805,
-      "entry_fx": 1.0828,
-      "margin_eur": 160.6456194952177,
-      "atr": 7.987433938117727,
+      "shares": 14.579816763857787,
+      "entry": 56.46,
+      "entry_fx": 1.0718,
+      "margin_eur": 153.60635463470993,
+      "atr": 2.5945689388023285,
       "leverage": 5,
-      "stop": 265.8144245464117,
-      "target": 283.7861509071766,
-      "opened": "2026-12-03T16:08:15+00:00",
-      "name": "International Business Machines",
+      "stop": 54.51407329589826,
+      "target": 60.351853408203496,
+      "opened": "2026-12-17T18:42:22+00:00",
+      "name": "CarMax Inc",
       "trigger": [
-        "Kurssprung 7,6 % mit 4,6x Volumen ohne bekannte Meldung"
+        "Kurssprung 14,2 % mit 2,6x Volumen ohne bekannte Meldung"
       ],
       "checks": [
         {
           "rule": "Auslöser in den letzten 24 Std.",
           "ok": true,
-          "val": "Kurssprung 7,6 % mit 4,6x Volumen ohne bekannte Meldung"
+          "val": "Kurssprung 14,2 % mit 2,6x Volumen ohne bekannte Meldung"
         },
         {
           "rule": "Kursbewegung heute mindestens 4 %",
           "ok": true,
-          "val": "7,6 %"
+          "val": "14,2 %"
         },
         {
           "rule": "Kurs über Tagesdurchschnitt (VWAP)",
           "ok": true,
-          "val": "271,81 $ vs. 267,26 $"
+          "val": "56,46 $ vs. 56,15 $"
         },
         {
           "rule": "Ausbruch über das Hoch der ersten 30 Min.",
           "ok": true,
-          "val": "269,55 $"
+          "val": "55,77 $"
         },
         {
           "rule": "Volumen mindestens 1,5x normal",
           "ok": true,
-          "val": "4,6x"
+          "val": "2,6x"
         },
         {
           "rule": "Genug Handel (mind. 50 Mio. $ pro Tag)",
           "ok": true,
-          "val": "1196 Mio. $"
-        },
-        {
-          "rule": "Keine Warnmeldung der SEC",
-          "ok": true,
-          "val": "keine"
-        }
-      ]
-    },
-    "SNOW": {
-      "side": -1,
-      "shares": 3.052185508002815,
-      "entry": 284.67,
-      "entry_fx": 1.0828,
-      "margin_eur": 160.48497387572246,
-      "atr": 16.83679183901518,
-      "leverage": 5,
-      "stop": 297.2975938792614,
-      "target": 259.41481224147725,
-      "opened": "2026-12-03T16:08:15+00:00",
-      "name": "Snowflake Inc.",
-      "trigger": [
-        "Kurssprung -4,7 % mit 5,8x Volumen ohne bekannte Meldung"
-      ],
-      "checks": [
-        {
-          "rule": "Auslöser in den letzten 24 Std.",
-          "ok": true,
-          "val": "Kurssprung -4,7 % mit 5,8x Volumen ohne bekannte Meldung"
-        },
-        {
-          "rule": "Kursbewegung heute mindestens 4 %",
-          "ok": true,
-          "val": "-4,7 %"
-        },
-        {
-          "rule": "Kurs unter Tagesdurchschnitt (VWAP)",
-          "ok": true,
-          "val": "284,67 $ vs. 289,61 $"
-        },
-        {
-          "rule": "Ausbruch unter das Tief der ersten 30 Min.",
-          "ok": true,
-          "val": "285,00 $"
-        },
-        {
-          "rule": "Volumen mindestens 1,5x normal",
-          "ok": true,
-          "val": "5,8x"
-        },
-        {
-          "rule": "Genug Handel (mind. 50 Mio. $ pro Tag)",
-          "ok": true,
-          "val": "1459 Mio. $"
+          "val": "132 Mio. $"
         },
         {
           "rule": "Keine Warnmeldung der SEC",

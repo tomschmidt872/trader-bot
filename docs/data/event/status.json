@@ -1,6 +1,6 @@
 {
-  "time": "2026-12-03T16:08:15+00:00",
-  "equity": 801.6224445092337,
+  "time": "2026-12-17T18:42:22+00:00",
+  "equity": 767.2637414003761,
   "rules": {
     "start_cash": 1000,
     "leverage": 5,
@@ -16,6 +16,6 @@
     "maintenance": 0.25,
     "min_dollar_volume": 50000000
   },
-  "candidates": 3,
+  "candidates": 2,
   "dead": false
 }

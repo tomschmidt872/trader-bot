@@ -1,5 +1,1673 @@
 [
   {
+    "id": "etrade:2026-12-17T18:42:22+00:00:ERÖFFNEN:KMX",
+    "type": "trade",
+    "sym": "KMX",
+    "time": "2026-12-17T18:42:22+00:00",
+    "seen": "2026-12-17T18:42:22+00:00",
+    "tone": 1,
+    "title": "Event-Bot: Eröffnen Long KMX (5x)",
+    "detail": "Long: Kurssprung 14,2 % mit 2,6x Volumen ohne bekannte Meldung"
+  },
+  {
+    "id": "etrade:2026-12-17T18:42:22+00:00:ERÖFFNEN:MRNA",
+    "type": "trade",
+    "sym": "MRNA",
+    "time": "2026-12-17T18:42:22+00:00",
+    "seen": "2026-12-17T18:42:22+00:00",
+    "tone": 1,
+    "title": "Event-Bot: Eröffnen Long MRNA (5x)",
+    "detail": "Long: Kurssprung 19,1 % mit 4,7x Volumen ohne bekannte Meldung"
+  },
+  {
+    "id": "etrade:2026-12-17T18:42:22+00:00:SCHLIESSEN:SNOW",
+    "type": "trade",
+    "sym": "SNOW",
+    "time": "2026-12-17T18:42:22+00:00",
+    "seen": "2026-12-17T18:42:22+00:00",
+    "tone": 0,
+    "title": "Event-Bot: Schliessen Short SNOW (5x) – -14,17 €",
+    "detail": "maximale Haltedauer von 4 Std. erreicht"
+  },
+  {
+    "id": "etrade:2026-12-17T18:42:22+00:00:SCHLIESSEN:IBM",
+    "type": "trade",
+    "sym": "IBM",
+    "time": "2026-12-17T18:42:22+00:00",
+    "seen": "2026-12-17T18:42:22+00:00",
+    "tone": 0,
+    "title": "Event-Bot: Schliessen Long IBM (5x) – -5,93 €",
+    "detail": "maximale Haltedauer von 4 Std. erreicht"
+  },
+  {
+    "id": "etrade:2026-12-17T18:42:22+00:00:SCHLIESSEN:PANW",
+    "type": "trade",
+    "sym": "PANW",
+    "time": "2026-12-17T18:42:22+00:00",
+    "seen": "2026-12-17T18:42:22+00:00",
+    "tone": 0,
+    "title": "Event-Bot: Schliessen Long PANW (5x) – -12,73 €",
+    "detail": "maximale Haltedauer von 4 Std. erreicht"
+  },
+  {
+    "id": "trade:2026-12-17T18:36:59+00:00:VERKAUF:KHC",
+    "type": "trade",
+    "sym": "KHC",
+    "time": "2026-12-17T18:36:59+00:00",
+    "title": "Bot: VERKAUF KHC für 73,36 €",
+    "detail": "Trailing-Stop: Kurs 23.13 $ ist unter 23.49 $ gefallen (Hoch seit Kauf: 26.59 $), Gewinn gesichert",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "trade:2026-12-17T18:36:59+00:00:VERKAUF:CB",
+    "type": "trade",
+    "sym": "CB",
+    "time": "2026-12-17T18:36:59+00:00",
+    "title": "Bot: VERKAUF CB für 74,68 €",
+    "detail": "Trailing-Stop: Kurs 350.93 $ ist unter 351.97 $ gefallen (Hoch seit Kauf: 382.75 $), Gewinn gesichert",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "regime:2026-12-17T18:36:59+00:00",
+    "type": "market",
+    "sym": "MARKT",
+    "time": "2026-12-17T18:36:59+00:00",
+    "title": "Marktlage wechselt von vorsichtig zu risk-off",
+    "detail": "S&P 500 unter 200-Tage-Linie; VIX 20.5: ruhig",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037968:SVBT:S:2026-11-20",
+    "type": "congress",
+    "sym": "SVBT",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "Hon. Mark Messmer verkauft SVBT ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20021826:GOOGL:P:2026-11-20",
+    "type": "congress",
+    "sym": "GOOGL",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "Hon. Grace Meng kauft GOOGL ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20021826:LHX:S:2026-11-16",
+    "type": "congress",
+    "sym": "LHX",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "Hon. Grace Meng verkauft LHX ($1,001 - $15,000), gehandelt am 2026-11-16",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001620564-26-000014:S:2026-12-14:29574.0",
+    "type": "insider",
+    "sym": "ABT",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "Salvadori Daniel Gesua Sive (EVP AND GROUP PRESIDENT) verkauft 29.574 Aktien für 3.1 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 103,70 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1800/000162056426000014/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137886:S:2026-12-14:25271.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "SAMUELI HENRY (Aufsichtsrat/Direktor) verkauft 25.271 Aktien für 8.8 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 349,35 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137886:S:2026-12-14:50182.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "SAMUELI HENRY (Aufsichtsrat/Direktor) verkauft 50.182 Aktien für 17.6 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 350,57 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137886:S:2026-12-14:54983.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "SAMUELI HENRY (Aufsichtsrat/Direktor) verkauft 54.983 Aktien für 19.3 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 351,47 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137886:S:2026-12-14:65157.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "SAMUELI HENRY (Aufsichtsrat/Direktor) verkauft 65.157 Aktien für 23.0 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 352,64 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137886:S:2026-12-14:111993.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "SAMUELI HENRY (Aufsichtsrat/Direktor) verkauft 111.993 Aktien für 39.6 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 353,51 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137886:S:2026-12-14:49040.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "SAMUELI HENRY (Aufsichtsrat/Direktor) verkauft 49.040 Aktien für 17.4 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 354,33 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137886:S:2026-12-14:18298.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "SAMUELI HENRY (Aufsichtsrat/Direktor) verkauft 18.298 Aktien für 6.5 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 355,33 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137886:S:2026-12-14:5970.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "SAMUELI HENRY (Aufsichtsrat/Direktor) verkauft 5.970 Aktien für 2.1 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 356,70 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137886:S:2026-12-14:12252.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "SAMUELI HENRY (Aufsichtsrat/Direktor) verkauft 12.252 Aktien für 4.4 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 357,46 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137886:S:2026-12-14:5097.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "SAMUELI HENRY (Aufsichtsrat/Direktor) verkauft 5.097 Aktien für 1.8 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 359,16 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137886:S:2026-12-14:22250.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "SAMUELI HENRY (Aufsichtsrat/Direktor) verkauft 22.250 Aktien für 8.0 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 360,01 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137886:S:2026-12-14:68020.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "SAMUELI HENRY (Aufsichtsrat/Direktor) verkauft 68.020 Aktien für 24.6 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 361,16 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137886:S:2026-12-14:90693.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "SAMUELI HENRY (Aufsichtsrat/Direktor) verkauft 90.693 Aktien für 32.8 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 362,02 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137886:S:2026-12-14:31767.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "SAMUELI HENRY (Aufsichtsrat/Direktor) verkauft 31.767 Aktien für 11.5 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 362,95 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137886:S:2026-12-14:4926.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "SAMUELI HENRY (Aufsichtsrat/Direktor) verkauft 4.926 Aktien für 1.8 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 363,93 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137886:S:2026-12-14:15285.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "SAMUELI HENRY (Aufsichtsrat/Direktor) verkauft 15.285 Aktien für 5.6 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 365,18 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137882:S:2026-12-14:6773.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "SAMUELI HENRY (Aufsichtsrat/Direktor) verkauft 6.773 Aktien für 2.4 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 350,65 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137882:S:2026-12-14:5857.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "SAMUELI HENRY (Aufsichtsrat/Direktor) verkauft 5.857 Aktien für 2.1 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 351,58 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137882:S:2026-12-14:8347.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "SAMUELI HENRY (Aufsichtsrat/Direktor) verkauft 8.347 Aktien für 2.9 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 352,77 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137882:S:2026-12-14:12168.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "SAMUELI HENRY (Aufsichtsrat/Direktor) verkauft 12.168 Aktien für 4.3 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 353,60 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137882:S:2026-12-14:4609.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "SAMUELI HENRY (Aufsichtsrat/Direktor) verkauft 4.609 Aktien für 1.6 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 354,46 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137882:S:2026-12-14:2781.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "SAMUELI HENRY (Aufsichtsrat/Direktor) verkauft 2.781 Aktien für 1.0 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 360,14 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137882:S:2026-12-14:8661.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "SAMUELI HENRY (Aufsichtsrat/Direktor) verkauft 8.661 Aktien für 3.1 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 361,26 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137882:S:2026-12-14:9318.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "SAMUELI HENRY (Aufsichtsrat/Direktor) verkauft 9.318 Aktien für 3.4 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 362,12 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001225208-26-009701:S:2026-12-15:171000.0",
+    "type": "insider",
+    "sym": "CMCSA",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "Cavanagh Michael J (Aufsichtsrat/Direktor, Co-CEO) verkauft 171.000 Aktien für 4.4 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-15 zu 25,84 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1166691/000122520826009701/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0000909832-26-000193:S:2026-12-14:1201.69",
+    "type": "insider",
+    "sym": "COST",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "Barbre Tiffany Marie verkauft 1.202 Aktien für 1.2 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 1034,58 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000193/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0000909832-26-000191:S:2026-12-14:1981.709",
+    "type": "insider",
+    "sym": "COST",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "MILLERCHIP GARY (Executive Vice President) verkauft 1.982 Aktien für 2.1 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 1037,54 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000191/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0000909832-26-000189:S:2026-12-14:3833.0",
+    "type": "insider",
+    "sym": "COST",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "Riel Pierre (Executive Vice President) verkauft 3.833 Aktien für 4.0 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 1036,95 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000189/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001123292-26-001696:S:2026-12-14:5896226.0",
+    "type": "insider",
+    "sym": "GILD",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "GILEAD SCIENCES, INC. (Großaktionär (10 %)) verkauft 5.896.226 Aktien für 86.0 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 14,59 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/882095/000112329226001696/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001897970-26-000014:S:2026-12-15:5710.0",
+    "type": "insider",
+    "sym": "ISRG",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "Widman Fredrik (VP Corporate Controller) verkauft 5.710 Aktien für 2.4 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-15 zu 414,34 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1035267/000189797026000014/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001696841-26-000022:S:2026-12-14:16700.0",
+    "type": "insider",
+    "sym": "NVDA",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "Teter Timothy S. (EVP, General Counsel and Sec) verkauft 16.700 Aktien für 2.1 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 128,53 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001696841-26-000022:S:2026-12-14:9134.0",
+    "type": "insider",
+    "sym": "NVDA",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "Teter Timothy S. (EVP, General Counsel and Sec) verkauft 9.134 Aktien für 1.2 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 129,16 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137966:S:2026-12-14:19970.0",
+    "type": "insider",
+    "sym": "TSLA",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "Zhu Xiaotong (SVP) verkauft 19.970 Aktien für 7.3 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 363,70 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926137966/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001104659-26-137966:S:2026-12-14:13000.0",
+    "type": "insider",
+    "sym": "TSLA",
+    "time": "2026-12-16T12:00:00+00:00",
+    "title": "Zhu Xiaotong (SVP) verkauft 13.000 Aktien für 4.8 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-14 zu 366,15 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926137966/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038054:SPCX:S:2026-11-17",
+    "type": "congress",
+    "sym": "SPCX",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. William R. Timmons IV verkauft SPCX ($50,001 - $100,000), gehandelt am 2026-11-17",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038054.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:ACN:P:2026-11-20",
+    "type": "congress",
+    "sym": "ACN",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft ACN ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:AMD:P:2026-11-20",
+    "type": "congress",
+    "sym": "AMD",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft AMD ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:ALKT:S:2026-11-05",
+    "type": "congress",
+    "sym": "ALKT",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros verkauft ALKT ($1,001 - $15,000), gehandelt am 2026-11-05",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:APP:P:2026-11-20",
+    "type": "congress",
+    "sym": "APP",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft APP ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:AZTA:P:2026-12-01",
+    "type": "congress",
+    "sym": "AZTA",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft AZTA ($1,001 - $15,000), gehandelt am 2026-12-01",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:BNS:P:2026-12-01",
+    "type": "congress",
+    "sym": "BNS",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft BNS ($1,001 - $15,000), gehandelt am 2026-12-01",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:BE:P:2026-11-20",
+    "type": "congress",
+    "sym": "BE",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft BE ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:BOOT:P:2026-12-01",
+    "type": "congress",
+    "sym": "BOOT",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft BOOT ($1,001 - $15,000), gehandelt am 2026-12-01",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:KMX:P:2026-11-17",
+    "type": "congress",
+    "sym": "KMX",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft KMX ($1,001 - $15,000), gehandelt am 2026-11-17",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:CECO:S:2026-11-12",
+    "type": "congress",
+    "sym": "CECO",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros verkauft CECO ($15,001 - $50,000), gehandelt am 2026-11-12",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:CHGCF:P:2026-11-13",
+    "type": "congress",
+    "sym": "CHGCF",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft CHGCF ($1,001 - $15,000), gehandelt am 2026-11-13",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:COHR:P:2026-11-20",
+    "type": "congress",
+    "sym": "COHR",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft COHR ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:COIN:P:2026-11-20",
+    "type": "congress",
+    "sym": "COIN",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft COIN ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:CMCSA:P:2026-11-20",
+    "type": "congress",
+    "sym": "CMCSA",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft CMCSA ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:COMP:P:2026-12-01",
+    "type": "congress",
+    "sym": "COMP",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft COMP ($1,001 - $15,000), gehandelt am 2026-12-01",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:COST:P:2026-11-09",
+    "type": "congress",
+    "sym": "COST",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft COST ($1,001 - $15,000), gehandelt am 2026-11-09",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:CRWD:P:2026-11-20",
+    "type": "congress",
+    "sym": "CRWD",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft CRWD ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:CYTK:P:2026-12-01",
+    "type": "congress",
+    "sym": "CYTK",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft CYTK ($1,001 - $15,000), gehandelt am 2026-12-01",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:DELL:P:2026-11-20",
+    "type": "congress",
+    "sym": "DELL",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft DELL ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:DB:P:2026-11-17",
+    "type": "congress",
+    "sym": "DB",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft DB ($1,001 - $15,000), gehandelt am 2026-11-17",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:EIX:P:2026-11-20",
+    "type": "congress",
+    "sym": "EIX",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft EIX ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:ENPH:S:2026-11-12",
+    "type": "congress",
+    "sym": "ENPH",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros verkauft ENPH ($1,001 - $15,000), gehandelt am 2026-11-12",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:FDS:P:2026-11-20",
+    "type": "congress",
+    "sym": "FDS",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft FDS ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:FIS:S:2026-11-20",
+    "type": "congress",
+    "sym": "FIS",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros verkauft FIS ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:FOXA:S:2026-11-20",
+    "type": "congress",
+    "sym": "FOXA",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros verkauft FOXA ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:GIS:P:2026-11-20",
+    "type": "congress",
+    "sym": "GIS",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft GIS ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:PODD:S:2026-11-20",
+    "type": "congress",
+    "sym": "PODD",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros verkauft PODD ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:IBM:S:2026-11-20",
+    "type": "congress",
+    "sym": "IBM",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros verkauft IBM ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:IP:P:2026-11-20",
+    "type": "congress",
+    "sym": "IP",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft IP ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:KLAC:P:2026-11-20",
+    "type": "congress",
+    "sym": "KLAC",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft KLAC ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:FINMF:S:2026-11-27",
+    "type": "congress",
+    "sym": "FINMF",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros verkauft FINMF ($1,001 - $15,000), gehandelt am 2026-11-27",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:LITE:S:2026-11-20",
+    "type": "congress",
+    "sym": "LITE",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros verkauft LITE ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:MRVL:S:2026-11-20",
+    "type": "congress",
+    "sym": "MRVL",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros verkauft MRVL ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:MRNA:S:2026-11-20",
+    "type": "congress",
+    "sym": "MRNA",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros verkauft MRNA ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:MOS:P:2026-11-20",
+    "type": "congress",
+    "sym": "MOS",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft MOS ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:MRAAF:S:2026-11-13",
+    "type": "congress",
+    "sym": "MRAAF",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros verkauft MRAAF ($1,001 - $15,000), gehandelt am 2026-11-13",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:NHI:P:2026-11-12",
+    "type": "congress",
+    "sym": "NHI",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft NHI ($1,001 - $15,000), gehandelt am 2026-11-12",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:NEO:P:2026-11-12",
+    "type": "congress",
+    "sym": "NEO",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft NEO ($1,001 - $15,000), gehandelt am 2026-11-12",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:NWS:S:2026-11-20",
+    "type": "congress",
+    "sym": "NWS",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros verkauft NWS ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:NVS:P:2026-11-23",
+    "type": "congress",
+    "sym": "NVS",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft NVS ($1,001 - $15,000), gehandelt am 2026-11-23",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:OKTA:P:2026-11-20",
+    "type": "congress",
+    "sym": "OKTA",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft OKTA ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:PBT:P:2026-11-23",
+    "type": "congress",
+    "sym": "PBT",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft PBT ($1,001 - $15,000), gehandelt am 2026-11-23",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:HOOD:S:2026-11-20",
+    "type": "congress",
+    "sym": "HOOD",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros verkauft HOOD ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:SHAK:P:2026-12-01",
+    "type": "congress",
+    "sym": "SHAK",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft SHAK ($1,001 - $15,000), gehandelt am 2026-12-01",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:SKYD:P:2026-11-20",
+    "type": "congress",
+    "sym": "SKYD",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft SKYD ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:TTWO:P:2026-11-20",
+    "type": "congress",
+    "sym": "TTWO",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft TTWO ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:TSLA:P:2026-11-20",
+    "type": "congress",
+    "sym": "TSLA",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft TSLA ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:COO:P:2026-11-17",
+    "type": "congress",
+    "sym": "COO",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft COO ($15,001 - $50,000), gehandelt am 2026-11-17",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:DSGX:P:2026-12-01",
+    "type": "congress",
+    "sym": "DSGX",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft DSGX ($1,001 - $15,000), gehandelt am 2026-12-01",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:DSGX:P:2026-11-12",
+    "type": "congress",
+    "sym": "DSGX",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft DSGX ($1,001 - $15,000), gehandelt am 2026-11-12",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:UFPI:P:2026-12-01",
+    "type": "congress",
+    "sym": "UFPI",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft UFPI ($1,001 - $15,000), gehandelt am 2026-12-01",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:UTZ:S:2026-11-23",
+    "type": "congress",
+    "sym": "UTZ",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros verkauft UTZ ($15,001 - $50,000), gehandelt am 2026-11-23",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:WDC:P:2026-11-20",
+    "type": "congress",
+    "sym": "WDC",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft WDC ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:WDAY:S:2026-11-20",
+    "type": "congress",
+    "sym": "WDAY",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros verkauft WDAY ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:WUXIF:P:2026-11-13",
+    "type": "congress",
+    "sym": "WUXIF",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft WUXIF ($1,001 - $15,000), gehandelt am 2026-11-13",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038026:YETI:P:2026-11-12",
+    "type": "congress",
+    "sym": "YETI",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Gilbert Cisneros kauft YETI ($1,001 - $15,000), gehandelt am 2026-11-12",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037978:CBZ:S:2026-11-03",
+    "type": "congress",
+    "sym": "CBZ",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Josh Gottheimer verkauft CBZ ($1,001 - $15,000), gehandelt am 2026-11-03",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037978:MSFT:P:2026-11-11",
+    "type": "congress",
+    "sym": "MSFT",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Josh Gottheimer kauft MSFT ($50,001 - $100,000), gehandelt am 2026-11-11",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037978:MSFT:S:2026-11-11",
+    "type": "congress",
+    "sym": "MSFT",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Josh Gottheimer verkauft MSFT ($250,001 - $500,000), gehandelt am 2026-11-11",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037978:UTZ:S:2026-11-23",
+    "type": "congress",
+    "sym": "UTZ",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "Hon. Josh Gottheimer verkauft UTZ ($1,001 - $15,000), gehandelt am 2026-11-23",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0000002488-26-000225:S:2026-12-11:7500.0",
+    "type": "insider",
+    "sym": "AMD",
+    "time": "2026-12-15T12:00:00+00:00",
+    "title": "GRASBY PAUL DARREN (EVP & CSO) verkauft 7.500 Aktien für 3.2 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-11 zu 422,79 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000225/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037936:C:S:2026-11-30",
+    "type": "congress",
+    "sym": "C",
+    "time": "2026-12-14T12:00:00+00:00",
+    "title": "Hon. Jonathan Jackson verkauft C ($1,001 - $15,000), gehandelt am 2026-11-30",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037936:DDOG:S:2026-11-17",
+    "type": "congress",
+    "sym": "DDOG",
+    "time": "2026-12-14T12:00:00+00:00",
+    "title": "Hon. Jonathan Jackson verkauft DDOG ($15,001 - $50,000), gehandelt am 2026-11-17",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037936:ELF:P:2026-11-30",
+    "type": "congress",
+    "sym": "ELF",
+    "time": "2026-12-14T12:00:00+00:00",
+    "title": "Hon. Jonathan Jackson kauft ELF ($1,001 - $15,000), gehandelt am 2026-11-30",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037936:GH:S:2026-11-17",
+    "type": "congress",
+    "sym": "GH",
+    "time": "2026-12-14T12:00:00+00:00",
+    "title": "Hon. Jonathan Jackson verkauft GH ($15,001 - $50,000), gehandelt am 2026-11-17",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037936:PANW:P:2026-11-17",
+    "type": "congress",
+    "sym": "PANW",
+    "time": "2026-12-14T12:00:00+00:00",
+    "title": "Hon. Jonathan Jackson kauft PANW ($50,001 - $100,000), gehandelt am 2026-11-17",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037936:PANW:P:2026-11-19",
+    "type": "congress",
+    "sym": "PANW",
+    "time": "2026-12-14T12:00:00+00:00",
+    "title": "Hon. Jonathan Jackson kauft PANW ($15,001 - $50,000), gehandelt am 2026-11-19",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037936:WMB:S:2026-11-30",
+    "type": "congress",
+    "sym": "WMB",
+    "time": "2026-12-14T12:00:00+00:00",
+    "title": "Hon. Jonathan Jackson verkauft WMB ($1,001 - $15,000), gehandelt am 2026-11-30",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001205247-26-000012:S:2026-12-09:10200.0",
+    "type": "insider",
+    "sym": "GE",
+    "time": "2026-12-11T12:00:00+00:00",
+    "title": "CULP H LAWRENCE JR (Aufsichtsrat/Direktor, Chairman and CEO) verkauft 10.200 Aktien für 3.5 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-09 zu 345,03 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/40545/000120524726000012/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038015:T:S:2026-12-09",
+    "type": "congress",
+    "sym": "T",
+    "time": "2026-12-10T12:00:00+00:00",
+    "title": "Hon. David J. Taylor verkauft T ($1,001 - $15,000), gehandelt am 2026-12-09",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038015:JPM:P:2026-12-09",
+    "type": "congress",
+    "sym": "JPM",
+    "time": "2026-12-10T12:00:00+00:00",
+    "title": "Hon. David J. Taylor kauft JPM ($1,001 - $15,000), gehandelt am 2026-12-09",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001620564-26-000012:S:2026-12-08:37796.0",
+    "type": "insider",
+    "sym": "ABT",
+    "time": "2026-12-10T12:00:00+00:00",
+    "title": "Salvadori Daniel Gesua Sive (EVP AND GROUP PRESIDENT) verkauft 37.796 Aktien für 4.1 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-08 zu 108,43 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1800/000162056426000012/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001193125-26-493147:S:2026-12-09:10639.0",
+    "type": "insider",
+    "sym": "SO",
+    "time": "2026-12-10T12:00:00+00:00",
+    "title": "Anderson Bryan D (EVP) verkauft 10.639 Aktien für 1.0 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-09 zu 95,16 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/92122/000119312526493147/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001288709-26-000025:S:2026-12-08:21224.0",
+    "type": "insider",
+    "sym": "TGT",
+    "time": "2026-12-10T12:00:00+00:00",
+    "title": "Cornell Brian C (Aufsichtsrat/Direktor, Executive Officer) verkauft 21.224 Aktien für 3.7 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-08 zu 174,25 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/27419/000128870926000025/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001288709-26-000025:S:2026-12-08:8776.0",
+    "type": "insider",
+    "sym": "TGT",
+    "time": "2026-12-10T12:00:00+00:00",
+    "title": "Cornell Brian C (Aufsichtsrat/Direktor, Executive Officer) verkauft 8.776 Aktien für 1.5 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-08 zu 175,37 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/27419/000128870926000025/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001288709-26-000025:S:2026-12-08:7500.0",
+    "type": "insider",
+    "sym": "TGT",
+    "time": "2026-12-10T12:00:00+00:00",
+    "title": "Cornell Brian C (Aufsichtsrat/Direktor, Executive Officer) verkauft 7.500 Aktien für 1.3 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-08 zu 175,94 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/27419/000128870926000025/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001108524-26-000264:S:2026-12-08:19650.0",
+    "type": "insider",
+    "sym": "CRM",
+    "time": "2026-12-09T12:00:00+00:00",
+    "title": "Harris Parker (Aufsichtsrat/Direktor, Co-Founder) verkauft 19.650 Aktien für 3.6 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-08 zu 181,33 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000264/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001108524-26-000264:S:2026-12-08:34585.0",
+    "type": "insider",
+    "sym": "CRM",
+    "time": "2026-12-09T12:00:00+00:00",
+    "title": "Harris Parker (Aufsichtsrat/Direktor, Co-Founder) verkauft 34.585 Aktien für 6.3 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-08 zu 182,35 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000264/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001108524-26-000264:S:2026-12-08:63669.0",
+    "type": "insider",
+    "sym": "CRM",
+    "time": "2026-12-09T12:00:00+00:00",
+    "title": "Harris Parker (Aufsichtsrat/Direktor, Co-Founder) verkauft 63.669 Aktien für 11.7 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-08 zu 183,23 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000264/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001108524-26-000264:S:2026-12-08:13092.0",
+    "type": "insider",
+    "sym": "CRM",
+    "time": "2026-12-09T12:00:00+00:00",
+    "title": "Harris Parker (Aufsichtsrat/Direktor, Co-Founder) verkauft 13.092 Aktien für 2.4 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-08 zu 183,92 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000264/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001216055-26-000016:S:2026-12-07:1591.0",
+    "type": "insider",
+    "sym": "TMO",
+    "time": "2026-12-09T12:00:00+00:00",
+    "title": "CASPER MARC N (Aufsichtsrat/Direktor, Chairman & CEO) verkauft 1.591 Aktien für 1.1 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-07 zu 707,29 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/97745/000121605526000016/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001216055-26-000016:S:2026-12-07:1988.0",
+    "type": "insider",
+    "sym": "TMO",
+    "time": "2026-12-09T12:00:00+00:00",
+    "title": "CASPER MARC N (Aufsichtsrat/Direktor, Chairman & CEO) verkauft 1.988 Aktien für 1.4 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-07 zu 708,40 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/97745/000121605526000016/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001216055-26-000016:S:2026-12-07:2476.0",
+    "type": "insider",
+    "sym": "TMO",
+    "time": "2026-12-09T12:00:00+00:00",
+    "title": "CASPER MARC N (Aufsichtsrat/Direktor, Chairman & CEO) verkauft 2.476 Aktien für 1.8 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-07 zu 709,40 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/97745/000121605526000016/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001216055-26-000016:S:2026-12-07:1445.0",
+    "type": "insider",
+    "sym": "TMO",
+    "time": "2026-12-09T12:00:00+00:00",
+    "title": "CASPER MARC N (Aufsichtsrat/Direktor, Chairman & CEO) verkauft 1.445 Aktien für 1.0 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-07 zu 710,37 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/97745/000121605526000016/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037974:AMZN:P:2026-11-20",
+    "type": "congress",
+    "sym": "AMZN",
+    "time": "2026-12-08T12:00:00+00:00",
+    "title": "Hon. John J Mr McGuire III kauft AMZN ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037974:AVGO:P:2026-11-12",
+    "type": "congress",
+    "sym": "AVGO",
+    "time": "2026-12-08T12:00:00+00:00",
+    "title": "Hon. John J Mr McGuire III kauft AVGO ($1,001 - $15,000), gehandelt am 2026-11-12",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037974:MU:P:2026-11-12",
+    "type": "congress",
+    "sym": "MU",
+    "time": "2026-12-08T12:00:00+00:00",
+    "title": "Hon. John J Mr McGuire III kauft MU ($1,001 - $15,000), gehandelt am 2026-11-12",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037974:MSFT:P:2026-11-20",
+    "type": "congress",
+    "sym": "MSFT",
+    "time": "2026-12-08T12:00:00+00:00",
+    "title": "Hon. John J Mr McGuire III kauft MSFT ($1,001 - $15,000), gehandelt am 2026-11-20",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037940:MMM:P:2026-11-05",
+    "type": "congress",
+    "sym": "MMM",
+    "time": "2026-12-08T12:00:00+00:00",
+    "title": "Hon. Maria Elvira Salazar kauft MMM ($1,001 - $15,000), gehandelt am 2026-11-05",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037940:AMZN:P:2026-11-05",
+    "type": "congress",
+    "sym": "AMZN",
+    "time": "2026-12-08T12:00:00+00:00",
+    "title": "Hon. Maria Elvira Salazar kauft AMZN ($1,001 - $15,000), gehandelt am 2026-11-05",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037940:AAPL:P:2026-11-05",
+    "type": "congress",
+    "sym": "AAPL",
+    "time": "2026-12-08T12:00:00+00:00",
+    "title": "Hon. Maria Elvira Salazar kauft AAPL ($1,001 - $15,000), gehandelt am 2026-11-05",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037940:BEP:P:2026-11-30",
+    "type": "congress",
+    "sym": "BEP",
+    "time": "2026-12-08T12:00:00+00:00",
+    "title": "Hon. Maria Elvira Salazar kauft BEP ($1,001 - $15,000), gehandelt am 2026-11-30",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037940:GEHC:P:2026-11-05",
+    "type": "congress",
+    "sym": "GEHC",
+    "time": "2026-12-08T12:00:00+00:00",
+    "title": "Hon. Maria Elvira Salazar kauft GEHC ($1,001 - $15,000), gehandelt am 2026-11-05",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037940:MRVL:P:2026-11-11",
+    "type": "congress",
+    "sym": "MRVL",
+    "time": "2026-12-08T12:00:00+00:00",
+    "title": "Hon. Maria Elvira Salazar kauft MRVL ($1,001 - $15,000), gehandelt am 2026-11-11",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037940:META:P:2026-11-05",
+    "type": "congress",
+    "sym": "META",
+    "time": "2026-12-08T12:00:00+00:00",
+    "title": "Hon. Maria Elvira Salazar kauft META ($1,001 - $15,000), gehandelt am 2026-11-05",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037940:META:P:2026-11-30",
+    "type": "congress",
+    "sym": "META",
+    "time": "2026-12-08T12:00:00+00:00",
+    "title": "Hon. Maria Elvira Salazar kauft META ($1,001 - $15,000), gehandelt am 2026-11-30",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037940:MSFT:P:2026-11-05",
+    "type": "congress",
+    "sym": "MSFT",
+    "time": "2026-12-08T12:00:00+00:00",
+    "title": "Hon. Maria Elvira Salazar kauft MSFT ($1,001 - $15,000), gehandelt am 2026-11-05",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037940:NVDA:P:2026-11-10",
+    "type": "congress",
+    "sym": "NVDA",
+    "time": "2026-12-08T12:00:00+00:00",
+    "title": "Hon. Maria Elvira Salazar kauft NVDA ($1,001 - $15,000), gehandelt am 2026-11-10",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037940:NVDA:P:2026-11-30",
+    "type": "congress",
+    "sym": "NVDA",
+    "time": "2026-12-08T12:00:00+00:00",
+    "title": "Hon. Maria Elvira Salazar kauft NVDA ($1,001 - $15,000), gehandelt am 2026-11-30",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037940:PFE:P:2026-11-05",
+    "type": "congress",
+    "sym": "PFE",
+    "time": "2026-12-08T12:00:00+00:00",
+    "title": "Hon. Maria Elvira Salazar kauft PFE ($1,001 - $15,000), gehandelt am 2026-11-05",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037940:GWW:P:2026-11-05",
+    "type": "congress",
+    "sym": "GWW",
+    "time": "2026-12-08T12:00:00+00:00",
+    "title": "Hon. Maria Elvira Salazar kauft GWW ($1,001 - $15,000), gehandelt am 2026-11-05",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0000070858-26-000625:P:2026-12-07:1000.0",
+    "type": "insider",
+    "sym": "BAC",
+    "time": "2026-12-08T12:00:00+00:00",
+    "title": "BANK OF AMERICA CORP /DE/ (Großaktionär (10 %)) kauft 1.000 Aktien für 22 Tsd. $",
+    "detail": "Form 4 · gehandelt am 2026-12-07 zu 22,17 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000625/",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0000070858-26-000624:P:2026-07-12:1000.0",
+    "type": "insider",
+    "sym": "BAC",
+    "time": "2026-12-08T12:00:00+00:00",
+    "title": "BANK OF AMERICA CORP /DE/ (Großaktionär (10 %)) kauft 1.000 Aktien für 22 Tsd. $",
+    "detail": "Form 4 · gehandelt am 2026-07-12 zu 22,17 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000624/",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001193125-26-491019:S:2026-12-07:10876.0",
+    "type": "insider",
+    "sym": "CB",
+    "time": "2026-12-08T12:00:00+00:00",
+    "title": "Wayland Joseph F (Executive Vice President and*) verkauft 10.876 Aktien für 4.1 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-07 zu 379,65 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/896159/000119312526491019/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001193125-26-491019:S:2026-12-07:3818.0",
+    "type": "insider",
+    "sym": "CB",
+    "time": "2026-12-08T12:00:00+00:00",
+    "title": "Wayland Joseph F (Executive Vice President and*) verkauft 3.818 Aktien für 1.5 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-07 zu 380,06 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/896159/000119312526491019/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037987:SPGI:P:2026-11-02",
+    "type": "congress",
+    "sym": "SPGI",
+    "time": "2026-12-07T12:00:00+00:00",
+    "title": "Hon. Carol Devine Miller kauft SPGI ($15,001 - $50,000), gehandelt am 2026-11-02",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037942:TBLA:S:2026-11-16",
+    "type": "congress",
+    "sym": "TBLA",
+    "time": "2026-12-07T12:00:00+00:00",
+    "title": "Hon. Daniel Goldman verkauft TBLA ($1,001 - $15,000), gehandelt am 2026-11-16",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0000097745-26-000186:S:2026-12-03:3974.0",
+    "type": "insider",
+    "sym": "TMO",
+    "time": "2026-12-07T12:00:00+00:00",
+    "title": "CASPER MARC N (Aufsichtsrat/Direktor, Chairman & CEO) verkauft 3.974 Aktien für 2.8 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-03 zu 695,51 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000186/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0000097745-26-000186:S:2026-12-04:1562.0",
+    "type": "insider",
+    "sym": "TMO",
+    "time": "2026-12-07T12:00:00+00:00",
+    "title": "CASPER MARC N (Aufsichtsrat/Direktor, Chairman & CEO) verkauft 1.562 Aktien für 1.1 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-04 zu 701,05 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000186/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0000097745-26-000186:S:2026-12-04:1853.0",
+    "type": "insider",
+    "sym": "TMO",
+    "time": "2026-12-07T12:00:00+00:00",
+    "title": "CASPER MARC N (Aufsichtsrat/Direktor, Chairman & CEO) verkauft 1.853 Aktien für 1.3 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-04 zu 701,95 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000186/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0000097745-26-000186:S:2026-12-04:1767.0",
+    "type": "insider",
+    "sym": "TMO",
+    "time": "2026-12-07T12:00:00+00:00",
+    "title": "CASPER MARC N (Aufsichtsrat/Direktor, Chairman & CEO) verkauft 1.767 Aktien für 1.2 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-04 zu 704,10 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000186/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037961:MCD:S:2026-11-12",
+    "type": "congress",
+    "sym": "MCD",
+    "time": "2026-12-04T12:00:00+00:00",
+    "title": "Hon. Mike Kelly verkauft MCD ($1,001 - $15,000), gehandelt am 2026-11-12",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037960:PG:P:2026-11-16",
+    "type": "congress",
+    "sym": "PG",
+    "time": "2026-12-04T12:00:00+00:00",
+    "title": "Hon. Lloyd Doggett kauft PG ($1,001 - $15,000), gehandelt am 2026-11-16",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20035057:PNFP:S:2026-10-29",
+    "type": "congress",
+    "sym": "PNFP",
+    "time": "2026-12-04T12:00:00+00:00",
+    "title": "Hon. Greg Steube verkauft PNFP ($15,001 - $50,000), gehandelt am 2026-10-29",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
     "id": "etrade:2026-12-03T16:08:15+00:00:ERÖFFNEN:SNOW",
     "type": "trade",
     "sym": "SNOW",
@@ -58,6 +1726,101 @@
     "detail": "S&P 500 unter 50-Tage-Linie; VIX 19.4: ruhig",
     "tone": -1,
     "seen": "2026-12-03T16:03:02+00:00"
+  },
+  {
+    "id": "congress:20037952:CVS:S:2026-11-09",
+    "type": "congress",
+    "sym": "CVS",
+    "time": "2026-12-03T12:00:00+00:00",
+    "title": "Hon. Harriet Hageman verkauft CVS ($1,001 - $15,000), gehandelt am 2026-11-09",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037952:LLY:P:2026-11-17",
+    "type": "congress",
+    "sym": "LLY",
+    "time": "2026-12-03T12:00:00+00:00",
+    "title": "Hon. Harriet Hageman kauft LLY ($1,001 - $15,000), gehandelt am 2026-11-17",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037952:MRVL:S:2026-11-17",
+    "type": "congress",
+    "sym": "MRVL",
+    "time": "2026-12-03T12:00:00+00:00",
+    "title": "Hon. Harriet Hageman verkauft MRVL ($1,001 - $15,000), gehandelt am 2026-11-17",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20037952:PEP:P:2026-11-09",
+    "type": "congress",
+    "sym": "PEP",
+    "time": "2026-12-03T12:00:00+00:00",
+    "title": "Hon. Harriet Hageman kauft PEP ($15,001 - $50,000), gehandelt am 2026-11-09",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0000070858-26-000612:P:2026-12-01:4091.0",
+    "type": "insider",
+    "sym": "BAC",
+    "time": "2026-12-03T12:00:00+00:00",
+    "title": "BANK OF AMERICA CORP /DE/ (Großaktionär (10 %)) kauft 4.091 Aktien für 35 Tsd. $",
+    "detail": "Form 4 · gehandelt am 2026-12-01 zu 8,65 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000612/",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0000070858-26-000612:P:2026-12-01:500.0",
+    "type": "insider",
+    "sym": "BAC",
+    "time": "2026-12-03T12:00:00+00:00",
+    "title": "BANK OF AMERICA CORP /DE/ (Großaktionär (10 %)) kauft 500 Aktien für 4 Tsd. $",
+    "detail": "Form 4 · gehandelt am 2026-12-01 zu 8,65 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000612/",
+    "tone": 1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001824159-26-000023:S:2026-12-01:115320.0",
+    "type": "insider",
+    "sym": "PLTR",
+    "time": "2026-12-03T12:00:00+00:00",
+    "title": "Sankar Shyam (See Remarks) verkauft 115.320 Aktien für 20.2 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-01 zu 175,02 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000023/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001216055-26-000014:S:2026-12-02:1863.0",
+    "type": "insider",
+    "sym": "TMO",
+    "time": "2026-12-03T12:00:00+00:00",
+    "title": "CASPER MARC N (Aufsichtsrat/Direktor, Chairman & CEO) verkauft 1.863 Aktien für 1.3 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-02 zu 703,53 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/97745/000121605526000014/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001216055-26-000014:S:2026-12-02:1520.0",
+    "type": "insider",
+    "sym": "TMO",
+    "time": "2026-12-03T12:00:00+00:00",
+    "title": "CASPER MARC N (Aufsichtsrat/Direktor, Chairman & CEO) verkauft 1.520 Aktien für 1.1 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-02 zu 704,62 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/97745/000121605526000014/",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
   },
   {
     "id": "insider:0001310204-26-000035:S:2026-12-01:91303.0",
@@ -124,6 +1887,16 @@
     "link": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000163/",
     "tone": -1,
     "seen": "2026-12-03T16:03:02+00:00"
+  },
+  {
+    "id": "congress:20035601:KO:S:2026-11-23",
+    "type": "congress",
+    "sym": "KO",
+    "time": "2026-12-02T12:00:00+00:00",
+    "title": "Hon. Debbie Dingell verkauft KO ($15,001 - $50,000), gehandelt am 2026-11-23",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf",
+    "tone": -1,
+    "seen": "2026-12-17T18:36:59+00:00"
   },
   {
     "id": "congress:20035340:ACN:S:2026-11-06",
@@ -17322,2318 +19095,5 @@
     "sym": "VST",
     "summary": "Key TakeawaysVistra (VST:NYSE) stock is down 16% in the past month, as Texas elected a governor who wants to pause new data centers, and AI-power stocks like GE Vernova (GEV:NYSE) sold off. Its Nov.",
     "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "JPMorgan Sees 15% Upside in Home Depot. Here’s How It Gets to $390",
-    "time": "2026-11-19T07:12:14+00:00",
-    "link": "https://www.tikr.com/blog/jpmorgan-home-depot-price-target-390?ref=yahoofinance&tlnk=yf-261119-58g9h452&.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "analyst"
-    ],
-    "id": "news:HD:rss:c0f1a860-bdce-3fa0-8d1f-0651eff26368",
-    "type": "news",
-    "sym": "HD",
-    "summary": "Key TakeawaysJPMorgan cut its Home Depot (HD:NYSE) price target to $390 from $400 after the Q3 report and kept its Overweight rating, a target 15% above the current price. To reach $390, Home Depot needs to earn analysts’ fiscal 2028 estimate of $17.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Twist Bioscience (TWST) Posted Higher Revenue And A Narrower Loss, Is It Still 31% Undervalued?",
-    "time": "2026-11-19T07:09:53+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/twist-bioscience-twst-posted-higher-070953886.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:TWST:rss:048b30e9-b226-3a10-91c7-340324d7495e",
-    "type": "news",
-    "sym": "TWST",
-    "summary": "Fresh fourth quarter and full year results have put Twist Bioscience (TWST) back in focus, as the synthetic DNA specialist reported higher sales and a smaller quarterly net loss compared with the prior year period. Recent trading tells a mixed story. The 1-day share price return of 3.88% after the e",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Novartis sees 5% yearly sales growth to 2031, margin back to 40% by 2029",
-    "time": "2026-11-19T07:02:33+00:00",
-    "link": "https://finance.yahoo.com/healthcare/articles/novartis-sees-5-yearly-sales-070233765.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:NVS:rss:309b58f0-f2a1-30e9-8b76-72343a0fad8d",
-    "type": "news",
-    "sym": "NVS",
-    "summary": "Investing.com -- Novartis (SIX:NOVN) on Thursday forecast sales growth of 5% a year at constant currencies through 2031 and said its core operating margin was on track to return to 40% or more by 2029, as generic competition to its heart drug Entresto weighs on profit.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "DISCO Pharmaceuticals Announces Strategic Collaboration with AbbVie to Advance Next-Generation AND-Gated Bispecific Therapeutics for Solid Tumors",
-    "time": "2026-11-19T07:00:00+00:00",
-    "link": "https://finance.yahoo.com/healthcare/articles/disco-pharmaceuticals-announces-strategic-collaboration-070000264.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:ABBV:rss:2a8c40e5-5fec-354a-99ee-79c2fe1c35f0",
-    "type": "news",
-    "sym": "ABBV",
-    "summary": "The collaboration leverages DISCO’s proprietary DISCOtech® surfaceome mapping platform and AND-gated bispecific discovery approach together with AbbVie’s global oncology research and development expertise to identify and potentially advance highly selective AND-gated bispecific therapeutics. Upon su",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Tempus AI: 3 Key Takeaways for Long-Term Investors",
-    "time": "2026-11-19T06:55:01+00:00",
-    "link": "https://www.fool.com/earnings/takeaways/2026/11/19/tempus-ai-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:TEM:rss:1bb83246-c9fe-3e00-afa7-46038a7331ea",
-    "type": "news",
-    "sym": "TEM",
-    "summary": "Positive adjusted EBITDA signals the diagnostic platform has crossed a profitability threshold where test volume growth flows directly to earnings.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Sony shares rise as Playstation dominates GTA VI sales",
-    "time": "2026-11-19T06:37:34+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/sony-shares-rise-playstation-dominates-063734369.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:SNEJF:rss:20e45758-92b3-3860-8fec-21c7858d4981",
-    "type": "news",
-    "sym": "SNEJF",
-    "summary": "Investing.com-- Sony Corp (TYO:6758) shares rose on Thursday as data showed Playstation covered roughly three quarters of Grand Theft Auto VI sales, the long-awaited open-world crime videogame from Take-Two Interactive (NASDAQ:TTWO).",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "How Does Ciena (CIEN) Change The Optical Networking Race With 800 Gb/s?",
-    "time": "2026-11-19T06:15:30+00:00",
-    "link": "https://finance.yahoo.com/technology/articles/does-ciena-cien-change-optical-061530843.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "analyst"
-    ],
-    "id": "news:CIEN:rss:a16e7163-bf7e-37cc-9e56-96b12e9d4ffb",
-    "type": "news",
-    "sym": "CIEN",
-    "summary": "Ciena (NYSE:CIEN) and research network Internet2 set a new record for 800 Gb/s terrestrial optical transmission over 2,104 kilometers. The trial used Ciena’s WaveLogic 6 Nano coherent pluggable technology to send 800 Gb/s over Internet2’s production network infrastructure. Internet2 expects to apply",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Comcast (CMCSA) Targets Faster Gaming And West Virginia Fiber Reach",
-    "time": "2026-11-19T06:15:27+00:00",
-    "link": "https://finance.yahoo.com/technology/articles/comcast-cmcsa-targets-faster-gaming-061527137.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "analyst"
-    ],
-    "id": "news:CMCSA:rss:173c227c-5332-3b86-beb2-5ba1d7624279",
-    "type": "news",
-    "sym": "CMCSA",
-    "summary": "Comcast (NasdaqGS:CMCSA) partnered with edge cloud provider Fastly to upgrade its broadband network for lower latency gaming experiences. The collaboration focuses on routing gaming traffic more efficiently across Comcast's infrastructure to reduce lag for customers on its network. Comcast is extend",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "What Is Ford Motor (F) Signaling With Its New U.S. EV Battery Cells?",
-    "time": "2026-11-19T06:14:50+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/ford-motor-f-signaling-u-061450139.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:F:rss:eb68b901-517d-36f7-a724-225b2c56a58b",
-    "type": "news",
-    "sym": "F",
-    "summary": "Ford Motor (NYSE:F) has started producing lithium iron phosphate EV battery cells in the U.S. using CATL technology. The new cells are intended to supply Ford's upcoming electric models, including the Fathom pickup, with lower-cost batteries. Domestic output of CATL based cells marks a shift toward ",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Progress Software (PRGS) Stock Looks About Right at This Price",
-    "time": "2026-11-19T06:14:29+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/progress-software-prgs-stock-looks-061429086.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:PRGS:rss:f51baabd-5a8b-3133-9834-9ccc58bbfa3e",
-    "type": "news",
-    "sym": "PRGS",
-    "summary": "Progress Software has seen its share price move in different directions across time frames, which naturally raises a question for you as an investor. Is the current US$42.77 price tag adequately backed by the earnings power of the business, or has sentiment moved ahead of what the income statement s",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Is CF Industries Holdings (CF) A Bargain After Cost Pressures Clouded Its Valuation?",
-    "time": "2026-11-19T06:09:56+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/cf-industries-holdings-cf-bargain-060956641.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:CF:rss:4c0cd391-1f13-31e6-adf6-ede02e004779",
-    "type": "news",
-    "sym": "CF",
-    "summary": "CF Industries Holdings (CF) has traders focused on its latest quarterly cost picture, where cheaper natural gas was offset by higher purchased product, freight, distribution, and maintenance expenses that reshaped the company’s margin profile. CF Industries Holdings has seen momentum cool in recent ",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Novartis projects +5% cc¹ sales CAGR through 2031 and sustained mid-single-digit growth over the long term",
-    "time": "2026-11-19T06:00:00+00:00",
-    "link": "https://finance.yahoo.com/healthcare/articles/novartis-projects-5-cc-sales-060000285.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings",
-      "analyst"
-    ],
-    "id": "news:NVS:rss:fc314751-6b93-3637-ac8f-b7f0d01529dd",
-    "type": "news",
-    "sym": "NVS",
-    "summary": "Ad hoc announcement pursuant to Art. 53 LR Net sales expected to grow at a +5% cc¹ CAGR from 2026 to 2031; core operating income margin¹ on track to return to 40%+ by 2029 Peak sales guidance upgraded for Kesimpta, Scemblix and Leqvio, building on the recent upgrade for Rhapsido/remibrutinib; nine i",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Elon Musk Doubles Down On Autonomy: Tesla Plans Wheel-Less, Pedal-Less Model Y To Sit Alongside Two-Seat Cybercab",
-    "time": "2026-11-19T05:39:05+00:00",
-    "link": "https://finance.yahoo.com/technology/articles/elon-musk-doubles-down-autonomy-053905404.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "people"
-    ],
-    "id": "news:TSLA:rss:9bbead56-236d-313b-a900-071d9f0b1444",
-    "type": "news",
-    "sym": "TSLA",
-    "summary": "Tesla Inc. (NASDAQ:TSLA) CEO Elon Musk doubled down on his vision for autonomous vehicles on Wednesday, saying the automaker will release the Model Y without a steering wheel and pedals in the future. Model Y Without Traditional Vehicle Controls? During his appearance at the Dealbook Summit, Musk wa",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Gold, Silver and Crude Slide Hard as Volatility Jumps on the Week",
-    "time": "2026-11-19T05:26:00+00:00",
-    "link": "https://finance.yahoo.com/markets/commodities/articles/gold-silver-crude-slide-hard-052600245.html?.tsrc=rss",
-    "tone": 1,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:CSCO:rss:d3d94ff4-da27-330f-b582-34e5df3094cd",
-    "type": "news",
-    "sym": "CSCO",
-    "summary": "Stock Preachers News Commentary - Major indices were mixed as of midday Wednesday, with the Dow down sharply and the Nasdaq Composite little changed to higher on the day even as all four benchmarks remain lower on the week. Gold, silver and crude oil all fell sharply on the day and the week, while t",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Goldman Sachs (GS) Leads $280 Million Finance Software Bet Through Alternatives",
-    "time": "2026-11-19T05:17:51+00:00",
-    "link": "https://finance.yahoo.com/technology/articles/goldman-sachs-gs-leads-280-051751187.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "deal"
-    ],
-    "id": "news:GS:rss:e5311533-70ed-33e0-bbf7-08f38049876b",
-    "type": "news",
-    "sym": "GS",
-    "summary": "Goldman Sachs Group (NYSE:GS) led a US$280m funding round for Payhawk to expand its global Finance Operating System. The capital raise targets an AI driven platform that connects payments, expense management, and enterprise controls for corporate clients. Goldman Sachs used its alternatives investin",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "What Could Coinbase Global (COIN) Gain From Tokenized US Stocks Onchain?",
-    "time": "2026-11-19T05:17:48+00:00",
-    "link": "https://finance.yahoo.com/markets/crypto/articles/could-coinbase-global-coin-gain-051748464.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:COIN:rss:5a9901e3-0c1a-3e26-9c00-263231f29948",
-    "type": "news",
-    "sym": "COIN",
-    "summary": "Coinbase Global (NasdaqGS:COIN) is issuing tokenized US stocks on the Base network for use on Wirex infrastructure. The new tokens give users global, onchain access to major US equities on a 24/7 basis without traditional brokerage channels. Wirex plans to integrate these stock tokens into its wealt",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "What Is Nokia Oyj (HLSE:NOKIA) Gaining From The AI Gigafactory Northern Push?",
-    "time": "2026-11-19T05:17:48+00:00",
-    "link": "https://finance.yahoo.com/technology/ai/articles/nokia-oyj-hlse-nokia-gaining-051748791.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:NOKBF:rss:9a61b854-2ce7-38f1-b1d8-e821e3f511b7",
-    "type": "news",
-    "sym": "NOKBF",
-    "summary": "Nokia Oyj (HLSE:NOKIA) has joined Telia and other regional groups to form the AI Gigafactory Northern consortium in Northern Europe. The consortium aims to build distributed AI infrastructure that combines large scale compute, sovereign cloud and cross border resilience across the region. Members pl",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Why Did DIS, TGT, ASO Stocks Surge To 52-Week Highs Today?",
-    "time": "2026-11-19T05:17:16+00:00",
-    "link": "https://stocktwits.com/news-articles/markets/equity/why-did-dis-tgt-aso-stocks-surge-to-52-week-highs-today/cNbLUofR9iK?.tsrc=rss",
-    "tone": 1,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:DIS:rss:8a65b62a-926e-308a-a3c8-c4f12b3f7a4b",
-    "type": "news",
-    "sym": "DIS",
-    "summary": "With the holiday shopping season approaching, retailers with growth drivers are catching investor attention.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "BridgeBio Pharma (BBIO) Could Be 212% Overvalued After New Acoramidis Data",
-    "time": "2026-11-19T05:13:52+00:00",
-    "link": "https://finance.yahoo.com/healthcare/articles/bridgebio-pharma-bbio-could-212-051352146.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:BBIO:rss:c2e65918-38a5-3b48-a69f-6dbbcb7bbaea",
-    "type": "news",
-    "sym": "BBIO",
-    "summary": "BridgeBio Pharma (BBIO) just put fresh acoramidis data in front of cardiology specialists, unveiling new Phase 3 ATTRibute-CM analyses and real-world evidence at major November conferences. For context, BridgeBio Pharma shares trade at US$78.01, with a 30-day share price return of 14.82% that contra",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Berkshire’s stake in this stock was worth $30B. Now it’s $8B",
-    "time": "2026-11-19T05:03:00+00:00",
-    "link": "https://www.thestreet.com/investing/berkshire-kraft-heinz-khc-stake-30b-to-8b-13f?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:BRK-B:rss:90356053-7e1d-3870-9fe8-b704784a3b40",
-    "type": "news",
-    "sym": "BRK-B",
-    "summary": "Berkshire flagged an exit in January. Its latest filing shows what Greg Abel actually did with one of Buffett’s costliest bets.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "iQIYI (IQ) Stock Sees Fair Value Cut After Analysts Lower Targets",
-    "time": "2026-11-19T04:33:37+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/iqiyi-iq-stock-sees-fair-043337461.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "analyst"
-    ],
-    "id": "news:GS:rss:da17d448-0e89-35ff-a905-03e0498e2045",
-    "type": "news",
-    "sym": "GS",
-    "summary": "iQIYI is back in focus after JPMorgan cut its price target from US$2.20 to US$1.20 and Goldman Sachs shifted from US$1.60 to US$1.40. With both firms now clustered in the US$1.20 to US$1.40 range and maintaining Neutral views, the tone around iQIYI has turned more measured, with risk and reward seen",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Gold Just Sank to a One-Year Low. Costco Members Who Bought Bars in September Are Down About $700 Each, and Launch Buyers Are Still Up 88%",
-    "time": "2026-11-19T04:17:09+00:00",
-    "link": "https://247wallst.com/investing/2026/11/18/gold-just-sank-to-a-one-year-low-costco-members-who-bought-bars-in-september-are-down-about-700-each-and-launch-buyers-are-still-up-88/?.tsrc=rss",
-    "tone": -1,
-    "source": "Yahoo Finance",
-    "tags": [
-      "capital"
-    ],
-    "id": "news:COST:rss:6a4048e4-03aa-3073-8f7a-e7d8853e514d",
-    "type": "news",
-    "sym": "COST",
-    "summary": "Gold fell to its lowest in more than a year on Wednesday. Costco has sold one-ounce gold bars to members since 2023, non-refundable and with no buyback, and a member who bought at every wave is up $6,002.16 on eight bars overall and down $1,469.46 on the two bought in September. Here is each lot at ",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Nasdaq, Dow, S&P 500 Futures Climb Ahead Of Anthropic’s Record Debut: SLS, GLD, TTWO, UNH In Focus",
-    "time": "2026-11-19T04:15:26+00:00",
-    "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-climb-ahead-of-anthropic-s-record-debut-sls-gld-ttwo-unh-in-focus/cNbLDbCR9iW?.tsrc=rss",
-    "tone": 1,
-    "source": "Yahoo Finance",
-    "tags": [
-      "capital"
-    ],
-    "id": "news:UNH:rss:eed13864-9d74-3f63-b371-b3b628756c7d",
-    "type": "news",
-    "sym": "UNH",
-    "summary": "Anthropic priced its initial public offering at $83 a share, above the expected range.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Okta (OKTA) Is Turning Heads. Here’s What’s Happening",
-    "time": "2026-11-19T03:54:06+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/okta-okta-turning-heads-happening-035406782.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:OKTA:rss:18ef9a03-4c81-3df8-ad67-4f3eb7cff506",
-    "type": "news",
-    "sym": "OKTA",
-    "summary": "Okta Inc. (NASDAQ:OKTA) is one of the 10 Stocks Investors Are Rushing to Buy. Okta bounced back 12.07 percent on Wednesday to finish at $195.61 apiece, as investors gobbled up shares in cybersecurity stocks, helped by Palo Alto Networks’ strong earnings performance. The stock rallied alongside its c",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Why The TJX Companies (TJX) Is Suddenly Drawing Serious Investor Interest",
-    "time": "2026-11-19T03:36:38+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/why-tjx-companies-tjx-suddenly-033638749.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:TJX:rss:b99869a9-8dec-395f-a834-e813f285bf25",
-    "type": "news",
-    "sym": "TJX",
-    "summary": "The TJX Companies Inc. (NYSE:TJX) is one of the 10 Stocks Investors Are Rushing to Buy. The TJX Companies snapped a six-day losing streak on Wednesday, surging 10.20 percent to close at $143.09 apiece after reporting solid earnings and earning a bullish rating from Morgan Stanley. In its earnings ca",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "MSTR Stock Recovers Overnight After Dip – But Analyst Downgrades Strategy To 'Sell' As Bitcoin Premium Faces Pressure",
-    "time": "2026-11-19T03:31:11+00:00",
-    "link": "https://stocktwits.com/news-articles/markets/equity/mstr-stock-recovers-overnight-after-dip-but-analyst-downgrades-strategy-to-sell-as-bitcoin-premium-faces-pressure/cNbLHHJR9if?.tsrc=rss",
-    "tone": -1,
-    "source": "Yahoo Finance",
-    "tags": [
-      "analyst"
-    ],
-    "id": "news:STRC:rss:1fd750a4-5a38-3d0f-bd3d-d94bbd59dd6b",
-    "type": "news",
-    "sym": "STRC",
-    "summary": "Monness Crespi downgraded Strategy to ‘Sell’ from ‘Neutral’ with a $65 price target, implying a downside of about 28% from the stock’s last close.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "EXCLUSIVE: Tesla Still Rules Leveraged ETFs, but Anthropic IPO and Micron’s Rise Signal What’s Next",
-    "time": "2026-11-19T03:30:04+00:00",
-    "link": "https://finance.yahoo.com/technology/ai/articles/exclusive-tesla-still-rules-leveraged-033004009.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:TSLA:rss:a20c4564-c583-3afa-b048-d676fd74aa51",
-    "type": "news",
-    "sym": "TSLA",
-    "summary": "The artificial intelligence trade is expanding beyond Nvidia Corp., with memory stocks emerging as another major focus for leveraged ETF traders. Micron Technology’s strong performance and growing interest in its leveraged products underscore how investors are targeting different layers of...",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "ImmunityBio (IBRX) Could Be 53% Undervalued As Anktiva Trial Results Lift FDA Hopes",
-    "time": "2026-11-19T03:22:08+00:00",
-    "link": "https://finance.yahoo.com/healthcare/articles/immunitybio-ibrx-could-53-undervalued-032208204.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:IBRX:rss:16133e81-0850-35c5-b3a8-aaa434826f3c",
-    "type": "news",
-    "sym": "IBRX",
-    "summary": "ImmunityBio (IBRX) is back in focus after reporting statistically significant results for Anktiva in BCG naïve high grade non muscle invasive bladder cancer and outlining plans to seek an expanded FDA label. Recent price action shows how sensitive ImmunityBio is to clinical headlines. The stock is u",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Beyond Static Estimates: How Cisco's Product Carbon Footprint Feature Tracks a Decarbonizing Grid",
-    "time": "2026-11-19T03:00:00+00:00",
-    "link": "https://finance.yahoo.com/technology/articles/beyond-static-estimates-ciscos-product-030000084.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:CSCO:rss:c9c217da-5c89-38ca-82be-9c44ad20ad54",
-    "type": "news",
-    "sym": "CSCO",
-    "summary": "NORTHAMPTON, MA / ACCESS Newswire / November 18, 2026 / by Lucy NguyenCiscoBusinesses are setting ambitious net-zero targets while facing increasing demands for transparent, verifiable data on their Scope 3 greenhouse gas (GHG) emissions. For many, this is where the carbon footprint of purchased pro",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Coatue Builds $1.8 Billion Salesforce Stake, Its Biggest New Bet, as the Stock Sinks 17%",
-    "time": "2026-11-19T02:47:06+00:00",
-    "link": "https://247wallst.com/investing/2026/11/18/coatue-builds-1-8-billion-salesforce-stake-its-biggest-new-bet-as-the-stock-sinks-17/?.tsrc=rss",
-    "tone": -1,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:CRM:rss:73caded7-0ec4-3bc9-8f87-4e82d7ac837a",
-    "type": "news",
-    "sym": "CRM",
-    "summary": "Coatue's 13F shows a new 8,032,477-share Salesforce stake worth $1.84 billion on September 30, the largest new position in its $54.50 billion portfolio. The stock has fallen 17% since, including a 9.5% drop on November 17, its worst day since May 2024, as software stocks sold off before Anthropic's ",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "What Does Texas Instruments (TXN) New AI Push Mean For Its Industrial Growth?",
-    "time": "2026-11-19T02:13:09+00:00",
-    "link": "https://finance.yahoo.com/technology/ai/articles/does-texas-instruments-txn-ai-021309204.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "analyst"
-    ],
-    "id": "news:TXN:rss:792c0e59-b4e1-3f30-97ad-dc79b0e7fd64",
-    "type": "news",
-    "sym": "TXN",
-    "summary": "Texas Instruments (NasdaqGS:TXN) announced upgrades to its Code Composer Studio ecosystem, adding new agentic AI features for embedded developers. The company also released a multiprotocol system-on-module and new IO-Link master solutions aimed at industrial factory automation and communication use ",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Earnings Beat Might Change The Case For Investing In Applied Materials Stock (AMAT)",
-    "time": "2026-11-19T02:12:46+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/earnings-beat-might-change-case-021246126.html?.tsrc=rss",
-    "tone": 1,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:AMAT:rss:59530a97-4c21-37a8-a1af-ea7fdd7b45a6",
-    "type": "news",
-    "sym": "AMAT",
-    "summary": "Applied Materials reported record Q4 2026 results, with sales of US$10.4b and net income of US$2.7b. The company also issued revenue guidance of US$11.1b for Q1 fiscal 2027, supported by AI chip and equipment demand. The company is tying these strong fundamentals to long term equipment partnerships ",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Vistra (VST) Could Be 23% Undervalued After Fresh Guidance And Earnings",
-    "time": "2026-11-19T02:11:30+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/vistra-vst-could-23-undervalued-021130252.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:VST:rss:0ea565dc-f68c-3087-87e9-6725765e5184",
-    "type": "news",
-    "sym": "VST",
-    "summary": "Vistra (VST) has moved back into focus after issuing consolidated net income guidance for 2026 and 2027, along with a fresh quarterly earnings report and a sizeable impairment on long lived assets. Recent trading has been rough for Vistra, with the share price down 5.9% over the past week and 16.1% ",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Is MicroStrategy’s 12% Dividend Safe? Its $100 Stock Just Broke Again",
-    "time": "2026-11-19T02:10:00+00:00",
-    "link": "https://beincrypto.com/is-microstrategy-12-dividend-safe/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "capital"
-    ],
-    "id": "news:STRC:rss:f71e5fcd-18ee-3301-91f9-2a5a46eb30a1",
-    "type": "news",
-    "sym": "STRC",
-    "summary": "MicroStrategy's 12% dividend stock STRC broke below $100 as Bitcoin dipped under $63,000. Here is where the payout stands.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Disney's Winning Formula: Blockbusters, Packed Parks and Football",
-    "time": "2026-11-19T01:30:07+00:00",
-    "link": "https://finance.yahoo.com/media-advertising/articles/disneys-winning-formula-blockbusters-packed-013007150.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:DIS:rss:bde7ec7a-11e5-3e61-b90a-69fa23a98816",
-    "type": "news",
-    "sym": "DIS",
-    "summary": "Walt Disney Co. stock fell nearly 2% in Tuesday’s premarket trading despite better-than-expected fiscal fourth-quarter 2026 earnings and revenue. Higher streaming subscription and advertising revenue, record Experiences segment results and strong demand for live sports fueled Disney’s growth. Subscr",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Warren Buffett Expects Berkshire Hathaway (BRKA, BRKB) Stock to Drop About 50% Again Someday. Here's What He Says to Do Then.",
-    "time": "2026-11-19T01:25:00+00:00",
-    "link": "https://www.fool.com/investing/2026/11/18/warren-buffett-expects-berkshire-hathaway-brka-brk/?.tsrc=rss",
-    "tone": -1,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:BRK-B:rss:7c876af5-f9b6-3d71-942c-7f909cd0faac",
-    "type": "news",
-    "sym": "BRK-B",
-    "summary": "Berkshire's stock has already been roughly halved (or more) three times. That should give investors confidence.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "United Parcel Service (UPS) Agrees Smartways Logistics Deal For Asia Pacific Healthcare Expansion",
-    "time": "2026-11-19T01:18:37+00:00",
-    "link": "https://finance.yahoo.com/healthcare/articles/united-parcel-ups-agrees-smartways-011837236.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "deal"
-    ],
-    "id": "news:UPS:rss:5a5dac7c-76a6-324a-b28b-96175a893a7c",
-    "type": "news",
-    "sym": "UPS",
-    "summary": "UPS (NYSE:UPS) agreed to acquire Smartways Logistics to grow its healthcare logistics footprint in the Asia Pacific region. The transaction gives UPS access to time critical pharmaceutical and medical device logistics customers in Australia and New Zealand. Smartways Logistics operates in the Oceani",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "TJX Stock What Changed After An Earnings Beat",
-    "time": "2026-11-19T01:17:26+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/tjx-stock-changed-earnings-beat-011726728.html?.tsrc=rss",
-    "tone": 1,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:TJX:rss:e84e8ab9-f6ec-376a-a546-1f4ced1215e0",
-    "type": "news",
-    "sym": "TJX",
-    "summary": "TJX Companies reported third quarter 2026 sales of US$15.95b and diluted EPS from continuing operations of US$1.39, along with full year fiscal 2027 EPS guidance of US$5.33 to US$5.36 and a raised sales outlook. The retailer pointed to 4% consolidated comparable sales growth, strong contributions fr",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "What Target (TGT)'s Raised 2026 Outlook Means For Shareholders",
-    "time": "2026-11-19T01:14:18+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/target-tgt-raised-2026-outlook-011418653.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:TGT:rss:9e8b27ad-322c-3c5d-a370-784756d74dfd",
-    "type": "news",
-    "sym": "TGT",
-    "summary": "Target reported third quarter 2026 results with US$27,067m in sales and US$1,211m in net income, then raised full year guidance to around 6% net sales growth and GAAP EPS of US$10.65 to US$11.40, including US$2.14 per share in tariff refund benefits. The higher outlook signals management confidence ",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "General Motors Targets Higher 2027 Profit Despite Up to $1.5 Billion in Added Cost Pressure",
-    "time": "2026-11-19T01:13:14+00:00",
-    "link": "https://www.marketbeat.com/instant-alerts/event-general-motors-targets-higher-2027-profit-despite-up-to-15-billion-in-added-cost-pressure-2026-11-18/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:GM:rss:38436658-c05a-3cd5-8502-e30a0955ba2b",
-    "type": "news",
-    "sym": "GM",
-    "summary": "General Motors (NASDAQ:GM) is working to increase profitability in 2027 despite inflationary pressures, relying on new trucks, lower warranty costs and growth in digital services, Chief Financial Officer Paul Jacobson said at an investor event. Jacobson said the current quarter was progressing in l",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Corning CEO on working with Steve Jobs to make screens for the first iPhone",
-    "time": "2026-11-19T01:00:13+00:00",
-    "link": "https://finance.yahoo.com/video/corning-ceo-working-steve-jobs-010013740.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "people"
-    ],
-    "id": "news:GLW:rss:684a6e23-4456-307a-a274-4e19a7331ddc",
-    "type": "news",
-    "sym": "GLW",
-    "summary": "“Steve has a unique combination of being challenging but still convincing you you can do a thing.” At the F500 Innovation Forum, Corning CEO Wendell Weeks reflected on working with Apple cofounder Steve Jobs.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "UiPath vs. Palantir Technologies: Comparing Modest Revenue Growth vs. Rapid Expansion",
-    "time": "2026-11-19T00:45:18+00:00",
-    "link": "https://www.fool.com/coverage/charts/2026/11/18/uipath-vs-palantir-technologies-comparing-modest-revenue-growth-vs-rapid-expansion/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:PLTR:rss:d5c28f9b-f3c2-308f-858a-b6be91bfac5c",
-    "type": "news",
-    "sym": "PLTR",
-    "summary": "Palantir's quarterly revenue has more than doubled over the past eight quarters, while UiPath's has stayed largely flat with recurring seasonal swings.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "GE Vernova Down 24%: What Would Its CEO Say?",
-    "time": "2026-11-19T00:36:26+00:00",
-    "link": "https://www.trefis.com/stock/gev/articles/625753/ge-vernova-down-24-what-would-its-ceo-say/2026-11-18?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "people"
-    ],
-    "id": "news:GE:rss:4521179a-88e9-3fb3-be96-355a3344b4b4",
-    "type": "news",
-    "sym": "GE",
-    "summary": "Today's big story: Could Nvidia Stock Fall 50%? Follow The Cash.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Berkshire Might Give Up on This High-Yielding Dividend Stock. You Maybe Should Too.",
-    "time": "2026-11-19T00:30:03+00:00",
-    "link": "https://www.barchart.com/story/news/8907215/berkshire-might-give-up-on-this-high-yielding-dividend-stock-you-maybe-should-too?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "capital"
-    ],
-    "id": "news:BRK-B:rss:fbad396c-9692-3855-b948-735937e0083b",
-    "type": "news",
-    "sym": "BRK-B",
-    "summary": "Earlier this year, Berkshire Hathaway registered to sell its entire Kraft Heinz stake. KHC stock has a healthy dividend yield but faces multiple challenges with no quick fix in sight.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Did AI Building Launches Just Shift Honeywell's (HON) Investment Narrative?",
-    "time": "2026-11-19T00:21:30+00:00",
-    "link": "https://finance.yahoo.com/technology/ai/articles/did-ai-building-launches-just-002130052.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:HON:rss:bde700a6-6947-31a7-8917-284b73febcd4",
-    "type": "news",
-    "sym": "HON",
-    "summary": "Honeywell International highlighted its building technologies strengths as LenelS2 OnGuard modernized Vanderbilt Health’s access control across more than 3,000 doors and 300,000 cardholders, alongside new AI-powered offerings like EBI One, fire and life safety tools, and the upcoming LenelS2 Adaptiv",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Cisco (CSCO) Stock Lags Record Q1 Earnings As AI Revenue Builds",
-    "time": "2026-11-19T00:19:39+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-csco-stock-lags-record-001939761.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:CSCO:rss:fc40d466-46b5-3e50-a733-969a95022571",
-    "type": "news",
-    "sym": "CSCO",
-    "summary": "Cisco Systems just posted Q1 FY2027 numbers that read like a victory lap, while the stock is only inching higher. Shares closed at US$97.18, up 2.2% on the day, even as the networking giant delivered record quarterly revenue of US$18.5b and non GAAP earnings per share of US$1.40. That gap between a ",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "What Does Merck (MRK) Losing Nemtabrutinib Mean For Its Blood Cancer Pipeline?",
-    "time": "2026-11-19T00:14:52+00:00",
-    "link": "https://finance.yahoo.com/healthcare/articles/does-merck-mrk-losing-nemtabrutinib-001452377.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:MRK:rss:4d0a2a75-53d9-32e9-946e-07bfeb3af7b1",
-    "type": "news",
-    "sym": "MRK",
-    "summary": "Merck (NYSE:MRK) has halted clinical development of its blood cancer drug candidate nemtabrutinib after a recent internal review. The decision ends all Phase 3 BELLWAVE program studies after data indicated the benefit to risk profile did not justify continuation. This move closes out one of Merck's ",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "A $1,500,000 Portfolio in Kimco Realty, Camden Property Trust and STAG Industrial Pays $64,784 a Year in Dividends. Here’s What Happens if One Cuts",
-    "time": "2026-11-19T00:05:16+00:00",
-    "link": "https://www.tikr.com/blog/a-1500000-portfolio-in-kimco-realty-camden-property-trust-and-stag-industrial-pays-65073-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261118-6p9w4rjq&.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:STAG:rss:795ebf1c-64fd-3980-abc5-fba6bb457dce",
-    "type": "news",
-    "sym": "STAG",
-    "summary": "Key TakeawaysA hypothetical $1. 5 million portfolio split evenly across Kimco Realty, Camden Property Trust and STAG Industrial pays about $64,800 a year in dividends at today’s prices, or about $5,400 a month.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Visa Unveils Next Generation of Subscription Management Solutions with Visa Recurrent",
-    "time": "2026-11-19T00:00:00+00:00",
-    "link": "https://finance.yahoo.com/technology/articles/visa-unveils-next-generation-subscription-000000653.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:V:rss:aa84f9ef-523f-3ec1-b12a-3a9cb4e82c95",
-    "type": "news",
-    "sym": "V",
-    "summary": "Visa, a world leader in digital payments, today announced Visa Recurrent, a new solution that connects consumers, financial institutions and participating merchants across the recurring payments lifecycle. It enables consumers to view and manage recurring payments through their financial institution",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Morgan Stanley Projects $37 Billion in Nebius Capex. The Company Has Bigger Plans",
-    "time": "2026-11-18T23:49:34+00:00",
-    "link": "https://finance.yahoo.com/technology/ai/articles/morgan-stanley-projects-37-billion-234934544.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:MS:rss:c3936d50-108d-326c-8aad-87962b09b1d0",
-    "type": "news",
-    "sym": "MS",
-    "summary": "We recently published our list of Morgan Stanley Says These 8 Companies Will Spend $1.6 Trillion on AI Infrastructure in 2027, and Nebius Group N.V. (NASDAQ:NBIS) ranked eighth. Morgan Stanley still expects eight major companies to spend approximately $1.6 trillion on AI infrastructure in 2027. In i",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "CoreWeave Changes Its Funding Strategy After Morgan Stanley’s $46 Billion Spending Forecast",
-    "time": "2026-11-18T23:48:44+00:00",
-    "link": "https://finance.yahoo.com/technology/ai/articles/coreweave-changes-funding-strategy-morgan-234844537.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:MS:rss:72fca216-e135-3797-9169-176399afde29",
-    "type": "news",
-    "sym": "MS",
-    "summary": "We recently published our list of Morgan Stanley Says These 8 Companies Will Spend $1.6 Trillion on AI Infrastructure in 2027, and CoreWeave, Inc. (NASDAQ:CRWV) ranked seventh. Morgan Stanley still expects eight major companies to spend approximately $1.6 trillion on AI infrastructure in 2027. In it",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Why Oracle Features in Morgan Stanley’s $1.6 Trillion AI Infrastructure Spending Forecast?",
-    "time": "2026-11-18T23:47:41+00:00",
-    "link": "https://finance.yahoo.com/technology/ai/articles/why-oracle-features-morgan-stanley-234741005.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:MS:rss:2bb856ec-df25-30df-8f78-4b4ac9b89ddd",
-    "type": "news",
-    "sym": "MS",
-    "summary": "We recently published our list of Morgan Stanley Says These 8 Companies Will Spend $1.6 Trillion on AI Infrastructure in 2027, and Oracle Corporation (NYSE:ORCL) ranked sixth. Morgan Stanley still expects eight major companies to spend approximately $1.6 trillion on AI infrastructure in 2027. In its",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Meta’s $225 Billion AI Spending Forecast Comes With a Cash-Flow Question",
-    "time": "2026-11-18T23:46:45+00:00",
-    "link": "https://finance.yahoo.com/technology/ai/articles/meta-225-billion-ai-spending-234645050.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:MS:rss:3cea5804-6f41-334a-a67a-aaa13b161782",
-    "type": "news",
-    "sym": "MS",
-    "summary": "We recently published our list of Morgan Stanley Says These 8 Companies Will Spend $1.6 Trillion on AI Infrastructure in 2027, and Meta Platforms, Inc. (NASDAQ:META) ranked fifth. Morgan Stanley still expects eight major companies to spend approximately $1.6 trillion on AI infrastructure in 2027. In",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Alphabet vs. Apple: Which Warren Buffett Stock Is the Better Buy?",
-    "time": "2026-11-18T23:45:02+00:00",
-    "link": "https://www.fool.com/investing/2026/11/18/alphabet-vs-apple-which-warren-buffett-stock-is-the-better-buy/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:BRK-B:rss:e97b8141-4a08-3a5b-8f0d-430eb06cdf8c",
-    "type": "news",
-    "sym": "BRK-B",
-    "summary": "Both are major positions in the Berkshire Hathaway portfolio.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Costco recalls food product that’s popular during the holidays",
-    "time": "2026-11-18T23:45:00+00:00",
-    "link": "https://www.thestreet.com/retail/costco-recalls-food-product-thats-popular-during-the-holidays?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:COST:rss:6a768c8a-87ba-35a4-a438-8fa8ae97c0bf",
-    "type": "news",
-    "sym": "COST",
-    "summary": "Members will need to return the product to a Costco store for a full refund.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "$1.6 Billion Loss: Billionaire Bill Ackman Says He Was ‘A Little Bit Surprised’ by Berkshire’s $10 Billion Alphabet Bet, ‘They Got It at a 6% Discount, But So What?’",
-    "time": "2026-11-18T23:42:52+00:00",
-    "link": "https://www.barchart.com/story/news/8906813/1-6-billion-loss-billionaire-bill-ackman-says-he-was-a-little-bit-surprised-by-berkshires-10-billion-alphabet-bet-they-got-it-at-a-6-discount-but-so-what?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:BRK-B:rss:916f1c4d-ece3-32ad-9993-2094be031fe8",
-    "type": "news",
-    "sym": "BRK-B",
-    "summary": "Greg Abel's $10 billion Alphabet position isn't turning out as the company likely hoped, as it now sits $1.6 billion underwater.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Morgan Stanley Says These 4 Companies Will Spend $1.6 Trillion on AI Infrastructure in 2027",
-    "time": "2026-11-18T23:41:46+00:00",
-    "link": "https://finance.yahoo.com/technology/ai/articles/morgan-stanley-says-4-companies-234321356.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:MS:rss:88532cff-a47a-3d02-b5f4-55a4ab36f3fc",
-    "type": "news",
-    "sym": "MS",
-    "summary": "Morgan Stanley still expects eight major companies to spend approximately $1.6 trillion on AI infrastructure in 2027. In its November 8 report, Buy the Drop: AI Investment Opportunities Post the US Midterms, the bank puts their combined capital expenditure at $1.641 trillion in 2027 and $1.760 trill",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Wall Street Betting on Lockheed Martin Corporation (LMT)’s Business Fundamentals, Growing Backlog",
-    "time": "2026-11-18T23:37:43+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-betting-lockheed-martin-233743943.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:LMT:rss:f02718b3-d687-3690-a636-cfb259e90c5f",
-    "type": "news",
-    "sym": "LMT",
-    "summary": "We just published the list of the 10 Best Drone Stocks to Buy According to Wall Street Analysts and Lockheed Martin Corporation (NYSE:LMT) ranked 10th on this list. Modern warfare is rapidly evolving, with AI-powered drones becoming a prominent feature of conflicts. This has forced governments to re",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Wall Street Bullish on The Boeing Company (BA) as Backlog Grows to $745B",
-    "time": "2026-11-18T23:36:06+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bullish-boeing-company-233606659.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:BA:rss:1b2c9fe3-74fb-30f4-87d1-a5cd7bb2ec6b",
-    "type": "news",
-    "sym": "BA",
-    "summary": "We just published the list of the 10 Best Drone Stocks to Buy According to Wall Street Analysts and The Boeing Company (NYSE:BA) ranked 8th on this list. The company boasts an impressive lineup of uncrewed vehicles that operate in the air, across the sea, on the ground, and beyond Earth’s atmosphere",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Costco generators sell out as tech outages spark panic buying",
-    "time": "2026-11-18T23:25:48+00:00",
-    "link": "https://www.usatoday.com/story/money/2026/11/18/tech-outages-spark-costco-panic-buying/92851472007/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:COST:rss:5428cd85-23de-39d9-ab0b-ada3cefc5fcd",
-    "type": "news",
-    "sym": "COST",
-    "summary": "From Microsoft to the FAA, a wave of tech outages has rattled Americans, sparking panic buying that sold out most of Costco’s generators online.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Morgan Stanley sees Caterpillar rental gains, stays cautious",
-    "time": "2026-11-18T23:17:00+00:00",
-    "link": "https://www.thestreet.com/investing/stocks/morgan-stanley-sees-caterpillar-rental-gains-stays-cautious?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:CAT:rss:8812030a-f866-3c9d-814b-7d90f249cef4",
-    "type": "news",
-    "sym": "CAT",
-    "summary": "An expanding small-equipment business is attracting new customers, but Morgan Stanley sees bigger forces driving CAT stock.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Datadog CFO Sees AI Driving Cloud Demand, Calls Growth Outlook Conservative",
-    "time": "2026-11-18T23:12:08+00:00",
-    "link": "https://www.marketbeat.com/instant-alerts/event-datadog-cfo-sees-ai-driving-cloud-demand-calls-growth-outlook-conservative-2026-11-18/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "people"
-    ],
-    "id": "news:DDOG:rss:9c5f256c-f72c-3a94-9150-f824089937d2",
-    "type": "news",
-    "sym": "DDOG",
-    "summary": "Datadog (NASDAQ:DDOG) is benefiting from companies modernizing their applications and moving workloads to the cloud, a trend that artificial intelligence is helping accelerate, Chief Financial Officer David Obstler said during a company event. Obstler said the shift is creating demand for tools tha",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "$1 Million In QQQ Spent 503 Days Underwater",
-    "time": "2026-11-18T23:09:51+00:00",
-    "link": "https://www.trefis.com/stock/qqq/articles/626101/1-million-in-qqq-spent-503-days-underwater/2026-11-18?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:QQQ:rss:185d03c1-4463-3d21-9bd3-3a52f8a3d9e0",
-    "type": "news",
-    "sym": "QQQ",
-    "summary": "Tech funds are well off their highs this autumn. QQQ closed at $656.95 on Tuesday, Nov 17. That is 13.5% below its high close on Oct 6. Most of the talk is about whether the AI trade is over. This article asks a different question. What did five years in QQQ actually feel like, in dollars.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Buffett’s Berkshire cuts BofA stake, adds to America's most-awarded airline",
-    "time": "2026-11-18T23:07:00+00:00",
-    "link": "https://www.thestreet.com/investing/stocks/dal-delta-airlines-warren-buffetts-berkshire-hathaway-cuts-bofa-stake-adds-delta-by-12-in-q3-13f-filing?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:BRK-B:rss:bb26f1c9-ff94-3aef-849a-82d15a894fde",
-    "type": "news",
-    "sym": "BRK-B",
-    "summary": "Berkshire added 7.1 million Delta shares during the third quarter of 2026.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "The 5 Best Stocks in Brad Gerstner’s Portfolio",
-    "time": "2026-11-18T22:54:47+00:00",
-    "link": "https://www.tikr.com/blog/the-5-best-stocks-in-brad-gerstners-portfolio?ref=yahoofinance&tlnk=yf-261118-4869989x&.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:TSM:rss:9b36917a-ebe9-3ef8-a71e-8fecc8e8be12",
-    "type": "news",
-    "sym": "TSM",
-    "summary": "Key TakeawaysBrad Gerstner’s Altimeter Capital filed its third-quarter 13F on Nov. 16, and the five holdings where Wall Street sees the most upside are CoreWeave, a memory chipmaker, Cerebras, NVIDIA and Taiwan Semiconductor.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "A 70-Year-Old With $1,000,000 in Nike, Invitation Homes and Eversource Collects $3,739 a Month in Dividends. How Safe Is Each Check?",
-    "time": "2026-11-18T22:35:31+00:00",
-    "link": "https://www.tikr.com/blog/a-70-year-old-with-1000000-in-nike-invitation-homes-and-eversource-collects-3741-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261118-g8c8h26c&.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:NKE:rss:8cc99bab-eedb-33a8-905a-af2b12674317",
-    "type": "news",
-    "sym": "NKE",
-    "summary": "Key TakeawaysA $1,000,000 portfolio split evenly across Nike, Invitation Homes and Eversource Energy pays about $44,900 a year in dividends at today’s prices, a 4. 5% yield.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Home Depot hands the CEO job to its numbers man as shares dip",
-    "time": "2026-11-18T22:33:00+00:00",
-    "link": "https://www.thestreet.com/investing/home-depot-cfo-richard-mcphail-ceo-stock-dip?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "people"
-    ],
-    "id": "news:HD:rss:1996a998-6cc5-3bba-8aaf-8506a37a8f86",
-    "type": "news",
-    "sym": "HD",
-    "summary": "Home Depot’s next leader knows its books better than anyone. Investors want to know if that is enough to keep an early sales recovery going.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Target’s Shoppers Are Coming Back as Store Traffic Jumps 5% After Falling 2.2% a Year Ago. Can the Momentum Last?",
-    "time": "2026-11-18T22:29:36+00:00",
-    "link": "https://www.fool.com/investing/2026/11/18/targets-shoppers-are-coming-back-as-store-traffic-jumps-5-after-falling-22-a-year-ago-can-the-momentum-last/?.tsrc=rss",
-    "tone": 1,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:TGT:rss:6b7da145-ca15-3f34-8731-240ab924b4f9",
-    "type": "news",
-    "sym": "TGT",
-    "summary": "Target stock is up 74% this year. Can it keep rallying?",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Can Accenture Stock Jump 30%?",
-    "time": "2026-11-18T22:27:09+00:00",
-    "link": "https://www.trefis.com/stock/acn/articles/626175/can-accenture-stock-jump-30-3/2026-11-18?.tsrc=rss",
-    "tone": 1,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:ACN:rss:2bac4963-fe0d-3f32-b09e-54129db5b0fd",
-    "type": "news",
-    "sym": "ACN",
-    "summary": "For questions about this article or underlying research, email help@trefis.com.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Citi CEO Looks Forward to Working With Sen. Warren",
-    "time": "2026-11-18T22:19:14+00:00",
-    "link": "https://finance.yahoo.com/video/citi-ceo-looks-forward-working-221914705.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "people"
-    ],
-    "id": "news:C:rss:d9323d00-eae3-3825-8565-59b079ad2099",
-    "type": "news",
-    "sym": "C",
-    "summary": "Citigroup Inc. Chief Executive Officer Jane Fraser says she is ready to work with Senator Elizabeth Warren, a Democrat from Massachusetts, who has been critical of the bank. She speaks to Lisa Abramowicz at a Bloomberg Newsmakers event in Washington.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Learn Why The Bull Case For FIS Stock Could Change Following Splitit Partnership",
-    "time": "2026-11-18T22:15:06+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-fis-221506120.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:FIS:rss:f1c9112b-fcbc-3ca5-9b1e-1bb9713c77b8",
-    "type": "news",
-    "sym": "FIS",
-    "summary": "Splitit and Fidelity National Information Services announced a collaboration that connects Splitit's installment and pay with points technology into FIS Total Issuing Solutions, giving banks on FIS's issuer platform access to new payment options across checkout channels. In the same period, Fidelity",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "The TJX Companies, Inc. Q3 2027 Earnings Call Summary",
-    "time": "2026-11-18T22:14:46+00:00",
-    "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-the-tjx-companies-inc-q3-2027-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:TJX:rss:0ea17639-0a9e-3869-b369-570928e34684",
-    "type": "news",
-    "sym": "TJX",
-    "summary": "Moby summary of The TJX Companies, Inc.'s Q3 2027 earnings call",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Target Corporation Q3 2026 Earnings Call Summary",
-    "time": "2026-11-18T22:13:26+00:00",
-    "link": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-target-corporation-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:TGT:rss:df411ab4-9a95-314b-a8be-38c05238b37e",
-    "type": "news",
-    "sym": "TGT",
-    "summary": "Moby summary of Target Corporation's Q3 2026 earnings call",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Josh Brown Says Netflix Trades at 16 Times Next Year’s Earnings After a 50% Drop. Is It a Buy?",
-    "time": "2026-11-18T22:07:34+00:00",
-    "link": "https://247wallst.com/investing/2026/11/18/josh-brown-says-netflix-trades-at-16-times-next-years-earnings-after-a-50-drop-is-it-a-buy/?.tsrc=rss",
-    "tone": -1,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:NFLX:rss:4df61bf2-b546-3609-ad0b-940cbd16c983",
-    "type": "news",
-    "sym": "NFLX",
-    "summary": "Josh Brown once called Netflix his biggest mistake of the year, then watched the stock sink even further. Now he sees a bargain hiding in the wreckage, but the bear case has real teeth, and one upcoming report could settle the debate.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "CRM Stock Layoffs: What to Know as Salesforce Reportedly Begins More Job Cuts",
-    "time": "2026-11-18T22:01:29+00:00",
-    "link": "https://www.barchart.com/story/news/8905443/crm-stock-layoffs-what-to-know-as-salesforce-reportedly-begins-more-job-cuts?.tsrc=rss",
-    "tone": -1,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:CRM:rss:504a10d0-1e77-3279-a09c-5ae2deca8962",
-    "type": "news",
-    "sym": "CRM",
-    "summary": "Salesforce has reportedly started a fresh round of layoffs. Here’s what the news really means for CRM shares.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Kroger (KR) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
-    "time": "2026-11-18T22:00:01+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/kroger-kr-sees-more-significant-220001610.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:KR:rss:6c25c47f-a3ae-303d-86ba-06aad96f408a",
-    "type": "news",
-    "sym": "KR",
-    "summary": "Kroger (KR) closed at $69.05 in the latest trading session, marking a -2.58% move from the prior day.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Tortoise Capital Announces Distributions for TYG",
-    "time": "2026-11-18T22:00:00+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/tortoise-capital-announces-distributions-tyg-220000690.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:TYG:rss:98c4ce59-b804-3f70-a36c-c3868c4dff52",
-    "type": "news",
-    "sym": "TYG",
-    "summary": "OVERLAND PARK, KS / ACCESS Newswire / November 18, 2026 / Advisors, L. announced that its closed-end fund, Tortoise Energy Infrastructure Corporation (TYG), has declared a monthly distribution of $0.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Where Will Palantir Stock Be in 1 Year?",
-    "time": "2026-11-18T21:59:02+00:00",
-    "link": "https://www.fool.com/investing/2026/11/18/where-will-palantir-stock-be-in-1-year/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:PLTR:rss:3edac8da-c2f8-3c86-b0bc-f2f9476f8da1",
-    "type": "news",
-    "sym": "PLTR",
-    "summary": "It's down right now, but there's reason to suspect that can change.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "id": "filing:sec:0001193125-26-467245",
-    "type": "filing",
-    "sym": "WSBC",
-    "time": "2026-11-18T21:58:26+00:00",
-    "link": "https://www.sec.gov/Archives/edgar/data/203596/000119312526467245/0001193125-26-467245-index.htm",
-    "severity": "info",
-    "title": "WesBanco, Inc.: SEC-Meldung 8-K",
-    "tone": 0,
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "3 Energy Stocks With Dividends Built to Last the Next 10 Years",
-    "time": "2026-11-18T21:55:02+00:00",
-    "link": "https://www.fool.com/investing/2026/11/18/3-energy-stocks-with-dividends-built-to-last-the-next-10-years/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:BEP:rss:37362758-a9dd-307d-80d1-27e5726f8988",
-    "type": "news",
-    "sym": "BEP",
-    "summary": "Chevron, Brookfield Renewable, and Williams are all reliable income investments.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Citi CEO Expects More Tech Outages",
-    "time": "2026-11-18T21:50:33+00:00",
-    "link": "https://finance.yahoo.com/video/citi-ceo-expects-more-tech-215033505.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "people"
-    ],
-    "id": "news:C:rss:8d75035c-88a7-3099-8211-599598cc2041",
-    "type": "news",
-    "sym": "C",
-    "summary": "Citigroup Inc. Chief Executive Officer Jane Fraser says she is not surprised by recent tech outages across the US. She says an enormous amount of tech patches are being rolled out. She speaks to Lisa Abramowicz at a Bloomberg Newsmakers event in Washington.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Accenture (ACN) Registers a Bigger Fall Than the Market: Important Facts to Note",
-    "time": "2026-11-18T21:50:01+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/accenture-acn-registers-bigger-fall-215001379.html?.tsrc=rss",
-    "tone": -1,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:ACN:rss:ecc49049-2ec0-3ec7-8187-80478aba0603",
-    "type": "news",
-    "sym": "ACN",
-    "summary": "Accenture (ACN) concluded the recent trading session at $227.49, signifying a -4.93% move from its prior day's close.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "TJX (TJX) Q3 2027 Earnings Call Transcript",
-    "time": "2026-11-18T21:49:08+00:00",
-    "link": "https://www.fool.com/earnings/call-transcripts/2026/11/18/tjx-tjx-q3-2027-earnings-call-transcript/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:TJX:rss:4938814b-b7de-331f-830a-6d261873d07e",
-    "type": "news",
-    "sym": "TJX",
-    "summary": "Sales topped plan as management tightens execution at Marmaxx ahead of holidays.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Costco (COST) Declines More Than Market: Some Information for Investors",
-    "time": "2026-11-18T21:45:02+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/costco-cost-declines-more-market-214502148.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:COST:rss:750d000e-b8c2-31a4-847d-a4726137bc6c",
-    "type": "news",
-    "sym": "COST",
-    "summary": "Costco (COST) concluded the recent trading session at $1, signifying a -1.21% move from its prior day's close.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "JPMorgan Chase & Co. (JPM) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
-    "time": "2026-11-18T21:45:02+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-jpm-sees-214502926.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:JPM:rss:f244c000-6878-34ff-a57e-7cd37a54061e",
-    "type": "news",
-    "sym": "JPM",
-    "summary": "In the latest trading session, JPMorgan Chase & Co. (JPM) closed at $324.11, marking a -1.77% move from the previous day.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Medtronic (MDT) Declines More Than Market: Some Information for Investors",
-    "time": "2026-11-18T21:45:02+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/medtronic-mdt-declines-more-market-214502248.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:MDT:rss:58276d4d-c012-373a-82cc-16b167c24e68",
-    "type": "news",
-    "sym": "MDT",
-    "summary": "Medtronic (MDT) closed the most recent trading day at $100.72, moving 1.56% from the previous trading session.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "id": "filing:sec:0001193125-26-467184",
-    "type": "filing",
-    "sym": "NXPI",
-    "time": "2026-11-18T21:33:04+00:00",
-    "link": "https://www.sec.gov/Archives/edgar/data/1413447/000119312526467184/0001193125-26-467184-index.htm",
-    "severity": "info",
-    "title": "NXP Semiconductors N.V.: SEC-Meldung 8-K",
-    "tone": 0,
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "American Express vs. S&P Global: Steady Revenue vs. Flat Trends",
-    "time": "2026-11-18T21:30:02+00:00",
-    "link": "https://www.fool.com/coverage/charts/2026/11/18/american-express-vs-s-and-p-global-steady-revenue-vs-flat-trends/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:AXP:rss:7fee3a88-f216-3de1-9cd9-26f5b0c35424",
-    "type": "news",
-    "sym": "AXP",
-    "summary": "American Express kept climbing quarter after quarter while S&P Global's revenue stalled and then dipped in September 2026, a gap worth watching.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "id": "filing:sec:0001193125-26-467156",
-    "type": "filing",
-    "sym": "SARO",
-    "time": "2026-11-18T21:29:46+00:00",
-    "link": "https://www.sec.gov/Archives/edgar/data/2025410/000119312526467156/0001193125-26-467156-index.htm",
-    "severity": "note",
-    "title": "StandardAero, Inc.: SEC-Meldung 8-K – Wechsel im Vorstand",
-    "tone": 0,
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Nike’s Greater China GM on New Retail Concepts and the Importance of Thinking Locally",
-    "time": "2026-11-18T21:28:35+00:00",
-    "link": "https://wwd.com/footwear-news/shoe-industry-news/nike-china-transformation-plans-cathy-sparks-interview-1239425970/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:NKE:rss:0692e702-529b-37a2-8a24-68d8954cb1b0",
-    "type": "news",
-    "sym": "NKE",
-    "summary": "In a new interview with FN, Cathy Sparks explains the path forward for Nike in China.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "id": "filing:sec:0000310158-26-000255",
-    "type": "filing",
-    "sym": "MRK",
-    "time": "2026-11-18T21:27:51+00:00",
-    "link": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000255/0000310158-26-000255-index.htm",
-    "severity": "note",
-    "title": "Merck & Company, Inc.: SEC-Meldung 8-K – Wechsel im Vorstand",
-    "tone": 0,
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "BlackRock's HPS Seeks $9.5 Billion. New Fund Targets Private Credit Investors.",
-    "time": "2026-11-18T21:26:54+00:00",
-    "link": "https://www.ibtimes.com/blackrock-hps-9-5-billion-direct-lending-fund-3809926?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:BLK:rss:6ec286fc-9406-31a6-8222-64a8fb4b291d",
-    "type": "news",
-    "sym": "BLK",
-    "summary": "BlackRock-owned HPS is seeking $9.5 billion in equity commitments for its latest direct-lending fund, following a $21.1 billion fundraising milestone in 2024.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "ExxonMobil (XOM) Just Achieved Something 95% of S&P 500 (GSPC) Members Haven't Done",
-    "time": "2026-11-18T21:25:00+00:00",
-    "link": "https://www.fool.com/investing/2026/11/18/exxonmobil-xom-achieved-something-95-of-sp-50-gspc/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "capital"
-    ],
-    "id": "news:XOM:rss:075f6e74-095a-343d-ab06-be387d42de67",
-    "type": "news",
-    "sym": "XOM",
-    "summary": "ExxonMobil's relatively small dividend increase was actually a big achievement.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Adobe (ADBE) Is Printing Cash While Wall Street Writes Its Obituary",
-    "time": "2026-11-18T21:20:00+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/adobe-adbe-printing-cash-while-212000862.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:ADBE:rss:23d72558-bfb7-3160-8920-81b66b2cce7e",
-    "type": "news",
-    "sym": "ADBE",
-    "summary": "Adobe (ADBE) is printing cash even as Wall Street writes off its prospects amid growing concerns about artificial intelligence (AI). Even after falling nearly 64% from its all-time high, the creative software giant continues to deliver double-digit revenue growth. It also generates more than $10 bil",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "PepsiCo Declares Quarterly Dividend",
-    "time": "2026-11-18T21:20:00+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/pepsico-declares-quarterly-dividend-212000134.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "capital"
-    ],
-    "id": "news:PEP:rss:a33f8ac8-22e0-3aa2-bd39-2b65480f0866",
-    "type": "news",
-    "sym": "PEP",
-    "summary": "The Board of Directors of PepsiCo, Inc. (NASDAQ: PEP) today declared a quarterly dividend of $1.48 per share of PepsiCo common stock, a 4 percent increase versus the comparable year-earlier period. Today's action is consistent with PepsiCo's previously announced increase in its annualized dividend t",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "WesBanco Declares Preferred Stock Dividend and Increase in Quarterly Cash Common Dividend",
-    "time": "2026-11-18T21:15:00+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/wesbanco-declares-preferred-stock-dividend-211500684.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "capital"
-    ],
-    "id": "news:WSBC:rss:8bc9bae8-48c8-3eab-9580-f8d5f5297884",
-    "type": "news",
-    "sym": "WSBC",
-    "summary": "WesBanco, Inc. (Nasdaq: WSBC), a diversified, multi-state bank holding company, announced today that its Board of Directors has approved a 2.6% increase in the quarterly cash dividend to $0.39 per common share from the previous quarterly dividend of $0.38 per common share. The higher dividend rate w",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "What Could Chinese Import Curbs Mean For Lumentum Holdings (LITE)?",
-    "time": "2026-11-18T21:11:17+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/could-chinese-import-curbs-mean-211117571.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:LITE:rss:b067b95e-65ba-3593-ba9d-e23b5470033b",
-    "type": "news",
-    "sym": "LITE",
-    "summary": "Lumentum Holdings (NasdaqGS:LITE) is in focus as Washington drafts new limits on Chinese optical transceiver imports for data centers. The proposed U.S. rules target data center equipment sourced from Chinese vendors, including high speed optical modules used in AI and cloud networks. Domestic optic",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "id": "filing:sec:0000016732-26-000034",
-    "type": "filing",
-    "sym": "CPB",
-    "time": "2026-11-18T21:10:36+00:00",
-    "link": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000034/0000016732-26-000034-index.htm",
-    "severity": "note",
-    "title": "The Campbell's Company: SEC-Meldung 8-K – Wechsel im Vorstand",
-    "tone": 0,
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "What Could UnitedHealth Group (UNH) Face From New CMS Audits And Breakup Pressure?",
-    "time": "2026-11-18T21:09:51+00:00",
-    "link": "https://finance.yahoo.com/healthcare/articles/could-unitedhealth-group-unh-face-210951670.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:UNH:rss:4a7ab744-066b-31b2-8645-56c3a7d7c7ee",
-    "type": "news",
-    "sym": "UNH",
-    "summary": "UnitedHealth Group (NYSE: UNH) faces a new CMS proposal to tighten Medicare and Medicaid anti-fraud audits and oversight. The draft CMS rule would expand data reviews of managed care plans, potentially increasing compliance and documentation requirements for UnitedHealth. Separate breakup legislatio",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Taiwan Semiconductor Stock (TSM) Looks Too Cheap for Its Growth Outlook",
-    "time": "2026-11-18T21:08:00+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-stock-tsm-looks-210800765.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings",
-      "people"
-    ],
-    "id": "news:TSM:rss:ed4b245b-47b6-35a7-b214-74da79d246f5",
-    "type": "news",
-    "sym": "TSM",
-    "summary": "Taiwan Semiconductor Manufacturing (TSM) stock looks too cheap for its growth outlook. The leading semiconductor foundry has fallen with the wider artificial intelligence (AI) trade. Shares are down roughly 26% since hitting an early-October peak of $487, pulled down by a semiconductor sell-off trig",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Lowe's Companies Inc (LOW) (Q3 2026) Earnings Call Highlights: Sales Up 9.3% to $22. ...",
-    "time": "2026-11-18T21:01:37+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/lowes-companies-inc-low-q3-210137526.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:LOW:rss:a1b33d1a-a911-3b13-af73-4f475dd6f36e",
-    "type": "news",
-    "sym": "LOW",
-    "summary": "Lowe's Companies Inc (LOW) posted its sixth straight quarter of positive comparable sales, but gross margin fell 124 basis points and full-year operating margin guidance was trimmed to 11.5%.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Target: 3 Key Takeaways for Long-Term Investors",
-    "time": "2026-11-18T21:01:24+00:00",
-    "link": "https://www.fool.com/earnings/takeaways/2026/11/18/target-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:TGT:rss:db8665b4-f6b5-3848-9cbb-910de980c5fd",
-    "type": "news",
-    "sym": "TGT",
-    "summary": "Women's apparel is where Target's margin story gets complicated, as management admits its assortment grew too complex and is now cutting style counts.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Target Corp (TGT) (Q3 2026) Earnings Call Highlights: Comparable Sales Jump 5. ...",
-    "time": "2026-11-18T21:01:03+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/target-corp-tgt-q3-2026-210103077.html?.tsrc=rss",
-    "tone": 1,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:TGT:rss:8625073e-33be-3222-b5ef-f7dbf9eaa5d5",
-    "type": "news",
-    "sym": "TGT",
-    "summary": "Target Corp (TGT) posted 7.1% net sales growth, a 5.6% comparable sales gain, and raised full-year EPS guidance to $10.65--$11.40, though apparel softness and rising inventory remain watch points.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Edison Scientific Hires Former Palantir Healthcare Leader Lewis Woolfson as Head of Forward Deployed Engineering",
-    "time": "2026-11-18T21:00:00+00:00",
-    "link": "https://finance.yahoo.com/healthcare/articles/edison-scientific-hires-former-palantir-210000234.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:PLTR:rss:7b29d1b6-c86e-33cc-9ecb-6c8f1d26d0a2",
-    "type": "news",
-    "sym": "PLTR",
-    "summary": "NEW YORK & SAN FRANCISCO, November 18, 2026--Edison Scientific hires former Palantir healthcare leader Lewis Woolfson as Head of Forward Deployed Engineering",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Target (TGT) Q3 2026 Earnings Call Transcript",
-    "time": "2026-11-18T20:48:30+00:00",
-    "link": "https://www.fool.com/earnings/call-transcripts/2026/11/18/target-tgt-q3-2026-earnings-call-transcript/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:TGT:rss:e97350c7-ed3c-31cd-9222-8828da910de0",
-    "type": "news",
-    "sym": "TGT",
-    "summary": "Apparel lagged, but traffic and a raised outlook carried the quarter.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Nike's Extra $5 Billion Still Leaves Sales Below 2024",
-    "time": "2026-11-18T20:45:56+00:00",
-    "link": "https://www.trefis.com/stock/nke/articles/626119/nike-s-extra-5-billion-still-leaves-sales-below-2024/2026-11-18?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:NKE:rss:249a80f0-d309-316d-be93-e996ae17a356",
-    "type": "news",
-    "sym": "NKE",
-    "summary": "Nike stock fell 6.3% on Tuesday and closed at $35.85. The S&P 500 slipped 1.0% the same day. So Nike did 5.3 percentage points worse than the market. The drop came on the day Nike held its first investor day in nine years.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Tech giant worth $170B axes hundreds of California jobs as CEO demands ‘the right people’ in ruthless cull",
-    "time": "2026-11-18T20:38:09+00:00",
-    "link": "https://nypost.com/2026/11/18/tech/chipmaker-qualcomm-announces-517-layoffs-in-california/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "people"
-    ],
-    "id": "news:QCOM:rss:f40a463a-c437-3a0e-99f6-9a174e635165",
-    "type": "news",
-    "sym": "QCOM",
-    "summary": "The largest cuts are in San Diego County, where Qualcomm plans to eliminate 442 positions at its Morehouse Drive headquarters.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Mid-market firms’ optimism grows despite economic uncertainty",
-    "time": "2026-11-18T20:36:33+00:00",
-    "link": "https://www.cfodive.com/news/middle-market-firms-grow-more-optimistic-despite-uncertainty/875113/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:COF:rss:398d06ad-59ba-3e97-8e85-dcdd4e979f2c",
-    "type": "news",
-    "sym": "COF",
-    "summary": "Encouraged by stronger financial performance, companies are planning to ramp up investments — particularly in AI, a Capital One executive said.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "A $400,000 Portfolio in General Mills, Plains All American and Kraft Heinz Pays $27,013 a Year in Dividends. Here’s What Happens if One Cuts",
-    "time": "2026-11-18T20:35:29+00:00",
-    "link": "https://www.tikr.com/blog/a-400000-portfolio-in-general-mills-plains-all-american-and-kraft-heinz-pays-26831-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261118-8hqq2q4x&.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:GIS:rss:9de7794d-de87-3cae-910b-87ebeaa6d519",
-    "type": "news",
-    "sym": "GIS",
-    "summary": "Key TakeawaysA $400,000 portfolio split evenly across General Mills, Plains All American and Kraft Heinz pays about $27,000 a year in dividends at today’s prices, a 6. 8% yield.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Altria: 3 Key Takeaways for Long-Term Investors",
-    "time": "2026-11-18T20:35:02+00:00",
-    "link": "https://www.fool.com/earnings/takeaways/2026/11/18/altria-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:MO:rss:84a0c56e-e3f6-32a9-8616-38458fbb8d8b",
-    "type": "news",
-    "sym": "MO",
-    "summary": "Cigarette profits are funding a pivot to smoke-free products, but regulatory delays and illicit competition threaten the transition.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Mizuho raises Costco price target but removes stock from Top Picks list",
-    "time": "2026-11-18T20:33:49+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/mizuho-raises-costco-price-target-203349126.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "analyst"
-    ],
-    "id": "news:COST:rss:7323bc5b-ea86-3e82-8501-aafe95b56bb6",
-    "type": "news",
-    "sym": "COST",
-    "summary": "Investing.com -- Mizuho Securities raised its price target on Costco Wholesale to $1,150 from $1,100, citing accelerating sales growth as consumer anxiety fuels demand for emergency supplies and household essentials.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Coinbase AI blocks $4.7 million deepfake Elon Musk crypto scam",
-    "time": "2026-11-18T20:30:00+00:00",
-    "link": "https://finance.yahoo.com/video/coinbase-ai-blocks-4-7-203000913.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:COIN:rss:0db99ae0-5861-4575-b559-6ac13f1e5da1",
-    "type": "news",
-    "sym": "COIN",
-    "summary": "Scott Melker discusses Coinbase (COIN), saying its AI defenses blocked $4.7 million in customer transfers that were made after a deepfake Elon Musk livestream scam that promised to double any crypto sent. \"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of ",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Top Stock Reports for Merck, Caterpillar & Union Pacific",
-    "time": "2026-11-18T20:27:00+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/top-stock-reports-merck-caterpillar-202700360.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:CAT:rss:5b81c528-7781-3444-a08e-e521a4480c30",
-    "type": "news",
-    "sym": "CAT",
-    "summary": "Merck, Caterpillar and Union Pacific benefit from strong demand, strategic growth drivers and solid cash generation, but face key competitive and execution risks.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "‘The Software Bears Are Dead Wrong,’ Says Marc Benioff. Why ServiceNow Stock Looks Like the Better Buy Than Salesforce.",
-    "time": "2026-11-18T20:23:39+00:00",
-    "link": "https://www.barchart.com/story/news/8903761/the-software-bears-are-dead-wrong-says-marc-benioff-why-servicenow-stock-looks-like-the-better-buy-than-salesforce?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:CRM:rss:f78b0539-3dc5-3f2f-90b8-db232c501255",
-    "type": "news",
-    "sym": "CRM",
-    "summary": "Both software stocks look cheap after the AI selloff, but ServiceNow's faster growth makes it the better buy over Salesforce.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Should You Sell Your Archer Aviation Stock As Boeing Comes Aboard?",
-    "time": "2026-11-18T20:21:42+00:00",
-    "link": "https://www.trefis.com/stock/achr/articles/626170/should-you-sell-your-archer-aviation-stock-as-boeing-comes-aboard/2026-11-18?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:BA:rss:910b2a92-b53c-35d1-b567-04d54008b295",
-    "type": "news",
-    "sym": "BA",
-    "summary": "For questions about this article or underlying research, email help@trefis.com.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Restaurant Brands: 3 Key Takeaways for Long-Term Investors",
-    "time": "2026-11-18T20:20:02+00:00",
-    "link": "https://www.fool.com/earnings/takeaways/2026/11/18/restaurant-brands-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "analyst"
-    ],
-    "id": "news:QSR:rss:f42b3905-503f-389b-abe2-2e76b8927de3",
-    "type": "news",
-    "sym": "QSR",
-    "summary": "Moody's upgrades and $500 million in quarterly free cash flow signal the balance sheet is clearing a path to investment-grade status.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Ford Yields 5.27%, but These 3 Auto Dividends Come With Different Risks",
-    "time": "2026-11-18T20:17:58+00:00",
-    "link": "https://247wallst.com/investing/2026/11/18/ford-yields-5-27-but-these-3-auto-dividends-come-with-different-risks/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:F:rss:3f44e643-9217-3966-a09a-687427b63e58",
-    "type": "news",
-    "sym": "F",
-    "summary": "Ford, Toyota, and Honda all mail shareholders checks while EV bills and tariffs pile up. Only one of those payouts rests on solid cash flow, and the biggest check may not be the one that should worry you most.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Lowe's (LOW) Q3 2026 Earnings Call Transcript",
-    "time": "2026-11-18T20:16:50+00:00",
-    "link": "https://www.fool.com/earnings/call-transcripts/2026/11/18/lowes-low-q3-2026-earnings-call-transcript/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:LOW:rss:5f12a826-d66d-335c-aeaa-a5e80151a80f",
-    "type": "news",
-    "sym": "LOW",
-    "summary": "Online and Pro gains offset fuel-cost pressure this quarter.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "A New Dividend ETF King? Charles Schwab and Vanguard Jockey for Top Spot",
-    "time": "2026-11-18T20:13:00+00:00",
-    "link": "https://finance.yahoo.com/m/0d16ab6f-bf98-3759-8a00-761310f4a4b0/a-new-dividend-etf-king%3F.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "capital"
-    ],
-    "id": "news:SCHW:rss:0d16ab6f-bf98-3759-8a00-761310f4a4b0",
-    "type": "news",
-    "sym": "SCHW",
-    "summary": "Many investors are seeking the income and stability of dividend stocks as they rotate out of riskier assets.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Revenue Decline Outlook Might Change The Case For Investing In Nike Stock (NKE)",
-    "time": "2026-11-18T20:11:07+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/revenue-decline-outlook-might-change-201107642.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:NKE:rss:3d292888-735f-3436-bb28-5c66942361ca",
-    "type": "news",
-    "sym": "NKE",
-    "summary": "Nike used its November 2026 investor day to reaffirm fiscal 2027 guidance for a high single digit revenue decline and to signal that operating income will fall faster than sales as the business resets product, pricing and distribution. Management now expects revenue pressure to extend through fiscal",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Ford Starts Making EV Battery Cells in Michigan With China's CATL Technology",
-    "time": "2026-11-18T20:05:54+00:00",
-    "link": "https://www.ibtimes.com/ford-starts-ev-battery-cell-production-michigan-catl-3809933?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:F:rss:331b6ed3-be10-330e-b421-7b3bcc915846",
-    "type": "news",
-    "sym": "F",
-    "summary": "The factory will produce lower-cost lithium iron phosphate cells for Ford's next-generation electric vehicles, including prototypes of its planned Fathom pickup.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Lumentum Is Down 33% in a Month as Marvell’s Slide Shrinks Its Buyout Value. Can LITE Stock Get Back to Bernstein’s $700 Target?",
-    "time": "2026-11-18T20:03:55+00:00",
-    "link": "https://247wallst.com/investing/2026/11/18/lumentum-is-down-33-in-a-month-as-marvells-slide-shrinks-its-buyout-value-can-lite-stock-get-back-to-bernsteins-700-target/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "deal"
-    ],
-    "id": "news:LITE:rss:002d612d-5dc0-3946-8baf-cbd99989285c",
-    "type": "news",
-    "sym": "LITE",
-    "summary": "Lumentum posted record revenue and a blockbuster outlook, yet its stock keeps sinking anyway. A fixed-ratio merger clause ties its fate to someone else's share price, and that changes what a recovery would actually require.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "AUTOMOBILITY LA - LA AUTO SHOW'S GLOBAL MEDIA PLATFORM OPENS TOMORROW WITH A HYUNDAI GLOBAL REVEAL, INDUSTRY LEADERS AND ADDITIONAL SPEAKERS",
-    "time": "2026-11-18T20:03:00+00:00",
-    "link": "https://finance.yahoo.com/technology/articles/automobility-la-la-auto-shows-200300116.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:CVX:rss:3d9b8c48-8dcc-3a7b-93ba-17621b1f8804",
-    "type": "news",
-    "sym": "CVX",
-    "summary": "AutoMobility LA®, the press and industry day for LA Auto Show, presented by Chevron with Techron®, opens tomorrow, Thursday, Nov. 19, at the Los Angeles Convention Center. The event brings together automakers, policymakers, investors, media, creators and industry executives for a full day of vehicle",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Could Qualcomm Actually Climb 85%? Or Is Baird Totally Wrong?",
-    "time": "2026-11-18T19:50:25+00:00",
-    "link": "https://www.tikr.com/blog/could-qualcomm-actually-climb-85-or-is-baird-totally-wrong?ref=yahoofinance&tlnk=yf-261118-fj25pvqf&.tsrc=rss",
-    "tone": 1,
-    "source": "Yahoo Finance",
-    "tags": [
-      "analyst"
-    ],
-    "id": "news:QCOM:rss:d03628c2-6d72-3fe2-a95c-517cfdeff2e7",
-    "type": "news",
-    "sym": "QCOM",
-    "summary": "Key TakeawaysBaird cut its Qualcomm price target to $300 from $320 and kept its Outperform rating, so it still sees [85%] upside. Qualcomm’s handset chip sales are falling as Apple moves to its own modems.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Disney earnings beat estimates as Bank of America raises price target to $135",
-    "time": "2026-11-18T19:50:00+00:00",
-    "link": "https://www.proactiveinvestors.com/companies/news/1102046/disney-earnings-beat-estimates-as-bank-of-america-raises-price-target-to-135-1102046.html?.tsrc=rss",
-    "tone": 1,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings",
-      "analyst"
-    ],
-    "id": "news:BAC:rss:9a4328e5-50fe-387f-9066-01c9407232d9",
-    "type": "news",
-    "sym": "BAC",
-    "summary": "Walt Disney Co (NYSE:DIS, XETRA:WDP) delivered stronger-than-expected quarterly results across its businesses, prompting Bank of America (BofA) to raise its price target and reaffirm its 'buy' rating on the entertainment group. Revenue for the fourth quarter of fiscal 2026 increased 16% to...",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "id": "etrade:2026-11-18T19:45:14+00:00:ERÖFFNEN:TGT",
-    "type": "trade",
-    "sym": "TGT",
-    "time": "2026-11-18T19:45:14+00:00",
-    "seen": "2026-11-18T19:45:14+00:00",
-    "tone": 1,
-    "title": "Event-Bot: Eröffnen Long TGT (5x)",
-    "detail": "Long: Why Target Stock Soared Today; Target Gets $301 Million Tariff Refund Boost. Sales Jump 7.1%.; Target betting big on the holidays after a surprisingly strong quarter"
-  },
-  {
-    "id": "etrade:2026-11-18T19:45:14+00:00:ERÖFFNEN:TJX",
-    "type": "trade",
-    "sym": "TJX",
-    "time": "2026-11-18T19:45:14+00:00",
-    "seen": "2026-11-18T19:45:14+00:00",
-    "tone": 1,
-    "title": "Event-Bot: Eröffnen Long TJX (5x)",
-    "detail": "Long: TJX Stocks Rise 4.93% Premarket as 4% Comparable Sales Beat Plan; Traffic recovery at T.J. Maxx, Marshalls boost TJX in Q3 as pressures mount; TJ Maxx Parent TJX Raises Annual Sales Outlook as It Bets on Strong Holiday Demand"
-  },
-  {
-    "id": "etrade:2026-11-18T19:45:14+00:00:ERÖFFNEN:UNH",
-    "type": "trade",
-    "sym": "UNH",
-    "time": "2026-11-18T19:45:14+00:00",
-    "seen": "2026-11-18T19:45:14+00:00",
-    "tone": -1,
-    "title": "Event-Bot: Eröffnen Short UNH (5x)",
-    "detail": "Short: Kurssprung -11,4 % mit 2,6x Volumen ohne bekannte Meldung"
-  },
-  {
-    "id": "etrade:2026-11-18T19:45:14+00:00:SCHLIESSEN:UNH",
-    "type": "trade",
-    "sym": "UNH",
-    "time": "2026-11-18T19:45:14+00:00",
-    "seen": "2026-11-18T19:45:14+00:00",
-    "tone": 0,
-    "title": "Event-Bot: Schliessen Short UNH (5x) – 58,37 €",
-    "detail": "Kursziel 351,32 $ erreicht"
-  },
-  {
-    "id": "etrade:2026-11-18T19:45:14+00:00:SCHLIESSEN:TGT",
-    "type": "trade",
-    "sym": "TGT",
-    "time": "2026-11-18T19:45:14+00:00",
-    "seen": "2026-11-18T19:45:14+00:00",
-    "tone": 0,
-    "title": "Event-Bot: Schliessen Long TGT (5x) – -3,40 €",
-    "detail": "maximale Haltedauer von 4 Std. erreicht"
-  },
-  {
-    "id": "etrade:2026-11-18T19:45:14+00:00:SCHLIESSEN:TJX",
-    "type": "trade",
-    "sym": "TJX",
-    "time": "2026-11-18T19:45:14+00:00",
-    "seen": "2026-11-18T19:45:14+00:00",
-    "tone": 0,
-    "title": "Event-Bot: Schliessen Long TJX (5x) – -3,39 €",
-    "detail": "maximale Haltedauer von 4 Std. erreicht"
-  },
-  {
-    "title": "Home Depot Stocks Fall 2.45% as Finance Chief Richard McPhail Is Named CEO",
-    "time": "2026-11-18T19:43:56+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-stocks-fall-2-194356751.html?.tsrc=rss",
-    "tone": -1,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings",
-      "people"
-    ],
-    "id": "news:HD:rss:69f47178-4174-316b-9264-e6ea4d1af27f",
-    "type": "news",
-    "sym": "HD",
-    "summary": "Third-quarter sales rose 4.9% to $43.4 billion, but full-year adjusted EPS growth is guided to only about 2%.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Palo Alto Soars 7%, Okta Up 11% as DHS Chief Warns of “A Severe Cyber Threat”",
-    "time": "2026-11-18T19:43:51+00:00",
-    "link": "https://www.tikr.com/blog/palo-alto-soars-7-okta-up-11-as-dhs-chief-warns-of-a-severe-cyber-threat?ref=yahoofinance&tlnk=yf-261118-6jpwmhv9&.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:OKTA:rss:8a4e4415-619f-3a8d-b0f1-953f467d713f",
-    "type": "news",
-    "sym": "OKTA",
-    "summary": "Key TakeawaysPalo Alto Networks jumped 7% today as Okta, Zscaler, Cloudflare and other cybersecurity stocks rallied on a warning from the Homeland Security secretary of “a severe cyber threat. ”The same official said he’s “98% confident” recent outages weren’t foreign attacks, so investors bought th",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Should Booking Holdings Stock Investors Worry About Its Outlook?",
-    "time": "2026-11-18T19:42:39+00:00",
-    "link": "https://www.trefis.com/stock/bkng/articles/626220/should-booking-holdings-stock-investors-worry-about-its-outlook/2026-11-18?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:BKNG:rss:c5e4ed26-8882-37f3-a802-c21c2c5053ba",
-    "type": "news",
-    "sym": "BKNG",
-    "summary": "Today's big story: Anthropic IPO: Priced For 2031, Or 2036.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Salesforce Stocks Fall 9.45% in Worst Day Since 2024 as AI Agents Rattle Software",
-    "time": "2026-11-18T19:40:46+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-stocks-fall-9-45-194046758.html?.tsrc=rss",
-    "tone": -1,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:CRM:rss:9bc72e55-50b9-3090-9bc7-11d5760837ce",
-    "type": "news",
-    "sym": "CRM",
-    "summary": "OpenAI's GPT-6.2 Astra targets slides, spreadsheets and sales documents, sharpening fears for per-seat software pricing.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Ahead of Intuit Earnings, Here's What Barchart Data Says Comes Next for INTU Stock",
-    "time": "2026-11-18T19:37:03+00:00",
-    "link": "https://www.barchart.com/story/news/8903158/ahead-of-intuit-earnings-here-s-what-barchart-data-says-comes-next-for-intu-stock?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:INTU:rss:3a23903d-604b-3c52-95d1-eba414a09057",
-    "type": "news",
-    "sym": "INTU",
-    "summary": "Intuit is set to report its fiscal Q1 earnings on Nov. 18. Options traders believe INTU stock will tumble after the quarterly release.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Elastic Makes High-Accuracy, Cost-Efficient Jina AI Models Available on Microsoft Foundry",
-    "time": "2026-11-18T19:31:00+00:00",
-    "link": "https://finance.yahoo.com/technology/ai/articles/elastic-makes-high-accuracy-cost-193100251.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:MSFT:rss:5d76dd3b-3fdc-3006-8177-366ea20d7ab3",
-    "type": "news",
-    "sym": "MSFT",
-    "summary": "SAN FRANCISCO, November 18, 2026--Elastic (NYSE: ESTC) today announced that jina-embeddings-v5-text and jina-embeddings-v5-omni models are now available in the Microsoft Foundry model catalog, deploying as a dedicated endpoint in the customer’s own Microsoft Azure environment. Developers building AI",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "Datadog Fell 12% on a Flat Fourth-Quarter Outlook. Analysts Raised Its 2027 Earnings Estimate 6%",
-    "time": "2026-11-18T19:29:11+00:00",
-    "link": "https://www.tikr.com/blog/datadog-fell-12-on-a-flat-fourth-quarter-outlook-analysts-raised-its-2027-earnings-estimate-6?ref=yahoofinance&tlnk=yf-261118-7jxjm7jx&.tsrc=rss",
-    "tone": -1,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:DDOG:rss:b6c488a6-4418-3ba7-9249-96d7cc49511a",
-    "type": "news",
-    "sym": "DDOG",
-    "summary": "Key TakeawaysDatadog fell more than 12% on Nov. 4 on a flat fourth-quarter guide, as its largest customer, an AI company, cuts its usage to its contract minimum.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Jensen Huang and Howard Lutnick will appear publicly before a powerful Senate panel",
-    "time": "2026-11-18T19:28:42+00:00",
-    "link": "https://finance.yahoo.com/markets/article/jensen-huang-and-howard-lutnick-will-appear-publicly-before-a-powerful-senate-panel-192842634.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:NVDA:rss:af2d019e-beb9-41f0-8eee-237b3e81a7ea",
-    "type": "news",
-    "sym": "NVDA",
-    "summary": "The flood of Capitol Hill interest in the ongoing scandal at Nvidia could lead to a traffic jam of high-profile hearings in the weeks ahead.",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "Elon Musk deepfake nearly costs coinbase users $4.7 million",
-    "time": "2026-11-18T19:26:48+00:00",
-    "link": "https://www.thestreet.com/crypto/markets/elon-musk-deepfake-nearly-costs-coinbase-users-4-7-million?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:COIN:rss:d6af7d50-2dce-3c4c-9fce-689a69c121b7",
-    "type": "news",
-    "sym": "COIN",
-    "summary": "Coinbase says its AI defenses blocked millions headed to scammers who used a fake Musk to sell a Tesla crypto giveaway.",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "Not Micron, Not Sandisk. This Is My Top Memory Stock for 2027.",
-    "time": "2026-11-18T19:21:02+00:00",
-    "link": "https://www.fool.com/investing/2026/11/18/not-micron-not-sandisk-this-is-my-top-memory-stock-for-2027/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "analyst"
-    ],
-    "id": "news:MU:rss:e5bc9139-6c94-3f29-9d2b-dacc6d3af7cd",
-    "type": "news",
-    "sym": "MU",
-    "summary": "SK Hynix is bigger than Micron and Sandisk in the DRAM and NAND flash markets, which is why it has the potential to outperform them next year.",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "Home Depot Poised to Accelerate Market Share Gains, Could Mull Price Hikes, BofA Says",
-    "time": "2026-11-18T19:17:37+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-poised-accelerate-market-191737442.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:HD:rss:fe521d14-906a-3199-90bc-185dc8207e8a",
-    "type": "news",
-    "sym": "HD",
-    "summary": "Home Depot (HD) is well placed to accelerate market share gains and could evaluate potential price i",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "TJX Companies Q3 Earnings Call Highlights",
-    "time": "2026-11-18T19:12:49+00:00",
-    "link": "https://www.marketbeat.com/instant-alerts/transcript-tjx-companies-q3-earnings-call-highlights-2026-11-18/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:TJX:rss:0d7b4968-8704-3352-a7d0-f2c74b5b748b",
-    "type": "news",
-    "sym": "TJX",
-    "summary": "TJX Companies (NYSE:TJX) said third-quarter comparable sales rose 4% and adjusted earnings exceeded its expectations, as gains at HomeGoods and its international businesses helped offset a slower performance at its largest division, Marmaxx. The off-price retailer raised its full-year sales outlook",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "How to Play NKE Stock as Nike Risks Becoming a Forever Turnaround Story",
-    "time": "2026-11-18T19:09:58+00:00",
-    "link": "https://www.barchart.com/story/news/8902787/how-to-play-nke-stock-as-nike-risks-becoming-a-forever-turnaround-story?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:NKE:rss:23febc51-2aa5-396c-b85a-a9ac08f3b27b",
-    "type": "news",
-    "sym": "NKE",
-    "summary": "Nike announced a new long-term turnaround roadmap during Investor Day. The announcements, however, failed to impress the market, with the stock dropping 6% on Nov. 17.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "TJX Stocks Rise 4.93% Premarket as 4% Comparable Sales Beat Plan",
-    "time": "2026-11-18T19:07:19+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/tjx-stocks-rise-4-93-190719765.html?.tsrc=rss",
-    "tone": 1,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:TJX:rss:fd7c3b08-21db-3228-9cf6-29141d62f135",
-    "type": "news",
-    "sym": "TJX",
-    "summary": "The off-price retailer lifted full-year comps to 4% and now plans about $3 billion of buybacks this fiscal year.",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "Wells Fargo Loses a $1.3 Billion Financial Advisor Team to &Partners",
-    "time": "2026-11-18T19:07:00+00:00",
-    "link": "https://finance.yahoo.com/m/6be8daae-23fb-3fc0-beeb-3c5696ef0d52/wells-fargo-loses-a-%241.3.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:WFC:rss:6be8daae-23fb-3fc0-beeb-3c5696ef0d52",
-    "type": "news",
-    "sym": "WFC",
-    "summary": "McKenzie Riedel Wealth Management is a multigenerational advisor practice based in Wheeling, W.Va.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Nebius Stocks Rise 3.71% Premarket as Nvidia's $130 Billion Guide Lifts Neoclouds",
-    "time": "2026-11-18T19:05:30+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/nebius-stocks-rise-3-71-190530911.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:NVDA:rss:b1947eef-fce0-3989-803d-37485e935d6f",
-    "type": "news",
-    "sym": "NVDA",
-    "summary": "Demand looks strong; funding the buildout is the real question.",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "Supermicro Has an AI Bottleneck and Is Turning to AMD",
-    "time": "2026-11-18T19:04:59+00:00",
-    "link": "https://finance.yahoo.com/technology/ai/articles/supermicro-ai-bottleneck-turning-amd-190459248.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:AMD:rss:2ee64804-b75e-30e0-82de-726384a83bf8",
-    "type": "news",
-    "sym": "AMD",
-    "summary": "The launch could help it sell more per deployment.",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "Factory Expands Collaboration with Microsoft to Bring Autonomous Software Engineering to Enterprises",
-    "time": "2026-11-18T19:04:00+00:00",
-    "link": "https://finance.yahoo.com/technology/ai/articles/factory-expands-collaboration-microsoft-bring-190400724.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:MSFT:rss:9e1f1355-73bc-349d-a6ea-e3d38b4ecb9c",
-    "type": "news",
-    "sym": "MSFT",
-    "summary": "SAN FRANCISCO, November 18, 2026--Factory, a leader in autonomous software engineering, is expanding its collaboration with Microsoft to give enterprises greater flexibility to deploy self-improving software factories. Organizations can run Factory within their Microsoft Azure environment, using exi",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "Nike just put a date on its comeback after a 13-year stock low",
-    "time": "2026-11-18T19:03:00+00:00",
-    "link": "https://www.thestreet.com/investing/nike-investor-day-comeback-date?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:NKE:rss:b648ef39-98ad-38cb-837b-aa432f02fd24",
-    "type": "news",
-    "sym": "NKE",
-    "summary": "Nike’s 2031 earnings goal sits far above what it expects to make this year, and the stock now trades on whether that gap can close.",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "Waymo expansion poses limited threat to Uber growth, says Jefferies",
-    "time": "2026-11-18T19:01:00+00:00",
-    "link": "https://www.proactiveinvestors.com/companies/news/1102045/waymo-expansion-poses-limited-threat-to-uber-growth-says-jefferies-1102045.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:UBER:rss:89ce22dc-dff3-3432-b869-9e346a85a783",
-    "type": "news",
-    "sym": "UBER",
-    "summary": "Waymo’s planned expansion of its autonomous vehicle fleet is unlikely to materially affect Uber’s growth or market share, according to Jefferies, which expects the ride-hailing company to remain resilient as robotaxi competition increases. Waymo is targeting a significant increase in vehicle...",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "Could Nvidia’s Leadership Change Turn Three Fed Rate Hikes Into a Policy Mistake?",
-    "time": "2026-11-18T19:00:11+00:00",
-    "link": "https://unchainedcrypto.com/could-nvidias-leadership-change-turn-three-fed-rate-hikes-into-a-policy-mistake/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "people"
-    ],
-    "id": "news:NVDA:rss:80ddfaf8-b989-3f69-b483-ee335c2c722d",
-    "type": "news",
-    "sym": "NVDA",
-    "summary": "Franklin Crypto CIO Seth Ginns argues tighter GPU financing after Jensen Huang’s Nvidia exit could make three priced-in rate hikes a policy mistake, and Lumida CEO Ram Ahluwalia explains why AI capex growth would slow.",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "Singapore bank DBS partners with Circle to mint and redeem USDC",
-    "time": "2026-11-18T19:00:00+00:00",
-    "link": "https://finance.yahoo.com/video/singapore-bank-dbs-partners-with-circle-to-mint-and-redeem-usdc-192121936.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:CRCL:rss:e91dd2fb-e874-44d0-9647-a7830fcd7417",
-    "type": "news",
-    "sym": "CRCL",
-    "summary": "Scott Melker discusses Circle partnering directly with DBS, Southeast Asia's largest bank, and letting eligible institutional clients mint and redeem USDC (USDC-USD) through the bank with near-instant, around-the-clock settlement. \"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune ",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "Union Pacific’s Steam Legends Return to the Rails for Holiday Excursion in Colorado",
-    "time": "2026-11-18T19:00:00+00:00",
-    "link": "https://finance.yahoo.com/media-advertising/articles/union-pacific-steam-legends-return-190000780.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:UNP:rss:e5f0368a-4abc-3b6a-9f76-89cd3120d70c",
-    "type": "news",
-    "sym": "UNP",
-    "summary": "OMAHA, Neb., November 18, 2026--Union Pacific’s Big Boy No. 4014 and Living Legend No. 844, the world’s largest and fastest operating steam locomotives respectively, will make two public appearances in Colorado this weekend as part of their first-ever holiday excursion.",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "NVIDIA vs. Cisco: One AI Stock Looks Like a Better Buy Now",
-    "time": "2026-11-18T19:00:00+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-vs-cisco-one-ai-190000127.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:CSCO:rss:987ba921-d71c-3ce8-8ad6-e9dd7b81ca87",
-    "type": "news",
-    "sym": "CSCO",
-    "summary": "Cisco's stable leadership, diversified revenue streams and raised 2027 outlook could make it a better-balanced investment than NVIDIA amid AI spending concerns.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Update: US Equity Indexes Mixed as Nvidia Hits Risk Sentiment While Investors Await Fed Minutes, Anthropic's IPO Pricing",
-    "time": "2026-11-18T18:59:33+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-nvidia-185933786.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:NVDA:rss:a0b22f2b-a535-3384-8e12-90cb8b789c82",
-    "type": "news",
-    "sym": "NVDA",
-    "summary": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "Nike sets out path to $3.50 earnings per share as Jefferies reiterates 'buy' rating",
-    "time": "2026-11-18T18:58:00+00:00",
-    "link": "https://www.proactiveinvestors.com/companies/news/1102044/nike-sets-out-path-to-3-50-earnings-per-share-as-jefferies-reiterates-buy-rating-1102044.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:NKE:rss:d1b39298-b422-3eb7-893f-37b91bfd75ac",
-    "type": "news",
-    "sym": "NKE",
-    "summary": "Nike Inc (NYSE:NKE, XETRA:NKE) has outlined a recovery plan targeting earnings per share of $3 to $3.50 by financial year 2031, with Jefferies describing the strategy as credible and potentially achievable despite a prolonged turnaround. The brokerage reiterated its 'buy' rating and $60 price...",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "Microsoft Stocks Fall 2.27% on Day Ignite Unveils Maia 300 and Copilot Workspaces",
-    "time": "2026-11-18T18:55:25+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-fall-2-27-185525264.html?.tsrc=rss",
-    "tone": -1,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:MSFT:rss:30ddda24-e227-3143-b81e-2f1ed143c998",
-    "type": "news",
-    "sym": "MSFT",
-    "summary": "Microsoft claims its new Maia 300 chip delivers 40% more tokens per watt, while Agent 365 already tracks over 50 million agents.",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "Ford is 'officially in the battery business' as its first Fathom cells ship — built on Chinese tech",
-    "time": "2026-11-18T18:50:56+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/article/ford-is-officially-in-the-battery-business-as-its-first-fathom-cells-ship--built-on-chinese-tech-185120961.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:F:rss:4a8f9390-3bd0-4c52-8310-01da426e8662",
-    "type": "news",
-    "sym": "F",
-    "summary": "Ford announced on Wednesday the first lithium iron phosphate battery cells are coming off the line at its BlueOval Battery Park Michigan, part of a plan that licenses China's CATL battery designs.",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "AMD Stocks Rise 1.95% Premarket After Closing Taalas Deal for AI Inference Chips",
-    "time": "2026-11-18T18:50:19+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-rise-1-95-185019008.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "deal"
-    ],
-    "id": "news:AMD:rss:ba630660-4ca4-3ea8-8430-a056abdc9758",
-    "type": "news",
-    "sym": "AMD",
-    "summary": "The Toronto inference-chip startup joins AMD's Instinct and Helios roadmap as Nvidia's beat lifts the sector.",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "Michael Burry Is Doubling Down on Adobe Stock. Here's Why.",
-    "time": "2026-11-18T18:48:50+00:00",
-    "link": "https://www.barchart.com/story/news/8902524/michael-burry-is-doubling-down-on-adobe-stock-here-s-why?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:ADBE:rss:12873997-a8f0-317e-8f65-1e5760ebd257",
-    "type": "news",
-    "sym": "ADBE",
-    "summary": "Michael Burry says he’s recently loaded up on Adobe shares. Here’s why the famed investor remains bullish on ADBE stock.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Wells Fargo resets its S&P 500 price target for 2027",
-    "time": "2026-11-18T18:47:00+00:00",
-    "link": "https://www.thestreet.com/investing/wells-fargo-resets-conservative-sp-500-price-target-for-2027?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "analyst"
-    ],
-    "id": "news:WFC:rss:d282f716-ae54-377c-ad00-b442e0e1a4ec",
-    "type": "news",
-    "sym": "WFC",
-    "summary": "Wall Street’s outlook for the coming year is becoming more divided.",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "Home Depot sales momentum strengthens as Bank of America sees scope for share gains",
-    "time": "2026-11-18T18:36:00+00:00",
-    "link": "https://www.proactiveinvestors.com/companies/news/1102041/home-depot-sales-momentum-strengthens-as-bank-of-america-sees-scope-for-share-gains-1102041.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:BAC:rss:ea30d398-7862-3813-9ad0-9f0082d74bc6",
-    "type": "news",
-    "sym": "BAC",
-    "summary": "Home Depot Inc (NYSE:HD, XETRA:HDI) is well positioned to accelerate market share gains as sales momentum improves, Bank of America said, maintaining its 'buy' rating on the home improvement retailer. The brokerage said third-quarter comparable sales were positive in 13 of the company’s 16...",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "Supermicro Unveils Major AI Technology Breakthrough With AMD Chips",
-    "time": "2026-11-18T18:32:52+00:00",
-    "link": "https://finance.yahoo.com/technology/ai/articles/supermicro-unveils-major-ai-technology-183252634.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:AMD:rss:826003b6-71d2-3ddc-acf1-68bc7fd2ae62",
-    "type": "news",
-    "sym": "AMD",
-    "summary": "Supermicro launches AMD-powered storage servers with twice the read bandwidth.",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "Dear Intuit Stock Fans, Mark Your Calendars for November 19",
-    "time": "2026-11-18T18:30:46+00:00",
-    "link": "https://www.barchart.com/story/news/8902300/dear-intuit-stock-fans-mark-your-calendars-for-november-19?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:INTU:rss:0b40e868-1701-35af-8344-79a9ac109ebb",
-    "type": "news",
-    "sym": "INTU",
-    "summary": "Intuit stock does not look appealing amid price cuts and stepped-up competition from AI.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Former Novartis U.S. Chief Strategy Officer Scott Howell, MD, MBA, Joins GOA Therapeutics as Chief Commercial Officer",
-    "time": "2026-11-18T18:30:00+00:00",
-    "link": "https://finance.yahoo.com/healthcare/articles/former-novartis-u-chief-strategy-183000167.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "people"
-    ],
-    "id": "news:NVS:rss:4ede9f1c-e280-3afe-8611-891588fc8a4f",
-    "type": "news",
-    "sym": "NVS",
-    "summary": "Physician and biopharma executive brings more than 30 years of experience spanning pharmaceutical leadership, commercialization, drug pricing, reimbursement, and market accessWEST PALM BEACH, FL, Nov. 18, 2026 (GLOBE NEWSWIRE) -- GOA Therapeutics Corporation (“GOA” or the “Company”), a biotechnology",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "Baird cuts Qualcomm estimates over potential loss of ByteDance chip business",
-    "time": "2026-11-18T18:28:00+00:00",
-    "link": "https://www.proactiveinvestors.com/companies/news/1102042/baird-cuts-qualcomm-estimates-over-potential-loss-of-bytedance-chip-business-1102042.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "analyst"
-    ],
-    "id": "news:QCOM:rss:5382a4c8-02a3-3b23-beaa-256ba5948fec",
-    "type": "news",
-    "sym": "QCOM",
-    "summary": "Baird has trimmed its financial estimates for Qualcomm Inc (NASDAQ:QCOM, XETRA:QCI) to remove a previously assumed custom artificial intelligence (AI) chip engagement with ByteDance, but maintained its 'outperform' rating and $300 price target. The analyst said Qualcomm had not identified its...",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "9% Upside for Home Depot Even After a Target Cut? Goldman Sachs Thinks So, and Here’s How",
-    "time": "2026-11-18T18:27:51+00:00",
-    "link": "https://www.tikr.com/blog/9-upside-for-home-depot-even-after-a-target-cut-goldman-sachs-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261118-6pvx3vx9&.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "analyst"
-    ],
-    "id": "news:GS:rss:acf8dbf8-f24c-3e9e-9d31-99fc5cda5681",
-    "type": "news",
-    "sym": "GS",
-    "summary": "Key TakeawaysGoldman Sachs kept its Buy rating on Home Depot after the third-quarter report but cut its price target to $371 from $377, 9% above the Nov. 17 close.",
-    "seen": "2026-11-18T19:35:48+00:00"
-  },
-  {
-    "title": "Ford begins EV battery cell production in the U.S. with China’s tech",
-    "time": "2026-11-18T18:27:41+00:00",
-    "link": "https://finance.yahoo.com/technology/articles/ford-begins-ev-battery-cell-182741966.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:F:rss:e231f579-01b3-3582-81b1-3c5944de4486",
-    "type": "news",
-    "sym": "F",
-    "summary": "Investing.com -- Ford Motor has begun manufacturing battery cells at its Michigan facility for upcoming electric vehicles, using technology licensed from Chinese battery manufacturer CATL.",
-    "seen": "2026-11-18T19:35:48+00:00"
   }
 ]

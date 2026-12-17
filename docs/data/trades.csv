@@ -27,3 +27,5 @@ zeit,aktion,ticker,stück,kurs_usd,eurusd,wert_eur,gewinn_eur,grund
 2026-11-18T15:30:36+00:00,VERKAUF,EL,0.730722,103.81,1.0971,69.14,-5.45,Stop-Loss: Kurs 103.81 $ ist unter die Verlustgrenze von 104.27 $ gefallen
 2026-12-03T16:03:02+00:00,VERKAUF,MCO,0.169816,479.50,1.0828,75.20,0.20,"Score auf -7 gefallen (Grenze -4), schwach bei: Signale -1, Momentum -2, Volumen -3, Intraday -1"
 2026-12-03T16:03:02+00:00,KAUF,ARGX,0.065964,1180.27,1.0828,71.90,,"Alle Kaufregeln erfüllt, Score 12 (Signale +2, Trend +3, Volumen +5, Intraday +2)"
+2026-12-17T18:36:59+00:00,VERKAUF,KHC,3.399471,23.13,1.0718,73.36,-1.64,"Trailing-Stop: Kurs 23.13 $ ist unter 23.49 $ gefallen (Hoch seit Kauf: 26.59 $), Gewinn gesichert"
+2026-12-17T18:36:59+00:00,VERKAUF,CB,0.228094,350.93,1.0718,74.68,-0.32,"Trailing-Stop: Kurs 350.93 $ ist unter 351.97 $ gefallen (Hoch seit Kauf: 382.75 $), Gewinn gesichert"

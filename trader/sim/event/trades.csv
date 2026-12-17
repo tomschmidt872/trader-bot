@@ -108,3 +108,8 @@ zeit,aktion,ticker,stück,kurs_usd,eurusd,wert_eur,gewinn_eur,grund,richtung,heb
 2026-12-03T16:08:15+00:00,ERÖFFNEN,PANW,1.854484,469.46,1.0828,804.03,,"Long: Kurssprung 16,0 % mit 3,9x Volumen ohne bekannte Meldung",Long,5,160.81
 2026-12-03T16:08:15+00:00,ERÖFFNEN,IBM,3.199851,271.81,1.0828,803.23,,"Long: Kurssprung 7,6 % mit 4,6x Volumen ohne bekannte Meldung",Long,5,160.65
 2026-12-03T16:08:15+00:00,ERÖFFNEN,SNOW,3.052186,284.67,1.0828,802.42,,"Short: Kurssprung -4,7 % mit 5,8x Volumen ohne bekannte Meldung",Short,5,160.48
+2026-12-17T18:42:22+00:00,SCHLIESSEN,PANW,1.854484,462.57,1.0718,800.36,-12.73,maximale Haltedauer von 4 Std. erreicht,Long,5,160.81
+2026-12-17T18:42:22+00:00,SCHLIESSEN,IBM,3.199851,270.09,1.0718,806.35,-5.93,maximale Haltedauer von 4 Std. erreicht,Long,5,160.65
+2026-12-17T18:42:22+00:00,SCHLIESSEN,SNOW,3.052186,289.36,1.0718,824.00,-14.17,maximale Haltedauer von 4 Std. erreicht,Short,5,160.48
+2026-12-17T18:42:22+00:00,ERÖFFNEN,MRNA,3.131831,263.11,1.0718,768.80,,"Long: Kurssprung 19,1 % mit 4,7x Volumen ohne bekannte Meldung",Long,5,153.76
+2026-12-17T18:42:22+00:00,ERÖFFNEN,KMX,14.579817,56.46,1.0718,768.03,,"Long: Kurssprung 14,2 % mit 2,6x Volumen ohne bekannte Meldung",Long,5,153.61

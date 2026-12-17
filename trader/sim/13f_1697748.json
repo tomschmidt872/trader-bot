@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-03",
+  "fetched": "2026-12-17",
   "data": {
     "source": "ARK Investment Management LLC 13F-HR, quarter ending 2026-09-30, filed 2026-11-13 (accession 0001104659-26-126785)",
     "as_of": "2026-09-30",
@@ -119,6 +119,16 @@
       }
     ],
     "skipped": [
+      {
+        "issuer": "ARK 21Shares Bitcoin ETF",
+        "ticker": null,
+        "why": "no ticker found (add it to trader/tickers.json or run with --figi)"
+      },
+      {
+        "issuer": "Personalis Inc",
+        "ticker": null,
+        "why": "no ticker found (add it to trader/tickers.json or run with --figi)"
+      },
       {
         "issuer": "ARK Active Autocallable Income",
         "ticker": null,
@@ -285,11 +295,6 @@
         "why": "outside the top 10"
       },
       {
-        "issuer": "ARK 21Shares Bitcoin ETF",
-        "ticker": "ARKB",
-        "why": "outside the top 10"
-      },
-      {
         "issuer": "Absci Corp",
         "ticker": "ABSI",
         "why": "outside the top 10"
@@ -302,11 +307,6 @@
       {
         "issuer": "Eli Lilly & Co",
         "ticker": "LLY",
-        "why": "outside the top 10"
-      },
-      {
-        "issuer": "Personalis Inc",
-        "ticker": "PSNL",
         "why": "outside the top 10"
       },
       {
