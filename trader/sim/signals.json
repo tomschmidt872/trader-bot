@@ -4080,6 +4080,50 @@
       "amount_low": 15001,
       "filed": "2026-12-02",
       "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf"
+    },
+    {
+      "doc_id": "20038047",
+      "member": "Hon. Thomas H. Kean Jr",
+      "ticker": "AKAM",
+      "type": "P",
+      "date": "2026-11-25",
+      "amount": "$1,001 - $15,000",
+      "amount_low": 1001,
+      "filed": "2026-12-17",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
+    },
+    {
+      "doc_id": "20038047",
+      "member": "Hon. Thomas H. Kean Jr",
+      "ticker": "FIS",
+      "type": "S",
+      "date": "2026-11-10",
+      "amount": "$1,001 - $15,000",
+      "amount_low": 1001,
+      "filed": "2026-12-17",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
+    },
+    {
+      "doc_id": "20038047",
+      "member": "Hon. Thomas H. Kean Jr",
+      "ticker": "MTZ",
+      "type": "P",
+      "date": "2026-11-03",
+      "amount": "$1,001 - $15,000",
+      "amount_low": 1001,
+      "filed": "2026-12-17",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
+    },
+    {
+      "doc_id": "20038047",
+      "member": "Hon. Thomas H. Kean Jr",
+      "ticker": "TLN",
+      "type": "P",
+      "date": "2026-11-10",
+      "amount": "$1,001 - $15,000",
+      "amount_low": 1001,
+      "filed": "2026-12-17",
+      "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf"
     }
   ]
 }

@@ -113,3 +113,5 @@ zeit,aktion,ticker,stück,kurs_usd,eurusd,wert_eur,gewinn_eur,grund,richtung,heb
 2026-12-17T18:42:22+00:00,SCHLIESSEN,SNOW,3.052186,289.36,1.0718,824.00,-14.17,maximale Haltedauer von 4 Std. erreicht,Short,5,160.48
 2026-12-17T18:42:22+00:00,ERÖFFNEN,MRNA,3.131831,263.11,1.0718,768.80,,"Long: Kurssprung 19,1 % mit 4,7x Volumen ohne bekannte Meldung",Long,5,153.76
 2026-12-17T18:42:22+00:00,ERÖFFNEN,KMX,14.579817,56.46,1.0718,768.03,,"Long: Kurssprung 14,2 % mit 2,6x Volumen ohne bekannte Meldung",Long,5,153.61
+2026-12-18T18:25:44+00:00,SCHLIESSEN,MRNA,3.131831,245.85,1.0689,720.34,-51.26,"Stop bei 248,21 $ erreicht",Long,5,153.76
+2026-12-18T18:25:44+00:00,SCHLIESSEN,KMX,14.579817,60.17,1.0689,820.79,49.85,maximale Haltedauer von 4 Std. erreicht,Long,5,153.61

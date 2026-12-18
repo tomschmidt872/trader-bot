@@ -1,5 +1,35 @@
 [
   {
+    "id": "etrade:2026-12-18T18:25:44+00:00:SCHLIESSEN:KMX",
+    "type": "trade",
+    "sym": "KMX",
+    "time": "2026-12-18T18:25:44+00:00",
+    "seen": "2026-12-18T18:25:44+00:00",
+    "tone": 0,
+    "title": "Event-Bot: Schliessen Long KMX (5x) – 49,85 €",
+    "detail": "maximale Haltedauer von 4 Std. erreicht"
+  },
+  {
+    "id": "etrade:2026-12-18T18:25:44+00:00:SCHLIESSEN:MRNA",
+    "type": "trade",
+    "sym": "MRNA",
+    "time": "2026-12-18T18:25:44+00:00",
+    "seen": "2026-12-18T18:25:44+00:00",
+    "tone": 0,
+    "title": "Event-Bot: Schliessen Long MRNA (5x) – -51,26 €",
+    "detail": "Stop bei 248,21 $ erreicht"
+  },
+  {
+    "id": "trade:2026-12-18T18:20:56+00:00:VERKAUF:KO",
+    "type": "trade",
+    "sym": "KO",
+    "time": "2026-12-18T18:20:56+00:00",
+    "title": "Bot: VERKAUF KO für 77,35 €",
+    "detail": "Score auf -4 gefallen (Grenze -4), schwach bei: Momentum -1, Volumen -3",
+    "tone": -1,
+    "seen": "2026-12-18T18:20:56+00:00"
+  },
+  {
     "id": "etrade:2026-12-17T18:42:22+00:00:ERÖFFNEN:KMX",
     "type": "trade",
     "sym": "KMX",
@@ -78,6 +108,189 @@
     "detail": "S&P 500 unter 200-Tage-Linie; VIX 20.5: ruhig",
     "tone": -1,
     "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "congress:20038047:AKAM:P:2026-11-25",
+    "type": "congress",
+    "sym": "AKAM",
+    "time": "2026-12-17T12:00:00+00:00",
+    "title": "Hon. Thomas H. Kean Jr kauft AKAM ($1,001 - $15,000), gehandelt am 2026-11-25",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf",
+    "tone": 1,
+    "seen": "2026-12-18T18:20:56+00:00"
+  },
+  {
+    "id": "congress:20038047:FIS:S:2026-11-10",
+    "type": "congress",
+    "sym": "FIS",
+    "time": "2026-12-17T12:00:00+00:00",
+    "title": "Hon. Thomas H. Kean Jr verkauft FIS ($1,001 - $15,000), gehandelt am 2026-11-10",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf",
+    "tone": -1,
+    "seen": "2026-12-18T18:20:56+00:00"
+  },
+  {
+    "id": "congress:20038047:MTZ:P:2026-11-03",
+    "type": "congress",
+    "sym": "MTZ",
+    "time": "2026-12-17T12:00:00+00:00",
+    "title": "Hon. Thomas H. Kean Jr kauft MTZ ($1,001 - $15,000), gehandelt am 2026-11-03",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf",
+    "tone": 1,
+    "seen": "2026-12-18T18:20:56+00:00"
+  },
+  {
+    "id": "congress:20038047:TLN:P:2026-11-10",
+    "type": "congress",
+    "sym": "TLN",
+    "time": "2026-12-17T12:00:00+00:00",
+    "title": "Hon. Thomas H. Kean Jr kauft TLN ($1,001 - $15,000), gehandelt am 2026-11-10",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf",
+    "tone": 1,
+    "seen": "2026-12-18T18:20:56+00:00"
+  },
+  {
+    "id": "insider:0000796343-26-000185:S:2026-12-15:35326.0",
+    "type": "insider",
+    "sym": "ADBE",
+    "time": "2026-12-17T12:00:00+00:00",
+    "title": "NARAYEN SHANTANU (Aufsichtsrat/Direktor) verkauft 35.326 Aktien für 7.0 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-15 zu 198,11 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000185/",
+    "tone": -1,
+    "seen": "2026-12-18T18:20:56+00:00"
+  },
+  {
+    "id": "insider:0000796343-26-000185:S:2026-12-15:19676.0",
+    "type": "insider",
+    "sym": "ADBE",
+    "time": "2026-12-17T12:00:00+00:00",
+    "title": "NARAYEN SHANTANU (Aufsichtsrat/Direktor) verkauft 19.676 Aktien für 3.9 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-15 zu 198,95 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000185/",
+    "tone": -1,
+    "seen": "2026-12-18T18:20:56+00:00"
+  },
+  {
+    "id": "insider:0000796343-26-000185:S:2026-12-16:9301.0",
+    "type": "insider",
+    "sym": "ADBE",
+    "time": "2026-12-17T12:00:00+00:00",
+    "title": "NARAYEN SHANTANU (Aufsichtsrat/Direktor) verkauft 9.301 Aktien für 1.8 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-16 zu 196,60 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000185/",
+    "tone": -1,
+    "seen": "2026-12-18T18:20:56+00:00"
+  },
+  {
+    "id": "insider:0000796343-26-000185:S:2026-12-16:6310.0",
+    "type": "insider",
+    "sym": "ADBE",
+    "time": "2026-12-17T12:00:00+00:00",
+    "title": "NARAYEN SHANTANU (Aufsichtsrat/Direktor) verkauft 6.310 Aktien für 1.2 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-16 zu 197,57 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000185/",
+    "tone": -1,
+    "seen": "2026-12-18T18:20:56+00:00"
+  },
+  {
+    "id": "insider:0000796343-26-000185:S:2026-12-16:12791.0",
+    "type": "insider",
+    "sym": "ADBE",
+    "time": "2026-12-17T12:00:00+00:00",
+    "title": "NARAYEN SHANTANU (Aufsichtsrat/Direktor) verkauft 12.791 Aktien für 2.6 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-16 zu 199,79 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000185/",
+    "tone": -1,
+    "seen": "2026-12-18T18:20:56+00:00"
+  },
+  {
+    "id": "insider:0000796343-26-000185:S:2026-12-16:7362.0",
+    "type": "insider",
+    "sym": "ADBE",
+    "time": "2026-12-17T12:00:00+00:00",
+    "title": "NARAYEN SHANTANU (Aufsichtsrat/Direktor) verkauft 7.362 Aktien für 1.5 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-16 zu 200,41 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000185/",
+    "tone": -1,
+    "seen": "2026-12-18T18:20:56+00:00"
+  },
+  {
+    "id": "insider:0000002488-26-000231:S:2026-12-15:7920.0",
+    "type": "insider",
+    "sym": "AMD",
+    "time": "2026-12-17T12:00:00+00:00",
+    "title": "Su Lisa T (Aufsichtsrat/Direktor, Chair, President & CEO) verkauft 7.920 Aktien für 3.2 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-15 zu 410,05 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000231/",
+    "tone": -1,
+    "seen": "2026-12-18T18:20:56+00:00"
+  },
+  {
+    "id": "insider:0000002488-26-000231:S:2026-12-15:32080.0",
+    "type": "insider",
+    "sym": "AMD",
+    "time": "2026-12-17T12:00:00+00:00",
+    "title": "Su Lisa T (Aufsichtsrat/Direktor, Chair, President & CEO) verkauft 32.080 Aktien für 13.2 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-15 zu 411,08 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000231/",
+    "tone": -1,
+    "seen": "2026-12-18T18:20:56+00:00"
+  },
+  {
+    "id": "insider:0000002488-26-000229:S:2026-12-15:4238.0",
+    "type": "insider",
+    "sym": "AMD",
+    "time": "2026-12-17T12:00:00+00:00",
+    "title": "Norrod Forrest Eugene (EVP,Networking & Systems Strat) verkauft 4.238 Aktien für 1.8 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-15 zu 419,27 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000229/",
+    "tone": -1,
+    "seen": "2026-12-18T18:20:56+00:00"
+  },
+  {
+    "id": "insider:0001628280-26-080136:S:2026-12-16:9696.0",
+    "type": "insider",
+    "sym": "INTU",
+    "time": "2026-12-17T12:00:00+00:00",
+    "title": "Hanebrink Anton (EVP, Corp Strategy and Dev) verkauft 9.696 Aktien für 2.6 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-16 zu 265,97 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/896878/000162828026080136/",
+    "tone": -1,
+    "seen": "2026-12-18T18:20:56+00:00"
+  },
+  {
+    "id": "insider:0001628280-26-080136:S:2026-12-16:5648.0",
+    "type": "insider",
+    "sym": "INTU",
+    "time": "2026-12-17T12:00:00+00:00",
+    "title": "Hanebrink Anton (EVP, Corp Strategy and Dev) verkauft 5.648 Aktien für 1.5 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-16 zu 269,24 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/896878/000162828026080136/",
+    "tone": -1,
+    "seen": "2026-12-18T18:20:56+00:00"
+  },
+  {
+    "id": "insider:0001708062-26-000017:S:2026-12-16:13417.0",
+    "type": "insider",
+    "sym": "MDT",
+    "time": "2026-12-17T12:00:00+00:00",
+    "title": "KIIL HARRY SKIP (EVP & President Cardiovascular) verkauft 13.417 Aktien für 1.3 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-16 zu 94,72 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1613103/000170806226000017/",
+    "tone": -1,
+    "seen": "2026-12-18T18:20:56+00:00"
+  },
+  {
+    "id": "insider:0001823952-26-000028:S:2026-12-15:5932.0",
+    "type": "insider",
+    "sym": "PLTR",
+    "time": "2026-12-17T12:00:00+00:00",
+    "title": "Moore Alexander D. (Aufsichtsrat/Direktor) verkauft 5.932 Aktien für 1.1 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-15 zu 179,34 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1321655/000182395226000028/",
+    "tone": -1,
+    "seen": "2026-12-18T18:20:56+00:00"
   },
   {
     "id": "congress:20037968:SVBT:S:2026-11-20",
@@ -1574,6 +1787,17 @@
     "seen": "2026-12-17T18:36:59+00:00"
   },
   {
+    "id": "insider:0001104659-26-135696:S:2026-12-07:2897.5",
+    "type": "insider",
+    "sym": "TSLA",
+    "time": "2026-12-08T12:00:00+00:00",
+    "title": "Taneja Vaibhav (Chief Financial Officer) verkauft 2.898 Aktien für 1.1 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-07 zu 364,72 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926135696/",
+    "tone": -1,
+    "seen": "2026-12-18T18:20:56+00:00"
+  },
+  {
     "id": "congress:20037987:SPGI:P:2026-11-02",
     "type": "congress",
     "sym": "SPGI",
@@ -1666,6 +1890,50 @@
     "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf",
     "tone": -1,
     "seen": "2026-12-17T18:36:59+00:00"
+  },
+  {
+    "id": "insider:0001403161-26-000170:S:2026-12-03:6902.0",
+    "type": "insider",
+    "sym": "V",
+    "time": "2026-12-04T12:00:00+00:00",
+    "title": "Fabara Paul D (CHIEF RISK & CLIENT SVCS OFC) verkauft 6.902 Aktien für 2.9 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-03 zu 423,99 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000170/",
+    "tone": -1,
+    "seen": "2026-12-18T18:20:56+00:00"
+  },
+  {
+    "id": "insider:0001403161-26-000169:S:2026-12-03:10880.0",
+    "type": "insider",
+    "sym": "V",
+    "time": "2026-12-04T12:00:00+00:00",
+    "title": "Taneja Rajat (PRESIDENT, TECHNOLOGY) verkauft 10.880 Aktien für 4.6 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-03 zu 424,03 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000169/",
+    "tone": -1,
+    "seen": "2026-12-18T18:20:56+00:00"
+  },
+  {
+    "id": "insider:0001403161-26-000169:S:2026-12-03:4187.0",
+    "type": "insider",
+    "sym": "V",
+    "time": "2026-12-04T12:00:00+00:00",
+    "title": "Taneja Rajat (PRESIDENT, TECHNOLOGY) verkauft 4.187 Aktien für 1.8 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-03 zu 426,28 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000169/",
+    "tone": -1,
+    "seen": "2026-12-18T18:20:56+00:00"
+  },
+  {
+    "id": "insider:0001403161-26-000169:S:2026-12-03:4172.0",
+    "type": "insider",
+    "sym": "V",
+    "time": "2026-12-04T12:00:00+00:00",
+    "title": "Taneja Rajat (PRESIDENT, TECHNOLOGY) verkauft 4.172 Aktien für 1.8 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-03 zu 426,87 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000169/",
+    "tone": -1,
+    "seen": "2026-12-18T18:20:56+00:00"
   },
   {
     "id": "etrade:2026-12-03T16:08:15+00:00:ERÖFFNEN:SNOW",
@@ -18702,398 +18970,6 @@
     "type": "news",
     "sym": "META",
     "summary": "Meta Platforms (META) has suspended its plan to issue a new class of non-voting shares as it faces o",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Intel and Microsoft agree long-term deal on Azure cloud hardware",
-    "time": "2026-11-19T10:19:08+00:00",
-    "link": "https://www.verdict.co.uk/intel-microsoft-deal-azure-cloud/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "deal"
-    ],
-    "id": "news:INTC:rss:50828aa3-5db6-3a46-a853-8099718b0216",
-    "type": "news",
-    "sym": "INTC",
-    "summary": "The expanded partnership brings advanced packaging, next-generation Xeon chips, and enhanced memory and security capabilities to Azure.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "STAG Industrial (STAG) Stock Still Looks Cheap Following A Flat Stretch",
-    "time": "2026-11-19T10:14:28+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/stag-industrial-stag-stock-still-101428445.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:STAG:rss:a7ff875a-1a63-31a4-95c1-e8486e2bd765",
-    "type": "news",
-    "sym": "STAG",
-    "summary": "STAG Industrial has delivered a 15.4% total return over the past 3 years, yet its recent flat stretch raises a simple question for investors who care about cash flows. Is the current share price around US$36.68 still in line with what the business can reasonably generate in cash over time? A 15.4% g",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Poppi’s founders sold to PepsiCo for $1.95 billion. Now they’re taking on Gatorade with Jetty",
-    "time": "2026-11-19T10:12:00+00:00",
-    "link": "https://finance.yahoo.com/small-business/articles/poppi-founders-sold-pepsico-1-101200834.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:PEP:rss:708953f2-6ce6-3b52-a194-d324c22b6aa2",
-    "type": "news",
-    "sym": "PEP",
-    "summary": "Allison and Stephen Ellsworth are self-funding the electrolyte brand with $2.5 million and pitching it to millennial moms and Gen Z, not marathoners.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Pfizer Will Pay Its 352nd Straight Quarterly Dividend on Dec. 7. Here's What It Would Take to Break the Streak.",
-    "time": "2026-11-19T10:04:00+00:00",
-    "link": "https://www.fool.com/investing/2026/11/19/pfizer-will-pay-its-352nd-straight-quarterly-divid/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "capital"
-    ],
-    "id": "news:PFE:rss:7ec9297c-bb7c-3e9a-be8b-c37cd6ac929e",
-    "type": "news",
-    "sym": "PFE",
-    "summary": "Pfizer's dividend streak spans 88 years, and it would take a perfect storm to end it.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Market Chatter: Tesla to Continue Boosting Production at China Factory",
-    "time": "2026-11-19T09:49:49+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-tesla-continue-boosting-094949764.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:TSLA:rss:a5d183f3-454f-3ccd-8e22-0fb2b279b89c",
-    "type": "news",
-    "sym": "TSLA",
-    "summary": "Tesla (TSLA) Chief Executive Elon Musk said the company plans to keep increasing production at its S",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "TGT Stock Heads For Best Year Since 2019: Does Its Q3 Turnaround Justify The Premium?",
-    "time": "2026-11-19T09:47:49+00:00",
-    "link": "https://stocktwits.com/news-articles/markets/equity/tgt-stock-heads-for-best-year-since-2019-does-its-q3-turnaround-justify-the-premium/cNbiPwhR9it?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:TGT:rss:ea8aa79c-a321-3cc1-bbf0-80854f42c59c",
-    "type": "news",
-    "sym": "TGT",
-    "summary": "Target’s stronger traffic, digital sales, and raised outlook are fueling turnaround momentum.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "While Moderna sank 17%, this generic drugmaker quietly jumped 64%",
-    "time": "2026-11-19T09:27:25+00:00",
-    "link": "https://finance.yahoo.com/healthcare/articles/while-moderna-sank-17-generic-092725720.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:MRNA:rss:79925c16-8c99-30da-ae27-b47ea6093120",
-    "type": "news",
-    "sym": "MRNA",
-    "summary": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Warren Buffett Paid $1.3 Billion for Coca-Cola. Here's What It Now Pays Berkshire Hathaway in Yearly Dividends.",
-    "time": "2026-11-19T09:25:02+00:00",
-    "link": "https://www.fool.com/investing/2026/11/19/warren-buffett-paid-usd1-3-billion-coca-cola-pays-berkshire-hathaway-dividends/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "capital"
-    ],
-    "id": "news:BRK-B:rss:a7c7bb18-7d8a-3040-bb79-66272331de57",
-    "type": "news",
-    "sym": "BRK-B",
-    "summary": "The yearly dividends it pays today show how rewarding dividend investing can be.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Campaign Urges Ripple to Burn $30B in XRP as Analyst Cites Tesla in $70 XRP Call",
-    "time": "2026-11-19T09:19:34+00:00",
-    "link": "https://www.ccn.com/news/crypto/campaign-urges-ripple-to-burn-30b-in-xrp-as-analyst-cites-tesla-in-70-xrp-call/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:TSLA:rss:363f7ae1-a8bc-3f2a-a2b9-ffcc2a0f3b68",
-    "type": "news",
-    "sym": "TSLA",
-    "summary": "The Make XRP Great Again campaign urged Ripple to burn 31.1 billion escrowed XRP by the end of March 2027. Chart analyst EGRAG Crypto separately…",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Why Is Okta (OKTA) Betting On Frictionless Identity And AI Security?",
-    "time": "2026-11-19T09:13:25+00:00",
-    "link": "https://finance.yahoo.com/technology/ai/articles/why-okta-okta-betting-frictionless-091325854.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:OKTA:rss:7899308e-5db6-35c4-bbd2-8f8a12b86fa6",
-    "type": "news",
-    "sym": "OKTA",
-    "summary": "Okta (NasdaqGS:OKTA) highlighted frictionless identity as a priority for customer sign-ups in its 2026 Customer Identity Trends Report, according to the CMO. The report outlines how sign-up friction affects customer journeys and offers data-backed guidance for businesses designing digital onboarding",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Target lifts full-year sales outlook after Q3 growth",
-    "time": "2026-11-19T09:11:55+00:00",
-    "link": "https://www.retail-insight-network.com/news/target-lifts-full-year-sales-outlook-2/?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:TGT:rss:6be00f09-3e1b-35cc-a06e-918dfb0932a4",
-    "type": "news",
-    "sym": "TGT",
-    "summary": "In the third quarter ended 31 October 2026, Target’s net sales rose 7.1% to $27.06bn.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Moderna (MRNA) Dropped, So What Is Behind The Latest Attention?",
-    "time": "2026-11-19T09:11:20+00:00",
-    "link": "https://finance.yahoo.com/healthcare/articles/moderna-mrna-dropped-behind-latest-091120954.html?.tsrc=rss",
-    "tone": -1,
-    "source": "Yahoo Finance",
-    "tags": [
-      "deal"
-    ],
-    "id": "news:MRNA:rss:1e80b0c3-ca2e-3dbc-8e9c-9ec45994617a",
-    "type": "news",
-    "sym": "MRNA",
-    "summary": "Moderna (MRNA) just reworked its debt deal, cutting interest margins on existing and delayed draw term loans by 0.75 percentage points, and pushing key maturities and borrowing availability further into the next decade. Moderna sits at US$196.79 after a sharp 1-day share price return of down 4.84% a",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Berkshire Hathaway (BRK.A) Stock May Be 25% Undervalued Following $9.6 Billion Buybacks",
-    "time": "2026-11-19T09:08:07+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-brk-stock-may-090807736.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:BRK-B:rss:d4e2a727-e7b0-309e-a684-9251c08c4558",
-    "type": "news",
-    "sym": "BRK-B",
-    "summary": "Berkshire Hathaway is trading near record territory after a long run in the share price, which raises a simple question for investors who think about value through returns on capital. Are buyers today paying a price that is still aligned with what this conglomerate actually earns on the money it dep",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "NVDA, INTC Stocks Ease Post 5-Day Rout: After Meeting Xi Jinping, Trump Says Nvidia Blackwell Chips Could Reach China Within 2-3 Years",
-    "time": "2026-11-19T08:33:56+00:00",
-    "link": "https://stocktwits.com/news-articles/markets/equity/nvda-intc-stocks-ease-post-5-day-rout-after-meeting-xi-jinping-trump-says-nvidia-blackwell-chips-could-reach-china-within-2-3-years/cNbiTxFR9io?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:INTC:rss:81afcd6c-2f2f-3526-afa2-bb86bdbb4739",
-    "type": "news",
-    "sym": "INTC",
-    "summary": "Blackwell is Nvidia’s previous-generation AI GPU platform. Its successor, Vera Rubin, is now in production and beginning to ship.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "AI private markets platform FinBursa appoints Angelica Tigan as CRO to drive US and global growth",
-    "time": "2026-11-19T08:15:00+00:00",
-    "link": "https://finance.yahoo.com/technology/ai/articles/ai-private-markets-platform-finbursa-081500160.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "people"
-    ],
-    "id": "news:BLK:rss:44f9a600-12a3-3c97-81a8-1853216cd9f8",
-    "type": "news",
-    "sym": "BLK",
-    "summary": "NEW YORK, Nov. 19, 2026 (GLOBE NEWSWIRE) -- Former BlackRock and eFront sales leader joins the agentic AI front office FinBursa, the intelligent front office for private markets, has appointed Angelica Tigan, a former BlackRock and eFront sales leader, as Chief Revenue Officer to lead its global com",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Why Is General Motors (GM) Looking Beyond Mary Barra For Its Next CEO?",
-    "time": "2026-11-19T08:14:59+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/why-general-motors-gm-looking-081459711.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "people"
-    ],
-    "id": "news:GM:rss:dd80e76d-b4d2-37ea-93d8-4e85d7336327",
-    "type": "news",
-    "sym": "GM",
-    "summary": "General Motors (NasdaqGS:GM) has started a search for a possible successor to CEO Mary Barra using an external executive talent firm. The board is reviewing both internal leadership and outside executives as potential candidates for the top role. Mary Barra remains in position while the succession p",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Is Okta (OKTA) Fully Valued Following Its Cybersecurity Fueled Rally?",
-    "time": "2026-11-19T08:12:48+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/okta-okta-fully-valued-following-081248720.html?.tsrc=rss",
-    "tone": 1,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:OKTA:rss:b96f982e-8dec-3b3d-bafe-3851c428d940",
-    "type": "news",
-    "sym": "OKTA",
-    "summary": "What sparked the latest move in Okta stock Okta (OKTA) jumped 12.07% to close at US$195.61, with an extra 3.27% move after hours, after investors rotated into cybersecurity stocks following Palo Alto Networks' earnings update. The sharp swing put Okta back on traders' screens and set up a fresh deba",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "General Mills (GIS) Reviews International Ice Cream Business Outside North America",
-    "time": "2026-11-19T08:12:42+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/general-mills-gis-reviews-international-081242895.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:GIS:rss:11852d43-c8c2-32d2-a1fc-f517aece8767",
-    "type": "news",
-    "sym": "GIS",
-    "summary": "General Mills (NYSE:GIS) is reviewing options for its international Haagen-Dazs ice cream business outside North America. The review could include a sale, joint venture, or restructuring of Haagen-Dazs operations in markets such as Europe and Asia. Management has framed the process as part of a wide",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Morgan Stanley Sees $1 Trillion AI Funding Wave, Warns of Power Bottleneck",
-    "time": "2026-11-19T08:12:13+00:00",
-    "link": "https://www.marketbeat.com/instant-alerts/event-morgan-stanley-sees-1-trillion-ai-funding-wave-warns-of-power-bottleneck-2026-11-19/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-    "tone": -1,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:MS:rss:90935bb7-a624-36a7-9a67-69d177403a68",
-    "type": "news",
-    "sym": "MS",
-    "summary": "Morgan Stanley (NYSE:MS) Co-President Dan Simkowitz said the firm sees enough capital to finance the artificial intelligence buildout, but warned that demand for funding could raise financing costs for other borrowers and that power supply remains a constraint. Speaking with Magdalena Stoklosa, Mor",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Oracle And 2 Other Crypto Stocks To Own",
-    "time": "2026-11-19T08:11:22+00:00",
-    "link": "https://finance.yahoo.com/markets/crypto/articles/oracle-2-other-crypto-stocks-081122122.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:ORCL:rss:28b7c194-f34e-3b7e-b8b2-f2a504a57052",
-    "type": "news",
-    "sym": "ORCL",
-    "summary": "Anthropic’s record breaking IPO, with a valuation reported around US$1.5b, has pushed digital infrastructure and transaction technology back into the spotlight. Crypto and blockchain platforms sit close to this debate because they aim to move value as easily as information. That gap between old rail",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Qualcomm (QCOM) Stock May Be Below Fair Value After AI Revenue Targets",
-    "time": "2026-11-19T08:10:10+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-qcom-stock-may-below-081010117.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:QCOM:rss:c2a3eef1-c575-3041-819e-49d6aca4673d",
-    "type": "news",
-    "sym": "QCOM",
-    "summary": "QUALCOMM has seen a mixed few years on the market, with the share price moving but the real story sitting in the cash that the business can generate. The question for you now is whether the current US$159.81 price tag lines up with what its future cash flows suggest, especially after the latest swin",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "CF Industries (CF) Stock Still Looks Undervalued on Earnings",
-    "time": "2026-11-19T08:09:00+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/cf-industries-cf-stock-still-080900192.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "earnings"
-    ],
-    "id": "news:CF:rss:dce2fea7-e875-353c-8a31-173217b08c40",
-    "type": "news",
-    "sym": "CF",
-    "summary": "CF Industries Holdings has had a strong run over the past few years, which now puts a spotlight on whether the current share price lines up with what its earnings can support. After a series of solid operating updates and sizeable nitrogen market tailwinds, the question is how much of that earnings ",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Tesla to continue increasing China production, state media reports",
-    "time": "2026-11-19T07:44:13+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-continue-increasing-china-production-074413868.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "people"
-    ],
-    "id": "news:TSLA:rss:0224daa9-e8e0-3f56-88ae-5d39704cc0bc",
-    "type": "news",
-    "sym": "TSLA",
-    "summary": "Investing.com-- Tesla plans to continue increasing production in China, CCTV-affiliated Yuyuan Tantian reported on Thursday, citing CEO Elon Musk’s meeting with officials in Shenzhen.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "David Ellison Calls Elon Musk’s $1 Billion Investment ‘an Honor and a Privilege,’ Open to Future Starlink Collaboration",
-    "time": "2026-11-19T07:32:51+00:00",
-    "link": "https://finance.yahoo.com/media-advertising/articles/david-ellison-calls-elon-musk-073251041.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "deal",
-      "people"
-    ],
-    "id": "news:TSLA:rss:69463cca-3b71-3a41-9502-d7204c530d59",
-    "type": "news",
-    "sym": "TSLA",
-    "summary": "Skydance Corp. (NYSE:SKYD) CEO David Ellison confirmed that Elon Musk invested in the media conglomerate formed by Paramount’s takeover of Warner Bros. Discovery, calling the Tesla Inc. (NASDAQ:TSLA) and Space Exploration Technologies Corp. (NASDAQ:SPCX) chief \"the greatest entrepreneur of our time.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Emerson Electric (EMR) Completed A €750 Million Eurobond Offering",
-    "time": "2026-11-19T07:14:57+00:00",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/emerson-electric-emr-completed-750-071457291.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "deal",
-      "capital"
-    ],
-    "id": "news:EMR:rss:16fcf4d7-e61a-3d1f-920d-0c3d82959b63",
-    "type": "news",
-    "sym": "EMR",
-    "summary": "Emerson Electric (NYSE:EMR) completed a large Eurobond fixed income offering in the European market in recent days. The industrial group also filed a new universal shelf registration, refreshing its capacity to issue securities in the future. Together, the Eurobond deal and new shelf registration re",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "What Is U.S. Bancorp (USB) Signaling With Its $240 Million Housing Fund?",
-    "time": "2026-11-19T07:14:34+00:00",
-    "link": "https://finance.yahoo.com/real-estate/articles/u-bancorp-usb-signaling-240-071434078.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:USB:rss:bbc49423-39a1-31f6-8a3f-318869c241ae",
-    "type": "news",
-    "sym": "USB",
-    "summary": "U.S. Bancorp (NYSE:USB) launched a $240 million Low Income Housing Tax Credit fund to finance affordable housing projects. The new LIHTC vehicle nearly doubles the equity raised in U.S. Bank's inaugural affordable housing fund. Capital from the fund is earmarked to support 1,099 income restricted un",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Circle Internet Group (CRCL) Ties USDC Push In Africa To A Multi Year Deal",
-    "time": "2026-11-19T07:14:26+00:00",
-    "link": "https://finance.yahoo.com/markets/crypto/articles/circle-internet-group-crcl-ties-071426885.html?.tsrc=rss",
-    "tone": 0,
-    "source": "Yahoo Finance",
-    "tags": [
-      "deal"
-    ],
-    "id": "news:CRCL:rss:0a1844fd-7bf1-364f-9ce2-fa9aaca817e5",
-    "type": "news",
-    "sym": "CRCL",
-    "summary": "Circle Internet Group (NYSE:CRCL) has entered a multi-year partnership with Global Citizen to promote USDC-based digital payments across Africa. The collaboration focuses on expanding economic opportunity in African markets through digital financial tools tied to Global Citizen events and campaigns.",
-    "seen": "2026-11-19T14:33:59+00:00"
-  },
-  {
-    "title": "Vistra Just Dropped 16% in a Month, but Its Plans Always Had “a More Conservative View of the AI Build-Out”",
-    "time": "2026-11-19T07:13:39+00:00",
-    "link": "https://www.tikr.com/blog/vistra-stock-drop-texas-data-center-moratorium-buy-or-sell?ref=yahoofinance&tlnk=yf-261119-3rqgw84c&.tsrc=rss",
-    "tone": -1,
-    "source": "Yahoo Finance",
-    "tags": [],
-    "id": "news:VST:rss:b1f554ad-fcf4-39a8-b249-043fe5081221",
-    "type": "news",
-    "sym": "VST",
-    "summary": "Key TakeawaysVistra (VST:NYSE) stock is down 16% in the past month, as Texas elected a governor who wants to pause new data centers, and AI-power stocks like GE Vernova (GEV:NYSE) sold off. Its Nov.",
     "seen": "2026-11-19T14:33:59+00:00"
   }
 ]
