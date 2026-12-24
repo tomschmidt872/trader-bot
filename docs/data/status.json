@@ -1,12 +1,12 @@
 {
-  "checked": "2026-12-23T19:41:28+00:00",
+  "checked": "2026-12-24T00:44:31+00:00",
   "market": {
-    "now_new_york": "2026-12-23 14:41",
+    "now_new_york": "2026-12-23 19:44",
     "date": "2026-12-23",
     "weekday": "Wednesday",
     "calendar_known": true,
-    "open": true,
-    "reason": "regular session",
+    "open": false,
+    "reason": "after the close",
     "early_close": null,
     "opens": "09:30",
     "closes": "16:00",
