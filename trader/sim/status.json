@@ -1,15 +1,13 @@
 {
-  "checked": "2026-12-25T00:38:55+00:00",
+  "checked": "2026-12-25T19:26:27+00:00",
   "market": {
-    "now_new_york": "2026-12-24 19:38",
-    "date": "2026-12-24",
-    "weekday": "Thursday",
+    "now_new_york": "2026-12-25 14:26",
+    "date": "2026-12-25",
+    "weekday": "Friday",
     "calendar_known": true,
     "open": false,
-    "reason": "after the close",
-    "early_close": "Christmas Eve",
-    "opens": "09:30",
-    "closes": "13:00",
+    "reason": "NYSE holiday: Christmas Day",
+    "early_close": null,
     "next_open": "2026-12-28 09:30"
   },
   "forced": false
