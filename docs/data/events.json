@@ -1,5 +1,80 @@
 [
   {
+    "id": "congress:20038113:MPC:P:2026-12-21",
+    "type": "congress",
+    "sym": "MPC",
+    "time": "2026-12-28T12:00:00+00:00",
+    "title": "Hon. David J. Taylor kauft MPC ($1,001 - $15,000), gehandelt am 2026-12-21",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf",
+    "tone": 1,
+    "seen": "2026-12-29T20:56:36+00:00"
+  },
+  {
+    "id": "congress:20038106:NVDA:S:2026-12-11",
+    "type": "congress",
+    "sym": "NVDA",
+    "time": "2026-12-23T12:00:00+00:00",
+    "title": "Hon. Dwight Evans verkauft NVDA ($1,001 - $15,000), gehandelt am 2026-12-11",
+    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf",
+    "tone": -1,
+    "seen": "2026-12-29T20:56:36+00:00"
+  },
+  {
+    "id": "insider:0001730168-26-000102:S:2026-12-21:18836.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-23T12:00:00+00:00",
+    "title": "TAN HOCK E (Aufsichtsrat/Direktor, President and CEO) verkauft 18.836 Aktien für 7.5 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-21 zu 395,96 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000102/",
+    "tone": -1,
+    "seen": "2026-12-29T20:56:36+00:00"
+  },
+  {
+    "id": "insider:0001730168-26-000102:S:2026-12-23:25000.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-23T12:00:00+00:00",
+    "title": "TAN HOCK E (Aufsichtsrat/Direktor, President and CEO) verkauft 25.000 Aktien für 9.8 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-23 zu 390,17 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000102/",
+    "tone": -1,
+    "seen": "2026-12-29T20:56:36+00:00"
+  },
+  {
+    "id": "insider:0001608425-26-000004:S:2026-12-21:9190.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-23T12:00:00+00:00",
+    "title": "Kawwas Charlie B (President, SSG) verkauft 9.190 Aktien für 3.6 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-21 zu 395,61 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000160842526000004/",
+    "tone": -1,
+    "seen": "2026-12-29T20:56:36+00:00"
+  },
+  {
+    "id": "insider:0001730168-26-000100:S:2026-12-23:12657.0",
+    "type": "insider",
+    "sym": "AVGO",
+    "time": "2026-12-23T12:00:00+00:00",
+    "title": "Brazeal Mark David (Chief Legal & Corp Affairs Ofc) verkauft 12.657 Aktien für 5.0 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-23 zu 398,77 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000100/",
+    "tone": -1,
+    "seen": "2026-12-29T20:56:36+00:00"
+  },
+  {
+    "id": "insider:0000909832-26-000197:S:2026-12-22:2473.087",
+    "type": "insider",
+    "sym": "COST",
+    "time": "2026-12-23T12:00:00+00:00",
+    "title": "Rubanenko Yoram (Executive Vice President) verkauft 2.473 Aktien für 2.6 Mio. $",
+    "detail": "Form 4 · gehandelt am 2026-12-22 zu 1043,20 $",
+    "link": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000197/",
+    "tone": -1,
+    "seen": "2026-12-29T20:56:36+00:00"
+  },
+  {
     "id": "insider:0001687890-26-000010:S:2026-12-21:7280.0",
     "type": "insider",
     "sym": "DE",
@@ -14927,76 +15002,6 @@
     "sym": "PYPL",
     "time": "2026-12-22T12:00:00+00:00",
     "title": "Hon. Lucia Kay Ms McBath kauft PYPL ($1,001 - $15,000), gehandelt am 2022-06-02",
-    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
-    "tone": 1,
-    "seen": "2026-12-23T19:41:28+00:00"
-  },
-  {
-    "id": "congress:20035402:PYPL:P:2022-05-31",
-    "type": "congress",
-    "sym": "PYPL",
-    "time": "2026-12-22T12:00:00+00:00",
-    "title": "Hon. Lucia Kay Ms McBath kauft PYPL ($1,001 - $15,000), gehandelt am 2022-05-31",
-    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
-    "tone": 1,
-    "seen": "2026-12-23T19:41:28+00:00"
-  },
-  {
-    "id": "congress:20035402:PYPL:S:2026-02-19",
-    "type": "congress",
-    "sym": "PYPL",
-    "time": "2026-12-22T12:00:00+00:00",
-    "title": "Hon. Lucia Kay Ms McBath verkauft PYPL ($1,001 - $15,000), gehandelt am 2026-02-19",
-    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
-    "tone": -1,
-    "seen": "2026-12-23T19:41:28+00:00"
-  },
-  {
-    "id": "congress:20035402:PYPL:S:2019-11-27",
-    "type": "congress",
-    "sym": "PYPL",
-    "time": "2026-12-22T12:00:00+00:00",
-    "title": "Hon. Lucia Kay Ms McBath verkauft PYPL ($1,001 - $15,000), gehandelt am 2019-11-27",
-    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
-    "tone": -1,
-    "seen": "2026-12-23T19:41:28+00:00"
-  },
-  {
-    "id": "congress:20035402:PYPL:P:2019-08-23",
-    "type": "congress",
-    "sym": "PYPL",
-    "time": "2026-12-22T12:00:00+00:00",
-    "title": "Hon. Lucia Kay Ms McBath kauft PYPL ($1,001 - $15,000), gehandelt am 2019-08-23",
-    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
-    "tone": 1,
-    "seen": "2026-12-23T19:41:28+00:00"
-  },
-  {
-    "id": "congress:20035402:PYPL:P:2019-10-29",
-    "type": "congress",
-    "sym": "PYPL",
-    "time": "2026-12-22T12:00:00+00:00",
-    "title": "Hon. Lucia Kay Ms McBath kauft PYPL ($1,001 - $15,000), gehandelt am 2019-10-29",
-    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
-    "tone": 1,
-    "seen": "2026-12-23T19:41:28+00:00"
-  },
-  {
-    "id": "congress:20035402:PYPL:S:2019-09-26",
-    "type": "congress",
-    "sym": "PYPL",
-    "time": "2026-12-22T12:00:00+00:00",
-    "title": "Hon. Lucia Kay Ms McBath verkauft PYPL ($1,001 - $15,000), gehandelt am 2019-09-26",
-    "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
-    "tone": -1,
-    "seen": "2026-12-23T19:41:28+00:00"
-  },
-  {
-    "id": "congress:20035402:PYPL:P:2025-08-07",
-    "type": "congress",
-    "sym": "PYPL",
-    "time": "2026-12-22T12:00:00+00:00",
-    "title": "Hon. Lucia Kay Ms McBath kauft PYPL ($1,001 - $15,000), gehandelt am 2025-08-07",
     "link": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
     "tone": 1,
     "seen": "2026-12-23T19:41:28+00:00"

@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-29",
   "data": {
     "source": "ARK Investment Management LLC 13F-HR, quarter ending 2026-09-30, filed 2026-11-13 (accession 0001104659-26-126785)",
     "as_of": "2026-09-30",
@@ -140,7 +140,17 @@
         "why": "no ticker found (add it to trader/tickers.json or run with --figi)"
       },
       {
+        "issuer": "Iridium Communications Inc",
+        "ticker": null,
+        "why": "no ticker found (add it to trader/tickers.json or run with --figi)"
+      },
+      {
         "issuer": "Camtek Ltd/Israel",
+        "ticker": null,
+        "why": "no ticker found (add it to trader/tickers.json or run with --figi)"
+      },
+      {
+        "issuer": "Sol-Gel Technologies Ltd",
         "ticker": null,
         "why": "no ticker found (add it to trader/tickers.json or run with --figi)"
       },
@@ -645,11 +655,6 @@
         "why": "outside the top 10"
       },
       {
-        "issuer": "Iridium Communications Inc",
-        "ticker": "IRDM",
-        "why": "outside the top 10"
-      },
-      {
         "issuer": "Riskified Ltd",
         "ticker": "RSKD",
         "why": "outside the top 10"
@@ -797,11 +802,6 @@
       {
         "issuer": "Tower Semiconductor Ltd",
         "ticker": "TSEM",
-        "why": "outside the top 10"
-      },
-      {
-        "issuer": "Sol-Gel Technologies Ltd",
-        "ticker": "SLGL",
         "why": "outside the top 10"
       },
       {
