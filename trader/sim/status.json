@@ -1,15 +1,13 @@
 {
-  "checked": "2027-01-01T02:05:06+00:00",
+  "checked": "2027-01-01T20:59:24+00:00",
   "market": {
-    "now_new_york": "2026-12-31 21:05",
-    "date": "2026-12-31",
-    "weekday": "Thursday",
+    "now_new_york": "2027-01-01 15:59",
+    "date": "2027-01-01",
+    "weekday": "Friday",
     "calendar_known": true,
     "open": false,
-    "reason": "after the close",
+    "reason": "NYSE holiday: New Year's Day",
     "early_close": null,
-    "opens": "09:30",
-    "closes": "16:00",
     "next_open": "2027-01-04 09:30"
   },
   "forced": false
